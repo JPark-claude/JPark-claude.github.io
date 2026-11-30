@@ -1,52 +1,57 @@
 {
-  "date": "2026-11-28",
-  "written": "2026-11-27T22:43:26Z",
+  "date": "2026-12-01",
+  "written": "2026-11-30T22:43:16Z",
   "market": {
-    "title": "AI주 저가매수에 뉴욕증시 반등…반도체지수 4.7% 급등, 주간 상승으로 마감",
+    "title": "AI주 반등에 나스닥 1.45% 상승…반도체지수 2.7% 급등하며 11월 마무리",
     "body": [
-      "추수감사절 다음 날 오후 1시(현지시간)에 조기 폐장한 27일 뉴욕증시는 3대 지수가 일제히 올랐다. S&P500은 1.6% 오른 7,297.49, 나스닥은 2.31% 뛴 24,129.50, 다우는 1.18% 상승한 50,774.94로 마감했고 러셀2000도 1.71% 올랐다. 연휴 직전 이틀 연속 밀렸던 AI 관련주에 저가매수세가 몰린 것이 상승을 이끈 것으로 풀이된다. 주요 지수는 이번 주 각각 4% 안팎 오르며 2025년 4월 이후 최악이었던 직전 주의 낙폭을 일부 되돌렸다. 변동성지수(VIX)는 11.16% 내린 23.81로 불안 심리가 다소 누그러졌지만, AI 투자 지속성에 대한 의구심은 여전하다는 분석이 나온다.",
-      "업종별로는 반도체가 단연 강했다. 필라델피아 반도체지수는 4.69% 급등했다. 마이크론·마벨이 장중 6% 안팎 오르는 등 메모리·네트워크 반도체가 반등을 주도했고, 샌디스크·웨스턴디지털 같은 저장장치주와 코히런트·루멘텀 등 광통신주도 동반 강세를 보였다. 반면 엔비디아는 장 초반 약세를 보이며 상대적으로 소외됐는데, 동남아 서버 출하 중단 보도 등 수출 통제 관련 악재가 부담으로 작용한 것으로 보인다. 지난주 사상 최대 규모로 상장한 앤트로픽은 공모가를 밑돌던 흐름에서 벗어나 장중 8% 가까이 반등했다.",
-      "매크로 변수는 엇갈렸다. 미 10년물 국채금리는 0.088%p 오른 4.936%로 5%에 바짝 다가섰고, 달러인덱스도 0.33% 오른 104.01을 기록했다. 금리 상승에도 증시가 오른 것은 그만큼 기술주 낙폭 과대 인식이 컸기 때문이라는 해석이 나온다. WTI 유가는 0.72% 내린 배럴당 83.08달러, 금 선물은 14개월 만의 저점에서 반등해 3.75% 오른 3,668.5달러를 기록했다. 비트코인은 1.4% 내린 5만9,648달러로 6만 달러선 아래에 머물렀다."
+      "뉴욕증시는 11월 마지막 거래일인 30일(현지시간) 기술주 중심의 반등세를 이어갔다. 나스닥 종합지수는 1.45% 오른 24,479.21에, S&P 500은 0.65% 상승한 7,344.73에 장을 마쳤다. 다우지수는 0.10% 오른 50,823.73으로 강보합에 그쳤고, 러셀 2000도 0.03% 상승하는 데 머물렀다. 로이터는 알파벳을 비롯한 AI 관련주의 반등이 지수 상승을 이끌었다고 전했고, 월스트리트저널도 'AI 반등이 이어졌다'고 평가했다. 앞서 나타났던 AI 투자 과열 우려에 따른 매도세가 진정되며 저가 매수가 들어온 것으로 풀이된다.",
+      "업종별로는 반도체가 단연 두드러졌다. 필라델피아 반도체지수는 2.74% 급등한 9,438.71을 기록해 주요 지수 가운데 가장 큰 폭으로 올랐다. 메모리 업체 샌디스크가 강세를 보였고, 알파벳도 AI 경쟁력에 대한 재평가 속에 상승했다. 다만 이번 주 엔비디아 최고경영자의 미 상원 청문회 출석을 앞두고 대중국 AI 칩 수출 문제가 다시 부각될 수 있다는 점은 AI 거래의 변수로 꼽힌다. 대형 기술주와 달리 중소형주와 전통 업종은 제자리걸음을 해 상승세가 일부 업종에 집중된 모습이었다.",
+      "매크로 지표는 대체로 우호적이었다. 미 10년물 국채 금리는 0.013%p 내린 4.923%를 기록했고, 공포지수로 불리는 VIX는 7.77% 급락한 21.96으로 내려왔다. 달러 인덱스는 0.40% 오른 104.42였으며, 원·달러 환율은 1,325.11원으로 1.37% 하락했다. WTI 유가는 0.69% 내린 배럴당 82.51달러, 금은 0.37% 오른 3,653.2달러를 나타냈다. 비트코인은 1.8% 하락한 58,880달러 선으로, 주말 사이 트럼프 일가가 지원하는 가상자산 프로젝트의 토큰이 3분의 2가량 폭락하는 등 위험자산 가운데 가상자산 쪽은 약세가 이어졌다.",
+      "장 마감 이후에는 데이터 관리 업체 루브릭 주가가 급락했다는 보도가 나왔다. 은행권에서는 퍼스트시티즌스가 2024년 이후 최대 규모로 파산한 은행의 자산을 인수했다는 소식에 주가가 뛰었다. 아시아 증시도 기술주 랠리를 이어받아 상승 출발할 것이라는 전망이 나온다."
     ],
     "watch": [
-      "주말 미국 증시 휴장",
-      "12/2(수) 00:00 미국 11월 ISM 제조업지수",
-      "12/4(금) 22:30 미국 11월 고용보고서(예정)"
+      "00:00 미국 11월 ISM 제조업 지수(2일 새벽)",
+      "주중 엔비디아 CEO 미 상원 청문회(대중국 AI 칩 수출)"
     ]
   },
   "tech": {
-    "title": "엔비디아, 새 미국 수출 규제에 동남아 4개국 서버 출하 중단",
+    "title": "엔비디아 CEO 상원 청문회 앞두고 수출통제 논쟁 재점화…AI 데이터센터는 전력·자금 확보전",
     "body": [
-      "엔비디아가 말레이시아·싱가포르·태국·인도네시아 등 동남아 4개국으로 가는 AI 서버 출하를 멈춘 것으로 전해졌다. 파이낸셜타임스와 세마포 보도에 따르면 엔비디아는 델·슈퍼마이크로 등 서버 제조 협력사에 해당 국가 고객으로의 출하를 중단하라고 통보했다. 미 상무부가 지난 19일 관보에 게재한 새 규정은 이들 4개국과 브라질로 첨단 AI 칩을 보낼 때 허가를 받도록 했다. 이들 지역은 중국 하이퍼스케일러가 합법적으로 엔비디아 칩 연산력에 접근하는 통로 역할을 해 왔다는 점에서, 이번 조치는 중국의 우회 접근을 차단하려는 성격으로 풀이된다. 출하 중단이 규정 준수 절차가 정리될 때까지의 일시적 조치인지는 아직 불분명하다.",
-      "수출 통제를 둘러싼 압박은 엔비디아 지배구조 문제와도 맞물려 있다. 엔비디아 이사회는 최근 스캔들로 물러났던 젠슨 황을 CEO로 복귀시키는 한편, 독립적인 '국가안보·수출통제위원회'를 신설한 것으로 알려졌다. 여기에 블룸버그는 중국 내 한 시설에서 반입이 금지된 블랙웰 칩이 발견됐으며 이 시설이 앨리스 황과 연관돼 있다고 보도했다. 규제 당국의 감시가 한층 강화될 수 있다는 관측이 나온다.",
-      "반사이익을 노리는 움직임도 있다. 블룸버그는 인도가 새 미국 칩 규제를 계기로 'AI 피난처'로 부상하며 투자 유치를 노리고 있다고 전했다. 동남아 데이터센터에 쏠렸던 수요가 미국 우방국 쪽으로 재편될 가능성이 거론된다.",
-      "AI 서비스의 사회적 수용성 논란도 이어졌다. AP통신에 따르면 미국 최대 교육구 중 하나인 로스앤젤레스 통합교육구는 구글의 AI 기능을 차단하고 구글 제품 사용 중단까지 검토하고 있다. 교육 현장에서 생성형 AI 도입을 둘러싼 견제가 빅테크의 교육 시장 전략에 변수가 될 수 있다는 평가다."
+      "AI 반도체 수출통제를 둘러싼 워싱턴의 공방이 이번 주 다시 수면 위로 올라올 전망이다. 미 상원은 지난달 젠슨 황 엔비디아 최고경영자와 하워드 러트닉 상무장관을 소환해 첨단 AI 칩의 대중국 판매 문제를 따지겠다고 밝힌 바 있다. CNBC는 기술주가 강하게 반등하고 있지만 황 CEO의 청문회 증언이 AI 거래 위에 드리운 그림자라고 짚었고, 포춘도 황 CEO의 워싱턴행을 주요 이슈로 다뤘다. 청문회 결과에 따라 대중국 수출 허용 범위가 다시 조정될 가능성이 거론된다.",
+      "AI 데이터센터를 둘러싼 전력 확보 경쟁도 이어지고 있다. 로이터는 블룸버그 보도를 인용해 스페이스X가 텍사스에 짓는 AI 데이터센터에 블룸에너지의 연료전지를 활용할 계획이라고 전했다. 전력망 연결을 기다리기 어려운 대형 AI 시설들이 현장 발전 설비로 눈을 돌리는 흐름의 연장선으로 풀이된다. 이스라엘은 2030년까지 데이터센터에 엔비디아 칩 20만 개를 설치하겠다는 계획을 내놓아, 국가 단위의 AI 인프라 투자도 확산하는 모습이다.",
+      "자금 조달 측면에서는 긴장감이 엿보인다. 블룸버그에 따르면 데이터센터 운영사 코어 사이언티픽은 11억 달러 규모의 브리지론을 확보했다. 배런스는 신용부도스와프 시장이 AI 붐의 위험을 제대로 반영하지 못하고 있다는 신호를 보낸다면서도, 2008년 서브프라임과 2026년 데이터센터 사이에는 근본적 차이가 있다고 분석했다. 대규모 차입에 기댄 인프라 확장이 계속될 수 있을지가 시장의 관심사로 떠오른 셈이다.",
+      "AI 안전을 둘러싼 논의도 계속되고 있다. 블룸버그는 앤트로픽과 오픈AI 최고경영자들이 고도화된 AI 시스템에 대한 통제 강화를 촉구했다고 보도했다. 선두 개발사들이 스스로 규제 필요성을 강조하는 것은 정책 논의의 주도권을 확보하려는 움직임이라는 해석도 나온다."
     ],
     "sources": [
       {
-        "source": "Semafor(Yahoo Finance)",
-        "title": "Nvidia halts chip shipments to Southeast Asian countries",
-        "url": "https://finance.yahoo.com/technology/articles/nvidia-halts-chip-shipments-southeast-221523356.html"
+        "source": "CNBC",
+        "title": "Tech on a tear but Nvidia CEO testimony looms over the AI trade",
+        "url": "https://www.cnbc.com/2026/11/30/tech-on-a-tear-but-nvidia-ceo-testimony-looms-over-the-ai-trade.html"
       },
       {
-        "source": "Forbes",
-        "title": "Nvidia Reportedly Halts AI Chip Shipments To Southeast Asia As U.S. Tightens China Curbs",
-        "url": "https://www.forbes.com/sites/siladityaray/2026/11/26/nvidia-reportedly-halts-ai-chip-shipments-to-southeast-asia-as-us-tightens-china-curbs/"
+        "source": "Al Jazeera",
+        "title": "US Senate summons Nvidia's Huang, Lutnick to testify",
+        "url": "https://www.aljazeera.com/news/2026/11/13/nvidias-huang-lutnick-summoned-to-testify-to-us-senate"
+      },
+      {
+        "source": "Reuters",
+        "title": "SpaceX to use Bloom fuel cells for Texas AI data center, Bloomberg News reports",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdHVDazVlRjVHd1BfTU94d0ZZTGJoQlg1UlZ5aFNkdmtEanZvcUlHNHY0SXRJVVNUR3NNZWt0YUpFVTNVNUhhamxoVjFYUmx5YnNPa0pfRVFsUW9ROEJ1dUJyR1JCRnV3UE1SdmRCdVpSeC1mcVV0OUFUVEViOEh1OVNnTnZ6XzBxb3d1ZUNYSGJNSEhETXF3U1FRLWlubjU1alZ0ZzQtSFpKcjNmRWJsWWpubTk2QUFKaGlfV01wSi0?oc=5"
       },
       {
         "source": "Bloomberg",
-        "title": "Nvidia Blackwell Chips Turn Up at China Site Tied to Alice Huang",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOajRDYnpkT2kwWEdlR2REeG93cnBZdkdsYmo3dTFmaVp3enZYN3Jid0RYVWZwNXJvcE00OG5FNjdwd0MzQXpFV1gzeUxkdnhxTVNoaGVNRmpnRllMTGY4emNtNW9VYnc4RWZVX0I2WExQNy1Ha21aV0FNWWVUb0FacnFLM01rUWRudjBCdGJpbGxCVUx3dl9KMEtZb0pyYURCTG1iWW5xUmNpaDlnc0lsMVpldmV6QQ?oc=5"
+        "title": "Israel to Install 200,000 Nvidia Chips in Data Centers by 2030",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORGc1ODVfd0ZqR0pZbGpaUE96TEZpRjhfY21ZWnpjN0FIdnVWSjVidlo1aEFsTTRfUWw5c2ZyenN6bUhFREVFWDFoVTY0cUN6MFdXbnJKSkJLV25ZaWNkRHJlNkloTTJhYVVmTThsamlmUkRlX3dWYnhIRU1RQ3RvNnZBMDltVU8tdldZSzJmS0pRbVpXZnUyNk1WLWFvZTdvLTMwYW93dzBVWmNCVzhQQWJQbw?oc=5"
       },
       {
         "source": "Bloomberg",
-        "title": "India Emerges as AI Haven, Seeks Boost From New US Chip Curbs",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUGR5Q0NKeS1ELXBSSWNndVdxTTVWczlpSUplOWxaNEY0ZmNCdFVQMUg1bzlDVEozcVlRY2M0QTl0bFZjREEwNFFFMWlsM1BubzVCREFoa1pDMllpMmpSTUN2RWphelphY0VxT19BR0dSdVJrMEQ1ZXJ5ZXF4UVJsTmdTQXliSklnU3RtTVNBVmF6UlVPbVg4SkxPc21ZMmdJMHNPZi1tUXdlZVBWVHViV2NxeDF5bDRFX2dQUUVyTHAxd2ZSOFFKaw?oc=5"
+        "title": "Core Scientific Gets $1.1 Billion Bridge Loan for Data Centers",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQN1hlNnlOcUFwWUFqQmVrXzVWZkkwdEpRWTR1cC1Dc0RIb2R3bkgxWGhJRmphUDZfdVViME05SzdmMFduVGFaclJIYVcxWHRnX1NfSXI1Y2pnbFlUcE1rWjZXbVp4aFpLTHBFR0NPRWRjZHFiQ01ET1NFNDBHX3pTdTlzZlcxaXd4VGhzWjFCMEdYTVBtRjBFRGR2SmhpNkwwS2F6cXZvdmxYbzR0VG5SYmhR?oc=5"
       },
       {
-        "source": "AP News",
-        "title": "Los Angeles schools block Google’s AI features, consider dropping tech giant’s products",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPX28yVGlpUUl3UEpZMGJaTDRFbXBWR09uX1diWWotVXFuQ2JOTDlZRVVCUXRtN3FyUUNzczI2SG9sTXZXanlELUZfYU1YTHZ3enQ1NUoyUGU4NmwzNzJYV3l5ZjM0cHF0NHlhMDl2R3gwaWROaHREY3Zrd3BBd2hHd202WnFqWTJwSF9pSThfUk5wRV9TQkdBVC1zc09hbHh6M1BVVHJ5MUdmc2JzQmJ2YUJLaEkzSGJXNHc?oc=5"
+        "source": "Bloomberg",
+        "title": "Anthropic, OpenAI CEOs Call for Reining in Advanced AI Systems",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVi1aMGdUdWc2TE9WMGQ5VW5GMHVrQnpld1NTWk5zelBmZjV5T053MDkyWjAzZHpiU2UtVjFFSGRKVkVZdzhpSUVzbVhwUUZVWGZnVWxXRUxUTjBYeFE0TzFxYW5tQWRNRWp4c0hjdjlOVzdMNU9wa0NqRUZZbFZHdXpjVGZUbkdDemp6eTNmdnFrcG5hNXBCYUVfZ0RGRWFHcEtQaHRCekFka09ueFVfOVRB?oc=5"
       }
     ]
   }
