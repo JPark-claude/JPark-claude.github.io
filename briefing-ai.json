@@ -1,53 +1,58 @@
 {
-  "date": "2026-12-02",
-  "written": "2026-12-01T22:43:35Z",
+  "date": "2026-12-03",
+  "written": "2026-12-02T22:43:25Z",
   "market": {
-    "title": "AI·반도체 반등에 뉴욕증시 3일 연속 상승…10년물 금리 5% 재돌파는 부담",
+    "title": "엔비디아 청문회 여파에 반도체 급락…다우는 순환매로 상승, 지수는 엇갈려",
     "body": [
-      "뉴욕증시는 12월 첫 거래일인 1일(현지시간) 기술주 회복세에 힘입어 3거래일 연속 올랐다. AP통신에 따르면 장 막판 기준 S&P 500은 0.8% 안팎, 나스닥 종합지수는 1%대 오름세를 보였고 다우지수는 0.2~0.3% 상승에 그쳤다. 11월 급락했던 AI 관련주로 저가 매수세가 이어졌지만, 이날 발표된 제조업 지표와 구인 건수(JOLTS)가 모두 예상보다 강하게 나오면서 연준이 금리를 올릴 여지가 커졌다는 우려가 상승 폭을 제한한 것으로 풀이된다.",
-      "상승의 중심은 반도체였다. 엔비디아가 3%대 오르며 반등을 이끌었고 브로드컴은 6%대, AMD는 8%대 급등했다. 야후파이낸스는 반도체주가 약 30년 만에 가장 좋은 12월 출발을 기록하고 있다고 전했다. 다만 엔비디아는 여전히 10월 6일 고점보다 30% 넘게 낮은 수준이어서, 이번 반등을 추세 전환으로 보기엔 이르다는 분석도 나온다. 반면 금리 상승 부담에 레나·풀트그룹 등 주택건설주는 약세를 보였다.",
-      "매크로 변수는 부담 쪽이었다. 미국 10년물 국채금리는 전날 4.93%에서 5%를 넘어 2주 만에 다시 5%대로 올라섰다. 미국과 이란의 긴장이 다시 고조될 수 있다는 우려에 브렌트유는 4%대 급등해 배럴당 94달러대까지 치솟았고, 이는 인플레이션 우려를 키운 것으로 보인다. 비트코인은 금리와 유가 상승에 상단이 막히며 6만1천 달러 안팎에서 숨 고르기를 했다.",
-      "장 마감 후에는 실적 발표가 잇따랐다. 마벨 테크놀로지는 3분기 실적이 시장 예상을 근소하게 웃돌았지만 시간외 거래에서 주가가 밀렸다. 옥타(약 -9%), 크레도(약 -7%), 몽고DB(약 -6%)도 실적 발표 후 시간외에서 약세를 보여, AI 인프라·소프트웨어 기업에 대한 시장의 눈높이가 높아졌다는 해석이 나온다."
+      "뉴욕증시는 2일(현지시간) 업종 간 희비가 엇갈리며 혼조로 마감했다. 다우지수는 0.63% 오른 51,257.32에 거래를 마친 반면, 나스닥지수는 0.45% 내린 24,689.01, S&P500지수는 0.04% 내린 7,401.26으로 사실상 보합에 그쳤다. 소형주 중심의 러셀2000은 0.55% 올랐다. 기술주에서 빠져나온 자금이 경기에 민감한 종목과 방어주로 옮겨가는 순환매가 나타났다는 분석이 나온다.",
+      "하락을 이끈 것은 반도체였다. 필라델피아 반도체지수는 2.59% 떨어졌고, 엔비디아는 젠슨 황 최고경영자(CEO)가 하원 비공개 증언에서 자사 AI 칩 일부가 중국으로 흘러들어갔다고 인정했다는 보도가 나오며 3% 안팎 밀렸다. 마벨도 1,150억 달러 규모의 루멘텀 주식 인수 계획에 대한 우려로 약세를 보였다. 반면 헬스케어가 업종 중 가장 강했고, 기술 업종은 가장 부진했다. 사흘간 이어진 AI주 반등이 일단 숨을 고르는 모습으로 풀이된다.",
+      "매크로 변수도 부담이었다. 미국 10년물 국채금리는 0.022%p 오른 5.076%로 5%대를 유지했다. 11월 ADP 민간고용이 7만6천 명으로 예상(8만 명)을 밑돌았지만, 시장은 다음 주 연준 회의에서의 금리 인상 가능성을 높게 반영하고 있는 것으로 전해졌다. 달러인덱스는 0.11% 오른 104.83, WTI는 호르무즈 해협 선박 공격 소식에 1.19% 오른 배럴당 87.44달러를 기록했다. 금은 1.61% 상승한 반면 비트코인은 약세를 보였고, 변동성지수(VIX)는 18.38로 4.57% 내렸다.",
+      "장 마감 후에는 실적 희비가 갈렸다. 세일즈포스는 4분기 매출·이익 가이던스가 시장 예상에 못 미치며 시간외에서 크게 밀렸고, 스노플레이크는 견조한 3분기 매출과 마이크로소프트와의 협력 확대 발표로 급등했다. 소프트웨어 업종 안에서도 AI 수혜 여부에 따라 평가가 갈리는 흐름으로 보인다."
     ],
     "watch": [
-      "22:15 미국 11월 ADP 민간고용",
-      "06:05(3일) 세일즈포스·스노우플레이크 실적 발표",
-      "엔비디아 GTC 워싱턴 행사 진행(3일까지)"
+      "22:30 미국 주간 신규 실업수당 청구건수",
+      "(한국시간 4일 새벽) 젠슨 황 엔비디아 CEO 미 상원 공개 증언",
+      "(5일) 22:30 미국 11월 비농업 고용지표"
     ]
   },
   "tech": {
-    "title": "젠슨 황 '의회 청문회 주간' 돌입…아마존은 첫 오픈웨이트 AI 모델로 가격 공세",
+    "title": "엔비디아, 중국 칩 유출 인정에 수사·청문 압박…AWS는 클로드 '온프레미스' 시대 열어",
     "body": [
-      "엔비디아의 젠슨 황 최고경영자(CEO)가 이번 주 미 의회 일정을 시작했다. NPR에 따르면 황 CEO는 1일 하원 비공개 청문회에 출석했고, 워싱턴포스트는 그가 의원들에게 중국 간첩 의혹이 제기된 앨리스 황에 대해 '간첩이라고 믿지 않았다'고 말하면서도 개인적인 과오를 인정했다고 전했다. 뉴욕타임스는 엔비디아가 중국으로의 칩 밀반출 우려가 커지는 동안 경고 신호를 무시했다고 보도했다. 황 CEO는 3일 상원 은행위원회에서 공개 증언에 나설 예정이어서, 대중 수출 통제 강화 논의에 어떤 영향을 줄지 주목된다.",
-      "같은 시기 엔비디아는 워싱턴에서 열린 GTC 행사에서 오픈 모델 '네모트론 4'를 공개했다. CNBC는 엔비디아가 스페이스X와 함께 내년에 발사할 우주용 GPU 시스템도 개발 중이라고 전했다. 궤도 데이터센터라는 새로운 수요처를 겨냥한 행보로, 정치적 압박 속에서도 기술 리더십을 부각하려는 의도로 풀이된다.",
-      "아마존은 자사 첫 오픈웨이트 AI 모델 '에르고(Ergo)'를 내놓으며 앤트로픽과 오픈AI보다 낮은 가격을 내세웠다. 클라우드 고객을 겨냥해 모델 사용료 경쟁에 불을 붙인 것으로, 그동안 앤트로픽에 대규모 투자해 온 아마존이 자체 모델 경쟁력도 키우겠다는 신호로 보인다.",
-      "데이터센터 전력 문제도 쟁점으로 떠올랐다. 테크크런치에 따르면 스페이스X는 텍사스의 AI 데이터센터 '스타마인드'에 전력을 공급하면서 대형 배출원에 적용되는 대기오염 규제를 피하는 방안을 추진하고 있다. 로이터는 스페이스X가 이 시설에 블룸에너지 연료전지를 쓸 계획이라는 블룸버그 보도를 전했다. AI 인프라 확장 속도가 환경 규제와 충돌하는 사례로 볼 수 있다."
+      "엔비디아가 수출 통제 문제로 거센 정치적 압박을 받고 있다. 젠슨 황 CEO는 미 하원에서 약 11시간에 걸친 비공개 증언 끝에 자사 AI 칩 일부가 중국으로 흘러들어갔다는 사실을 인정한 것으로 전해졌다. 브라이언 매스트 하원 외교위원장은 황 CEO가 국가안보 위험에 '고의적 외면'을 보였다고 비판했다. 미 법무부는 중국 AI 칩 밀반입 의혹 수사와 관련해 엔비디아에 소환장을 보낸 것으로 보도됐으며, 회사는 참고인 신분이라는 설명과 함께 정부 요청에 협조하고 있다고 밝혔다. 하워드 러트닉 상무장관도 이 문제로 오는 17일 상원에 출석할 예정이어서, 수출 통제 집행 체계 전반으로 논란이 번지는 양상이다.",
+      "이런 가운데 황 CEO는 워싱턴에서 열린 GTC 행사 무대에 깜짝 등장해 차세대 컴퓨팅 시스템 '카이버 갤럭시(Kyber Galaxy)' 등 신제품을 소개했다. 최근 짧은 기간 CEO 자리에서 물러났다 복귀한 일을 두고 농담을 던지기도 했다. 다만 중국에서는 고성능 데이터센터 칩 대신 엔비디아의 데스크톱용 그래픽칩이 AI 학습의 대안으로 쓰이고 있다는 보도도 나와, 통제의 실효성을 둘러싼 논쟁은 이어질 것으로 보인다.",
+      "클라우드에서는 아마존웹서비스(AWS)가 re:Invent 행사에서 앤트로픽의 클로드를 처음으로 고객사 자체 데이터센터에서 운영할 수 있게 한다고 발표했다. AWS가 고객 데이터센터 안에 장비를 설치하고 관리하는 'AI 팩토리'와 베드록을 통해 제공되며, 새 보안 하드웨어 니트로 v7로 AWS나 모델 제공사도 고객 데이터에 접근할 수 없도록 격리한다는 설명이다. 그동안 클라우드 이용이 어려웠던 금융·공공 등 규제 산업을 겨냥한 행보로, 오픈웨이트 모델이 강점을 보여온 영역에 폐쇄형 모델이 진입한다는 의미가 있다는 평가다.",
+      "AI 인프라 투자 경쟁도 계속됐다. 구글은 조지아주에 170억 달러를 들여 새 데이터센터 캠퍼스를 짓겠다고 밝혔다. 규제 측면에서는 유럽 금융당국자들이 AI 기업들이 향후 EU의 금융 감독 대상에 들어갈 가능성이 크다고 언급해, 금융 시스템 내 AI 의존도가 커지는 데 따른 감독 강화 논의가 본격화할 것으로 보인다."
     ],
     "sources": [
       {
-        "source": "The Washington Post",
-        "title": "Nvidia CEO Jensen Huang tells lawmakers he did not believe Alice Huang was a Chinese spy",
-        "url": "https://www.washingtonpost.com/technology/2026/12/01/nvidia-signals-new-stance-washington-ahead-huangs-testimony/"
-      },
-      {
-        "source": "NPR",
-        "title": "Nvidia CEO Jensen Huang's week on Capitol Hill kicks off with closed-door hearing",
-        "url": "https://www.wyso.org/npr-news/2026-12-01/nvidia-ceo-jensen-huangs-week-on-capitol-hill-kicks-off-with-closed-door-hearing"
+        "source": "Fortune",
+        "title": "'Troubling and potentially telling': After 11 hours, Jensen Huang admits some Nvidia chips ended up in China, putting Howard Lutnick on the spot",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMmVoS1E0UE5CdXZrQ29venhONTFDd09YdGstT0VxOGhuNEQ5X21vY2dmOUwtRXFSNkJzV21qZTZQV0ZXNVkwMXhORXhVeHM5VlVlRFVOLURDUVQ1YVFZOVpiZVFnWTFtcVlKazkyOWR0RzBSYjRBSmR2amlOOUI1V3JXQWVLbjd5RTNwYkUxMWwwNTFPcjFmZzhFUQ?oc=5"
       },
       {
         "source": "CNBC",
-        "title": "Nvidia develops GPU system for space that will launch next year with SpaceX",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9YaGN2WkRMNmtueF9rZ09YUDBZc2pLM1NqZDlVWGt6QU1PQTRGRU1iYzFKQlBNcTdaeVlldXZKdkxxVDZMQ1cyc09FR2dzSGJaSy1FRzZJMEdNejlERUt5cHVrTFJSMmNIZzRaVU15MHliUXNZZU1PbtIBfkFVX3lxTE9sOXpjUzJmTnhQVHRMRGpUY3pNS3ptemRYRWFSY1dCbWtORC15M0g3VkZTcXhpeTdPWXB3NnJtNzNNYW5EY0t6TVYzM0kzNE56S2R6Vm1wZG1PZHQ4eDdMbUZsejZyMzBuT0pQV2ZfYlktazRTMHR3bkgxVTVQUQ?oc=5"
-      },
-      {
-        "source": "The Telegraph",
-        "title": "Amazon launches new AI model to undercut Anthropic and OpenAI",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbF9oTnh2Q1hBVjZyQ1d4Y3UtWlVjRzJKTFBfaTAxUGdzaWdzeTZROGVkRlVwMWw5M2YxZFVxeEtGWnZ6ZlpubG1ULVdjRXFXV3ZWSExkMF9oOTdpTmFFc25uamR2TDZBZEpSSU5Sc1NpNk16Q1FOYUthNEppRlFLcVVsSUdGamlUMlFtTjdMUms0WDJDb0tIS0FONVZpZzlUMTFxV0kycG9uck0?oc=5"
+        "title": "Huang jokes about his ouster on stage from GTC DC: 'I missed Nvidia for like two weeks'",
+        "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html"
       },
       {
         "source": "TechCrunch",
-        "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
-        "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/"
+        "title": "AWS is making Anthropic Claude available on-premises for the first time",
+        "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+      },
+      {
+        "source": "The Information",
+        "title": "Nvidia's Desktop Chips Become China's Fallback for AI Training",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbm1PSF9DT0Y0Ym1wQWVvOVhJWHQ5MGstdEVwYnVrY3hZWmxCYlJUbUhNRVFDdFl2S3BvWVlvWXJQT05DUHFjUlZPZ2twM1EwYUhTcWFiWmVhXzQ4VFdzLUtrY2U2cWwwOHVfYjRXZnp4OTVxWTZQRlFBNnVoNVh0enY2dzhoY3BGcDRMLWhxSy1hVm1DRjNvdUdIZWk?oc=5"
+      },
+      {
+        "source": "Reuters",
+        "title": "Google to invest $17 billion in new Georgia data center campus",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTEpVNE40SnAxRFRNX2wteUR1S2ozQVp6aFBzSXd3d2d4ckdleWlrVFRQZ3Z6NVhwaTFFd2I1QTE0UDJOa2l6SW5DTElZdmdZeVc0MmowMERxNk9PUmtfM01Za2JDVTFJaXBaamdCZ1ZLRGJsbEZQOEI3ZXdXWVZaLVpkcmlnUElza2lBY0RvaHI4dE5oMDBZYWRJUVVWclU3RFU1QQ?oc=5"
+      },
+      {
+        "source": "Reuters",
+        "title": "AI companies will likely come under EU financial supervision, regulators say",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOelp3SUFfSGY3ekJjcDZUNkF2WS1nZ3g3ZzhxN2plbWdOX0V3NDUxVi1UWUFSMmpkVFdxeWJ5a3RndEJxaTVqNVM2cGpmQm45a3RVT1FLd0U5Zk0xSHhsanNuQzR3TnlSNXU4Wk9NRnFRNFliZkk2Q1BBbnF1YmVkZ3hoSUg0eFlrZGJIUXhQdGlKR3VqYjJqOGl4V3JPbnhzMFVjbTlaZFVxT2UyTGpVZFVuOWRmZGg3dFFsVkVUUTB5QVBTM0NF?oc=5"
       }
     ]
   }
