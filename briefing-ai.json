@@ -1,59 +1,30 @@
 {
-  "date": "2026-12-03",
-  "written": "2026-12-02T22:43:25Z",
+  "date": "2026-12-04",
+  "written": "2026-12-03T22:44:00Z",
   "market": {
-    "title": "엔비디아 청문회 여파에 반도체 급락…다우는 순환매로 상승, 지수는 엇갈려",
+    "title": "엔비디아 청문회에 지수는 혼조, 반도체지수는 3.9% 급등",
     "body": [
-      "뉴욕증시는 2일(현지시간) 업종 간 희비가 엇갈리며 혼조로 마감했다. 다우지수는 0.63% 오른 51,257.32에 거래를 마친 반면, 나스닥지수는 0.45% 내린 24,689.01, S&P500지수는 0.04% 내린 7,401.26으로 사실상 보합에 그쳤다. 소형주 중심의 러셀2000은 0.55% 올랐다. 기술주에서 빠져나온 자금이 경기에 민감한 종목과 방어주로 옮겨가는 순환매가 나타났다는 분석이 나온다.",
-      "하락을 이끈 것은 반도체였다. 필라델피아 반도체지수는 2.59% 떨어졌고, 엔비디아는 젠슨 황 최고경영자(CEO)가 하원 비공개 증언에서 자사 AI 칩 일부가 중국으로 흘러들어갔다고 인정했다는 보도가 나오며 3% 안팎 밀렸다. 마벨도 1,150억 달러 규모의 루멘텀 주식 인수 계획에 대한 우려로 약세를 보였다. 반면 헬스케어가 업종 중 가장 강했고, 기술 업종은 가장 부진했다. 사흘간 이어진 AI주 반등이 일단 숨을 고르는 모습으로 풀이된다.",
-      "매크로 변수도 부담이었다. 미국 10년물 국채금리는 0.022%p 오른 5.076%로 5%대를 유지했다. 11월 ADP 민간고용이 7만6천 명으로 예상(8만 명)을 밑돌았지만, 시장은 다음 주 연준 회의에서의 금리 인상 가능성을 높게 반영하고 있는 것으로 전해졌다. 달러인덱스는 0.11% 오른 104.83, WTI는 호르무즈 해협 선박 공격 소식에 1.19% 오른 배럴당 87.44달러를 기록했다. 금은 1.61% 상승한 반면 비트코인은 약세를 보였고, 변동성지수(VIX)는 18.38로 4.57% 내렸다.",
-      "장 마감 후에는 실적 희비가 갈렸다. 세일즈포스는 4분기 매출·이익 가이던스가 시장 예상에 못 미치며 시간외에서 크게 밀렸고, 스노플레이크는 견조한 3분기 매출과 마이크로소프트와의 협력 확대 발표로 급등했다. 소프트웨어 업종 안에서도 AI 수혜 여부에 따라 평가가 갈리는 흐름으로 보인다."
+      "뉴욕증시는 3일(현지시간) 혼조로 마감했다. S&P500은 0.06% 오른 7,405.98, 나스닥은 0.34% 오른 24,773.02에 거래를 마쳤고 다우는 0.20% 내린 51,156.87을 기록했다. 젠슨 황 엔비디아 최고경영자(CEO)가 처음으로 의회 공개 청문회에 서면서 엔비디아 주가가 0.8% 밀린 것이 지수 상단을 눌렀다. 상원의원들은 최첨단 칩의 중국 유입 의혹 등을 집중 추궁했다. 다만 11월 'AI 거품' 우려로 크게 빠졌던 증시가 일부 회복 흐름을 이어가는 모습이라는 분석이 나온다.",
+      "업종별로는 엔비디아를 제외한 반도체가 강했다. 필라델피아 반도체지수는 3.9% 뛴 10,002.29로 1만 선을 넘었고, AMD와 마이크론은 각각 5% 넘게 올랐다. 미국 기술기업들이 AI 발전에 따른 암호 해독 위험을 경고하며 양자내성암호 도입을 촉구하자 팰로앨토네트웍스·크라우드스트라이크·지스케일러 등 보안주는 13% 이상 급등했다. 반면 같은 이유로 비트코인이 2년 만의 최저 수준으로 밀리면서 스트래티지(15%↓)와 코인베이스(약 10%↓) 등 가상자산 관련주는 급락했다. 애플(1.2%↓), 마이크로소프트(2%↓), 메타(2.9%↓) 등 대형 기술주도 약세였다.",
+      "매크로 지표는 탄탄했다. 주간 신규 실업수당 청구 건수는 57년여 만의 최저 수준으로 떨어졌고, 11월 서비스업 활동도 개선된 것으로 나타났다. 시장은 다음 주 연준의 0.25%p 금리 인상을 사실상 기정사실로 보고 있으며, CME 페드워치 기준 1월 추가 인상 확률도 70%를 웃돈다. 미 10년물 국채금리는 5.076%로 보합, 달러인덱스는 0.21% 오른 105.06을 기록했다. WTI는 3.02% 내린 배럴당 84.36달러, 금은 2.16% 올랐다.",
+      "개별 이슈로는 세일즈포스가 시장 예상을 밑도는 4분기 매출 전망을 내놓으며 약 5% 하락했다. 지난달 상장한 앤트로픽은 장중 10% 오르며 상장 이후 최고치를 경신했다."
     ],
     "watch": [
-      "22:30 미국 주간 신규 실업수당 청구건수",
-      "현지시간 3일 젠슨 황 엔비디아 CEO 미 상원 공개 증언",
-      "(5일) 22:30 미국 11월 비농업 고용지표"
+      "22:30 미국 11월 고용보고서(비농업 고용·실업률, 9~10월 수정치 포함)"
     ]
   },
   "tech": {
-    "title": "엔비디아, 중국 칩 유출 인정에 수사·청문 압박…AWS는 클로드 '온프레미스' 시대 열어",
+    "title": "엔비디아, 상원 청문회서 수출통제 시험대…빅테크는 '암호 비상' 경보",
     "body": [
-      "엔비디아가 수출 통제 문제로 거센 정치적 압박을 받고 있다. 젠슨 황 CEO는 미 하원에서 약 11시간에 걸친 비공개 증언 끝에 자사 AI 칩 일부가 중국으로 흘러들어갔다는 사실을 인정한 것으로 전해졌다. 브라이언 매스트 하원 외교위원장은 황 CEO가 국가안보 위험에 '고의적 외면'을 보였다고 비판했다. 미 법무부는 중국 AI 칩 밀반입 의혹 수사와 관련해 엔비디아에 소환장을 보낸 것으로 보도됐으며, 회사는 참고인 신분이라는 설명과 함께 정부 요청에 협조하고 있다고 밝혔다. 하워드 러트닉 상무장관도 이 문제로 오는 17일 상원에 출석할 예정이어서, 수출 통제 집행 체계 전반으로 논란이 번지는 양상이다.",
-      "이런 가운데 황 CEO는 워싱턴에서 열린 GTC 행사 무대에 깜짝 등장해 차세대 컴퓨팅 시스템 '카이버 갤럭시(Kyber Galaxy)' 등 신제품을 소개했다. 최근 짧은 기간 CEO 자리에서 물러났다 복귀한 일을 두고 농담을 던지기도 했다. 다만 중국에서는 고성능 데이터센터 칩 대신 엔비디아의 데스크톱용 그래픽칩이 AI 학습의 대안으로 쓰이고 있다는 보도도 나와, 통제의 실효성을 둘러싼 논쟁은 이어질 것으로 보인다.",
-      "클라우드에서는 아마존웹서비스(AWS)가 re:Invent 행사에서 앤트로픽의 클로드를 처음으로 고객사 자체 데이터센터에서 운영할 수 있게 한다고 발표했다. AWS가 고객 데이터센터 안에 장비를 설치하고 관리하는 'AI 팩토리'와 베드록을 통해 제공되며, 새 보안 하드웨어 니트로 v7로 AWS나 모델 제공사도 고객 데이터에 접근할 수 없도록 격리한다는 설명이다. 그동안 클라우드 이용이 어려웠던 금융·공공 등 규제 산업을 겨냥한 행보로, 오픈웨이트 모델이 강점을 보여온 영역에 폐쇄형 모델이 진입한다는 의미가 있다는 평가다.",
-      "AI 인프라 투자 경쟁도 계속됐다. 구글은 조지아주에 170억 달러를 들여 새 데이터센터 캠퍼스를 짓겠다고 밝혔다. 규제 측면에서는 유럽 금융당국자들이 AI 기업들이 향후 EU의 금융 감독 대상에 들어갈 가능성이 크다고 언급해, 금융 시스템 내 AI 의존도가 커지는 데 따른 감독 강화 논의가 본격화할 것으로 보인다."
+      "젠슨 황 엔비디아 CEO가 3일 미 상원 청문회에 처음 공개 출석했다. 상원의원들은 엔비디아의 최상위 AI 프로세서가 우회 경로로 중국에 흘러들어갔는지, 중국 간첩으로 의심받는 인물과의 관계가 있었는지를 강하게 따져 물었다. 엔비디아는 앞서 수출 관련 법을 어기지 않았다는 입장을 밝혀왔다. 이번 청문회는 대중 칩 수출 허가 체계 전반에 대한 의회의 압박이 커지고 있음을 보여주는 장면으로 풀이되며, 향후 수출 허가 심사가 더 까다로워질 수 있다는 관측도 나온다.",
+      "같은 날 마이크로소프트·앤트로픽 등 미국 기술기업들은 미 국가안보국(NSA)의 경고에 이어 이례적으로 공동 목소리를 내며 더 강력한 암호 체계와 양자내성암호(PQC)로의 빠른 전환을 촉구했다. AI가 기존 암호를 깨는 능력을 빠르게 키우고 있다는 위기의식이 배경이다. 이 경고는 곧바로 시장에도 번져 비트코인이 10% 넘게 급락해 2년 만의 최저 수준으로 떨어졌고, 보안 기업 주가는 급등했다. 암호 인프라 교체가 기업과 정부의 새로운 대규모 IT 과제로 떠오를 수 있다는 분석이 나온다.",
+      "AI 에이전트 시장의 몸값도 다시 뛰었다. 코딩 에이전트 '데빈'을 만드는 코그니션은 30억 달러 이상을 투자받으며 기업가치 780억 달러를 인정받았다. 9월 480억 달러에서 석 달 만에 60% 넘게 오른 것으로, 연환산 매출은 약 9억 달러에서 14억 달러 이상으로 늘었다. 회사는 동료처럼 팀 단위로 일하는 에이전트와 AI 시대의 소프트웨어 취약점 탐지에 자금을 쓸 계획이라고 밝혔다. 암호 경고와 맞물려 'AI가 공격도 방어도 한다'는 보안 수요가 투자 논리의 한 축이 되고 있는 것으로 보인다."
     ],
     "sources": [
-      {
-        "source": "Fortune",
-        "title": "'Troubling and potentially telling': After 11 hours, Jensen Huang admits some Nvidia chips ended up in China, putting Howard Lutnick on the spot",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMmVoS1E0UE5CdXZrQ29venhONTFDd09YdGstT0VxOGhuNEQ5X21vY2dmOUwtRXFSNkJzV21qZTZQV0ZXNVkwMXhORXhVeHM5VlVlRFVOLURDUVQ1YVFZOVpiZVFnWTFtcVlKazkyOWR0RzBSYjRBSmR2amlOOUI1V3JXQWVLbjd5RTNwYkUxMWwwNTFPcjFmZzhFUQ?oc=5"
-      },
-      {
-        "source": "CNBC",
-        "title": "Huang jokes about his ouster on stage from GTC DC: 'I missed Nvidia for like two weeks'",
-        "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html"
-      },
-      {
-        "source": "TechCrunch",
-        "title": "AWS is making Anthropic Claude available on-premises for the first time",
-        "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
-      },
-      {
-        "source": "The Information",
-        "title": "Nvidia's Desktop Chips Become China's Fallback for AI Training",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbm1PSF9DT0Y0Ym1wQWVvOVhJWHQ5MGstdEVwYnVrY3hZWmxCYlJUbUhNRVFDdFl2S3BvWVlvWXJQT05DUHFjUlZPZ2twM1EwYUhTcWFiWmVhXzQ4VFdzLUtrY2U2cWwwOHVfYjRXZnp4OTVxWTZQRlFBNnVoNVh0enY2dzhoY3BGcDRMLWhxSy1hVm1DRjNvdUdIZWk?oc=5"
-      },
-      {
-        "source": "Reuters",
-        "title": "Google to invest $17 billion in new Georgia data center campus",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTEpVNE40SnAxRFRNX2wteUR1S2ozQVp6aFBzSXd3d2d4ckdleWlrVFRQZ3Z6NVhwaTFFd2I1QTE0UDJOa2l6SW5DTElZdmdZeVc0MmowMERxNk9PUmtfM01Za2JDVTFJaXBaamdCZ1ZLRGJsbEZQOEI3ZXdXWVZaLVpkcmlnUElza2lBY0RvaHI4dE5oMDBZYWRJUVVWclU3RFU1QQ?oc=5"
-      },
-      {
-        "source": "Reuters",
-        "title": "AI companies will likely come under EU financial supervision, regulators say",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOelp3SUFfSGY3ekJjcDZUNkF2WS1nZ3g3ZzhxN2plbWdOX0V3NDUxVi1UWUFSMmpkVFdxeWJ5a3RndEJxaTVqNVM2cGpmQm45a3RVT1FLd0U5Zk0xSHhsanNuQzR3TnlSNXU4Wk9NRnFRNFliZkk2Q1BBbnF1YmVkZ3hoSUg0eFlrZGJIUXhQdGlKR3VqYjJqOGl4V3JPbnhzMFVjbTlaZFVxT2UyTGpVZFVuOWRmZGg3dFFsVkVUUTB5QVBTM0NF?oc=5"
-      }
+      {"source": "Reuters (Free Malaysia Today 전재)", "title": "Wall Street ends mixed after US senators grill Nvidia CEO", "url": "https://www.freemalaysiatoday.com/category/business/2026/12/04/wall-street-ends-mixed-after-us-senators-grill-nvidia-ceo"},
+      {"source": "CNBC", "title": "'Do not ignore this': Tech giants urge post-quantum encryption after NSA cybersecurity warning", "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"},
+      {"source": "CNBC", "title": "Bitcoin drops 12% as quantum security worries grow", "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"},
+      {"source": "Reuters (Investing.com 전재)", "title": "AI startup Cognition valued at $78 billion in $3 billion funding round", "url": "https://www.investing.com/news/stock-market-news/ai-startup-cognition-valued-at-78-billion-in-3-billion-funding-round-5065329"}
     ]
   }
 }
