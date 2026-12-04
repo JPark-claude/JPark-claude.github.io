@@ -1,13 +1,52 @@
 {
- "_설명": "주간 지표 기록. AAII는 강세%−약세%, NAAIM은 노출지수. date는 조사 기준일(수요일). 매주 Claude 모닝 브리핑 작업이 새 값을 추가한다.",
- "aaii_spread": [
-  {"date": "2026-11-04", "value": -14.3, "source": "AAII 강세 34.1% / 약세 48.4%"},
-  {"date": "2026-11-11", "value": -20.6, "source": "AAII 강세 30.8% / 약세 51.4%"},
-  {"date": "2026-11-18", "value": -8.9, "source": "AAII 강세 33.3% / 약세 42.2%"},
-  {"date": "2026-11-25", "value": -8.3, "source": "AAII 강세 37.1% / 약세 45.4%"}
- ],
- "naaim": [
-  {"date": "2026-11-11", "value": 72.9, "source": "NAAIM (TheStreet Pro 보도)"},
-  {"date": "2026-11-18", "value": 51.2, "source": "NAAIM (TheStreet Pro 보도)"}
- ]
+  "_설명": "주간 지표 기록. AAII는 강세%−약세%, NAAIM은 노출지수. date는 조사 기준일(수요일). 매주 Claude 모닝 브리핑 작업이 새 값을 추가한다.",
+  "aaii_spread": [
+    {
+      "date": "2026-11-04",
+      "value": -14.3,
+      "source": "AAII 강세 34.1% / 약세 48.4%"
+    },
+    {
+      "date": "2026-11-11",
+      "value": -20.6,
+      "source": "AAII 강세 30.8% / 약세 51.4%"
+    },
+    {
+      "date": "2026-11-18",
+      "value": -8.9,
+      "source": "AAII 강세 33.3% / 약세 42.2%"
+    },
+    {
+      "date": "2026-11-25",
+      "value": -8.3,
+      "source": "AAII 강세 37.1% / 약세 45.4%"
+    },
+    {
+      "date": "2026-12-02",
+      "value": 8.0,
+      "source": "AAII 강세 42.7% / 약세 34.7% (TheStreet Pro 12/3 보도)"
+    }
+  ],
+  "naaim": [
+    {
+      "date": "2026-11-11",
+      "value": 72.9,
+      "source": "NAAIM (TheStreet Pro 보도)"
+    },
+    {
+      "date": "2026-11-18",
+      "value": 51.2,
+      "source": "NAAIM (TheStreet Pro 보도)"
+    },
+    {
+      "date": "2026-11-25",
+      "value": 54.5,
+      "source": "NAAIM (TheStreet Pro 12/4 보도, 전주치)"
+    },
+    {
+      "date": "2026-12-02",
+      "value": 48.6,
+      "source": "NAAIM (TheStreet Pro 12/4 보도)"
+    }
+  ]
 }
