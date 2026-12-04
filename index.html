@@ -781,7 +781,7 @@ body{overflow-x:hidden}
     var sfx = {TSE:".T", KRX:".KS", KOSDAQ:".KQ", HKEX:".HK", TWSE:".TW", LSE:".L", XETR:".DE", EURONEXT:".AS"}[m[0]];
     return sfx ? m[1] + sfx : m[1];
   }
-  var EX = {NVDA:"NASDAQ",PLTR:"NASDAQ",AVGO:"NASDAQ",STM:"NYSE",INTC:"NASDAQ",MRVL:"NASDAQ",MPWR:"NASDAQ",ASML:"NASDAQ",AMAT:"NASDAQ",LRCX:"NASDAQ",FN:"NYSE",COHR:"NYSE",LITE:"NASDAQ",GLW:"NYSE",AAOI:"NASDAQ",POET:"NASDAQ",LWLG:"NASDAQ",AXTI:"NASDAQ",ASTS:"NASDAQ",TSM:"NYSE",AMD:"NASDAQ",MU:"NASDAQ",KLAC:"NASDAQ",ANET:"NYSE",CRDO:"NASDAQ",ALAB:"NASDAQ",CIEN:"NYSE",SOXX:"NASDAQ",SPY:"AMEX",QQQ:"NASDAQ"};
+  var EX = {NVDA:"NASDAQ",PLTR:"NASDAQ",AVGO:"NASDAQ",STM:"NYSE",INTC:"NASDAQ",MRVL:"NASDAQ",MPWR:"NASDAQ",ASML:"NASDAQ",AMAT:"NASDAQ",LRCX:"NASDAQ",FN:"NYSE",COHR:"NYSE",LITE:"NASDAQ",GLW:"NYSE",AAOI:"NASDAQ",POET:"NASDAQ",LWLG:"NASDAQ",AXTI:"NASDAQ",ASTS:"NASDAQ",TSM:"NYSE",AMD:"NASDAQ",MU:"NASDAQ",KLAC:"NASDAQ",ANET:"NYSE",CRDO:"NASDAQ",ALAB:"NASDAQ",CIEN:"NYSE",NET:"NYSE",SOXX:"NASDAQ",SPY:"AMEX",QQQ:"NASDAQ"};
   function tvSym(t){ return isForeign(t) ? t : (EX[t] ? EX[t] + ":" + t : t); }
   function chartUrl(t){ return "https://www.tradingview.com/chart/?symbol=" + encodeURIComponent(tvSym(t)); }
   function clean(v){ return (v || "").trim().toUpperCase().replace(/[^A-Z0-9.:\-]/g, ""); }
