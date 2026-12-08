@@ -1,23 +1,54 @@
-{"date": "2026-12-08", "written": "2026-12-07T22:42:34Z",
- "market": {"title": "엔비디아·테슬라 동반 급락에 나스닥 1.5%↓…반도체지수 4% 가까이 밀려",
+{
+ "date": "2026-12-09",
+ "written": "2026-12-08T22:42:33Z",
+ "market": {
+  "title": "마이크로소프트가 이끈 기술주 반등…연준 금리 인상 결정 앞두고 3대 지수 동반 상승",
   "body": [
-   "7일(현지시간) 뉴욕증시는 대형 기술주 약세에 일제히 하락했다. S&P500 지수는 1.02% 내린 7,222.54, 나스닥 종합지수는 1.49% 떨어진 23,826.04, 다우지수는 0.67% 밀린 50,420.61에 장을 마쳤다. 러셀2000도 1.72% 하락했다. 지난주 후반부터 이어진 AI 성장성에 대한 의구심에 엔비디아의 회계·지배구조 불확실성, 테슬라-스페이스X 합병 무산이 겹치면서 기술주 중심의 매도세가 다시 확대된 것으로 풀이된다. 공포지수로 불리는 VIX는 7.34% 오른 23.26을 기록했다.",
-   "업종별로는 기술주가 S&P500 11개 업종 가운데 가장 부진했고, 필라델피아 반도체지수는 3.96% 급락했다. 엔비디아는 지난 금요일 장 마감 뒤 분기보고서(10-Q)를 기한 내 제출하지 못하고 재무보고 내부통제에 중대한 취약점이 있다고 밝힌 영향으로 이틀째 큰 폭으로 떨어졌다. 마이크론은 메모리 가격 약세를 예상한 증권사 투자의견 하향에 7%대 하락했고 인텔·AMD·Arm 등도 동반 약세였다. 테슬라는 스페이스X와의 합병 협상이 조건 이견으로 종료됐다는 공시에 10% 넘게 급락했다. AI 전력 수요 기대주로 꼽히던 GE버노바도 투자의견 하향에 크게 밀린 반면, 메타는 AI 에이전트 '뮤즈'의 유럽연합(EU) 출시 소식에 강세를 보이며 커뮤니케이션서비스 업종을 끌어올렸다.",
-   "매크로 변수는 비교적 잠잠했다. 미 10년물 국채금리는 0.018%p 내린 5.004%로 5%선을 유지했고, 달러인덱스는 0.24% 하락한 104.65였다. WTI 유가는 2.31% 내린 배럴당 81.23달러, 금은 0.59% 오른 3,805.7달러에 거래됐다. 원/달러 환율은 1,312.42원 수준이다. 시장 참가자들은 9일 발표되는 연방공개시장위원회(FOMC) 결정을 앞두고 있으며, 시장에서는 0.25%p 인상 가능성이 거론되고 있어 경계감이 짙은 것으로 보인다. 마켓 데스크 심리 종합지수는 57.2로 '탐욕' 구간에 머물러 있다.",
-   "엔비디아의 연장된 분기보고서 제출 기한도 FOMC와 같은 9일이어서, 이번 주 중반이 기술주 흐름의 분수령이 될 것으로 보인다. 10일에는 11월 소비자물가지수(CPI)와 젠슨 황 엔비디아 CEO의 하원 정보위원회 비공개 청문회가 예정돼 있다."
+   "8일(현지시간) 뉴욕증시는 연방공개시장위원회(FOMC) 회의 첫날 3대 지수가 모두 올랐다. S&P500은 0.48% 오른 7,257.08, 나스닥종합은 0.84% 오른 24,026.11, 다우는 0.63% 오른 50,738.80에 마감했다. 다우는 사흘 연속 하락을 끊었다. 전날 AI 관련 우려와 테슬라·스페이스X 합병 협상 철회 소식으로 기술주가 밀린 뒤 저가 매수가 들어온 영향으로 보인다. 변동성지수(VIX)는 6.15% 내린 21.83으로 불안 심리가 다소 누그러졌다.",
+   "반등은 소프트웨어와 대형 기술주가 주도했다. 마이크로소프트는 의회에 AI 안전 규범 체계를 제안했다는 소식과 함께 약 4% 올랐고, IBM도 하이브리드 클라우드·기업용 AI 기대로 6%대 강세를 보였다. 차터커뮤니케이션스와 컴캐스트 등 통신·미디어주도 크게 올랐다. 반면 반도체는 흐름이 엇갈렸다. 필라델피아 반도체지수는 0.65% 내린 8,933.82로 장을 마쳤고, 엔비디아는 미 법무부가 중국 업체로의 칩 우회 반출 혐의로 중국인 경영자를 기소했다는 소식 속에 반등에 동참하지 못했다. 러셀2000도 0.32% 하락해 상승세가 대형주에 집중된 모습이었다.",
+   "매크로 변수는 연준이었다. 시장은 9일 연준이 기준금리를 0.25%포인트 올릴 것으로 보고 있으며, 관심은 2027년 금리 경로와 새 성장 전망에 쏠려 있다. 미 10년물 국채금리는 5.004%로 전날과 같은 수준을 지켰고, 달러인덱스는 104.73으로 0.08% 올랐다. WTI는 배럴당 82.28달러로 0.85% 상승했고 금은 3,783.6달러로 보합권이었다. 마켓 데스크 심리 종합지수는 58.2로 '탐욕' 구간에 있다.",
+   "장 마감 후에는 시놉시스와 룰루레몬이 실적을 발표했다. 9일에는 연준 결정 외에도 엔비디아의 지연된 분기보고서(10-Q) 제출 기한과 브로드컴·어도비 실적이 겹쳐 있어, AI 반도체 투자 심리의 방향을 가늠할 분수령이 될 것으로 풀이된다."
   ],
-  "watch": ["12/9(현지) 엔비디아 분기보고서(10-Q) 연장 제출 기한", "12/10 04:00 FOMC 금리 결정 발표", "12/10 22:30 미국 11월 소비자물가지수(CPI)"]},
- "tech": {"title": "엔비디아 회계 불확실성·머스크 합병 무산…AI 인프라 투자 열기에 제동 신호",
+  "watch": [
+   "00:00 미국 11월 기존주택판매 (10일)",
+   "04:00 FOMC 금리 결정·경제전망, 04:30 파월 의장 기자회견 (10일)",
+   "06:00경 브로드컴·어도비 실적 발표 (10일)"
+  ]
+ },
+ "tech": {
+  "title": "엔비디아 칩 밀반출 기소, AI 안전 규범 경쟁…빅테크의 하루",
   "body": [
-   "엔비디아가 지배구조 리스크의 한복판에 섰다. 회사는 지난 4일 분기보고서(10-Q)를 미국 증권거래위원회(SEC) 기한 안에 제출하지 못했다고 밝히면서, 재무보고 내부통제에 '중대한 취약점(material weakness)'이 있다고 인정했다. 보도에 따르면 이는 젠슨 황 CEO 관련 내부 조사와 맞물려 있다. 연장된 제출 기한은 9일이다. 여기에 엔비디아 칩의 중국 유입 문제로 지난주 상원에서 질타를 받은 황 CEO는 10일 하원 정보위원회 비공개 청문회에도 출석할 예정이어서, 수출 통제를 둘러싼 의회 압박도 이어질 것으로 보인다.",
-   "일론 머스크가 추진해 온 테슬라와 스페이스X의 합병은 결국 무산됐다. 테슬라는 7일 규제 당국 공시를 통해 양사가 가치평가 등 조건에서 합의하지 못해 협상을 종료했으며, 이를 위해 꾸렸던 특별위원회도 해산했다고 밝혔다. 머스크는 10월 두 회사의 결합을 검토 중이라고 밝혔고 일부 월가에서는 합병 시 기업가치가 5조 달러에 이를 수 있다는 관측도 나왔지만, 자동차·로봇과 우주·AI 사업을 하나의 지주 구조로 묶으려던 구상은 일단 멈추게 됐다.",
-   "메타는 개인용 AI 에이전트 '뮤즈'를 유럽연합(EU)에서도 제공하기 시작했다. 앱을 넘나들며 이메일 발송이나 예약·결제를 대신 처리하는 에이전트형 서비스가 디지털시장법(DMA)과 AI법 등 엄격한 규제를 갖춘 EU에 들어간다는 점에서, 빅테크 AI 에이전트의 유럽 진출 기준점이 될 것으로 풀이된다.",
-   "AI 인프라 투자 사이클에 대한 시각은 한층 신중해지는 분위기다. 번스타인은 메모리 가격 약세를 이유로 마이크론의 투자의견을 낮췄고, JP모건은 AI 데이터센터 전력 수혜주로 꼽혀 온 GE버노바의 의견을 '중립'으로 내렸다. 블룸버그인텔리전스는 자금 조달과 전력 병목을 이유로 2027~2030년 이른바 '네오클라우드' 기업들의 AI 설비투자 전망을 약 40% 하향한 것으로 전해졌다. 칩·전력·클라우드로 이어지는 공급망 전반에서 기대치 조정이 진행되는 것으로 보인다."
+   "미 법무부가 엔비디아 AI 칩을 중국으로 빼돌린 혐의로 중국인 기업 경영자를 기소했다. 법무부는 이 인물이 메가스피드(Megaspeed)를 대신해 수출 통제 대상 칩의 우회 반출에 관여했다고 밝혔다. 엔비디아는 최근 법무부 소환장 보도와 의회 조사로 압박을 받아 왔으며, 회사는 금지된 고객에게 고의로 칩을 판 적이 없다는 입장이다. 이번 기소는 미국의 대중 반도체 수출 통제 집행이 공급망 중간 유통 단계까지 겨누고 있음을 보여주는 사례로 풀이된다.",
+   "AI 안전을 둘러싼 업계의 움직임도 잇따랐다. 앤트로픽은 Claude가 널리 쓰이는 암호 체계를 깨는 새로운 방법을 연구·개발하는 데 쓰이지 못하도록 이용 정책을 제한했다. 같은 날 미 국가안보국(NSA)은 AI 연구소들에 암호 해독 연구 중단을 요청했다는 보도에 대해 AI 발전을 늦추려는 것은 아니라고 해명했다. 마이크로소프트는 의회에 AI 안전 규범 체계를 제안하며 일부 고위험 AI는 민간 기업이 보유하기에 너무 위험할 수 있다는 입장을 밝혔다.",
+   "AI 에이전트 생태계에서는 표준 경쟁이 본격화하는 모습이다. 엔비디아·마이크로소프트·OpenAI는 노션과 함께 서로 다른 AI 에이전트 간 데이터 교환을 쉽게 하는 컨소시엄을 꾸린다고 밝혔다. 앤트로픽의 MCP, 구글의 A2A 등 기존 표준이 이미 자리를 잡아가는 가운데, 대화 기록과 개인화 정보는 각 플랫폼에 남길 수 있도록 한 점이 특징이다.",
+   "이 밖에 아마존은 텍사스 오스틴에서 네 발 달린 배송 로봇을 시험하고 있다. AI 데이터센터의 칩 수요가 차량용 반도체 공급을 압박해 내년 신차 가격을 끌어올릴 수 있다는 분석도 나와, AI 투자 붐의 파급 효과가 산업 전반으로 번지고 있는 것으로 보인다."
   ],
   "sources": [
-   {"source": "Axios", "title": "Nvidia acknowledges \"material weaknesses in its internal control over financial reporting\"", "url": "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q"},
-   {"source": "CBS News", "title": "Tesla and SpaceX end merger talks after failing to reach agreement on terms, filing says", "url": "https://www.cbsnews.com/news/tesla-spacex-call-off-merger-discussions/"},
-   {"source": "Engadget", "title": "SpaceX and Tesla have ended those merger talks", "url": "https://www.engadget.com/2338102/spacex-and-tesla-have-ended-those-merger-talks/"},
-   {"source": "StockAnalysis", "title": "Nasdaq 100 falls 1.7% as Tesla sinks 11% and Nvidia extends slide", "url": "https://stockanalysis.com/news/nasdaq-100-falls-tesla-nvidia-ai-doubts/"},
-   {"source": "Meta", "title": "Introducing Muse: The World's First Personal AI Agent Built for Everyone", "url": "https://about.fb.com/news/2026/09/introducing-muse"}
-  ]}}
+   {
+    "source": "CNBC",
+    "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+    "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html"
+   },
+   {
+    "source": "CNBC",
+    "title": "Anthropic restricts Claude AI models from being used to break cryptography",
+    "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html"
+   },
+   {
+    "source": "TechCrunch",
+    "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+    "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+   },
+   {
+    "source": "The Star (Bloomberg/Reuters)",
+    "title": "Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable",
+    "url": "https://www.thestar.com.my/tech/tech-news/2026/12/08/nvidia-openai-microsoft-to-form-consortium-to-make-ai-agents-interoperable-bloomberg-news-reports"
+   },
+   {
+    "source": "CNBC",
+    "title": "Amazon testing four-legged delivery robots in Austin",
+    "url": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html"
+   }
+  ]
+ }
+}
