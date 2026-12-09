@@ -1,53 +1,58 @@
 {
- "date": "2026-12-09",
- "written": "2026-12-08T22:42:33Z",
+ "date": "2026-12-10",
+ "written": "2026-12-09T22:43:08Z",
  "market": {
-  "title": "마이크로소프트가 이끈 기술주 반등…연준 금리 인상 결정 앞두고 3대 지수 동반 상승",
+  "title": "연준 금리 인상에도 버틴 뉴욕증시…반도체지수 3%대 급등",
   "body": [
-   "8일(현지시간) 뉴욕증시는 연방공개시장위원회(FOMC) 회의 첫날 3대 지수가 모두 올랐다. S&P500은 0.48% 오른 7,257.08, 나스닥종합은 0.84% 오른 24,026.11, 다우는 0.63% 오른 50,738.80에 마감했다. 다우는 사흘 연속 하락을 끊었다. 전날 AI 관련 우려와 테슬라·스페이스X 합병 협상 철회 소식으로 기술주가 밀린 뒤 저가 매수가 들어온 영향으로 보인다. 변동성지수(VIX)는 6.15% 내린 21.83으로 불안 심리가 다소 누그러졌다.",
-   "반등은 소프트웨어와 대형 기술주가 주도했다. 마이크로소프트는 의회에 AI 안전 규범 체계를 제안했다는 소식과 함께 약 4% 올랐고, IBM도 하이브리드 클라우드·기업용 AI 기대로 6%대 강세를 보였다. 차터커뮤니케이션스와 컴캐스트 등 통신·미디어주도 크게 올랐다. 반면 반도체는 흐름이 엇갈렸다. 필라델피아 반도체지수는 0.65% 내린 8,933.82로 장을 마쳤고, 엔비디아는 미 법무부가 중국 업체로의 칩 우회 반출 혐의로 중국인 경영자를 기소했다는 소식 속에 반등에 동참하지 못했다. 러셀2000도 0.32% 하락해 상승세가 대형주에 집중된 모습이었다.",
-   "매크로 변수는 연준이었다. 시장은 9일 연준이 기준금리를 0.25%포인트 올릴 것으로 보고 있으며, 관심은 2027년 금리 경로와 새 성장 전망에 쏠려 있다. 미 10년물 국채금리는 5.004%로 전날과 같은 수준을 지켰고, 달러인덱스는 104.73으로 0.08% 올랐다. WTI는 배럴당 82.28달러로 0.85% 상승했고 금은 3,783.6달러로 보합권이었다. 마켓 데스크 심리 종합지수는 58.2로 '탐욕' 구간에 있다.",
-   "장 마감 후에는 시놉시스와 룰루레몬이 실적을 발표했다. 9일에는 연준 결정 외에도 엔비디아의 지연된 분기보고서(10-Q) 제출 기한과 브로드컴·어도비 실적이 겹쳐 있어, AI 반도체 투자 심리의 방향을 가늠할 분수령이 될 것으로 풀이된다."
+   "9일(현지시간) 뉴욕증시는 연방준비제도(연준)의 금리 인상이라는 악재 속에서도 보합권에서 장을 마쳤다. S&P500은 0.01% 오른 7,258.07, 나스닥은 0.16% 오른 24,063.38에 마감했고, 다우는 0.01% 내린 50,735.17로 거의 제자리였다. 연준은 올해 마지막 회의에서 만장일치로 기준금리를 0.25%p 올리고 내년에도 추가 인상 가능성을 시사했다. 장중 한때 주요 지수가 0.6% 넘게 밀렸지만 장 막판 반도체주를 중심으로 매수세가 살아나며 낙폭을 대부분 되돌렸다. 인상 자체는 어느 정도 예상됐던 만큼 불확실성 해소로 받아들인 측면이 있는 것으로 풀이된다.",
+   "업종별로는 반도체가 단연 돋보였다. 필라델피아 반도체지수는 3.29% 급등했다. 마이크론은 반도체법(CHIPS Act) 보조금과 연계된 2년간의 자사주 매입 제한이 풀리면서 두 자릿수 가까이 뛰어 상승을 주도했고, 엔비디아는 늦어졌던 분기보고서를 제출 기한 내에 냈다. 반면 마이크로소프트는 장중 3% 넘게 밀리는 등 대형 소프트웨어주는 상대적으로 약했다. 중소형주 중심의 러셀2000도 0.68% 올랐다.",
+   "매크로 지표는 증시에 우호적으로 움직였다. 미 10년물 국채금리는 0.067%p 내린 4.937%로 5%선 아래에 머물렀고, 달러인덱스도 0.16% 내린 104.58을 기록했다. 공포지수로 불리는 VIX는 5.04% 하락한 20.73으로 긴장이 다소 누그러졌다. WTI 유가는 배럴당 82.35달러로 보합, 금 선물은 1.62% 올랐고 비트코인은 5만 달러선을 되찾았다. 마켓 데스크 심리 종합지수는 59.7로 '탐욕' 구간에 있다.",
+   "장 마감 후에는 실적이 엇갈렸다. 브로드컴은 분기 AI 칩 매출이 전년 대비 245% 늘어난 223억 달러를 기록하고 다음 분기 AI 매출 가이던스로 260억 달러를 제시해 시간외에서 강세를 보였다. 반면 어도비는 2027회계연도 매출 전망이 기대에 못 미쳐 하락했고, 룰루레몬도 부진한 매출에 시간외에서 약세를 나타냈다."
   ],
   "watch": [
-   "00:00 미국 11월 기존주택판매 (10일)",
-   "04:00 FOMC 금리 결정·경제전망, 04:30 파월 의장 기자회견 (10일)",
-   "06:00경 브로드컴·어도비 실적 발표 (10일)"
+   "22:30 미국 11월 소비자물가지수(CPI)",
+   "22:30 미국 주간 신규 실업수당 청구건수",
+   "11일 새벽 코스트코 실적 발표(장 마감 후)"
   ]
  },
  "tech": {
-  "title": "엔비디아 칩 밀반출 기소, AI 안전 규범 경쟁…빅테크의 하루",
+  "title": "엔비디아 거버넌스 논란·브로드컴 맞춤형 칩 질주…AI 안전 규제 압박도 커져",
   "body": [
-   "미 법무부가 엔비디아 AI 칩을 중국으로 빼돌린 혐의로 중국인 기업 경영자를 기소했다. 법무부는 이 인물이 메가스피드(Megaspeed)를 대신해 수출 통제 대상 칩의 우회 반출에 관여했다고 밝혔다. 엔비디아는 최근 법무부 소환장 보도와 의회 조사로 압박을 받아 왔으며, 회사는 금지된 고객에게 고의로 칩을 판 적이 없다는 입장이다. 이번 기소는 미국의 대중 반도체 수출 통제 집행이 공급망 중간 유통 단계까지 겨누고 있음을 보여주는 사례로 풀이된다.",
-   "AI 안전을 둘러싼 업계의 움직임도 잇따랐다. 앤트로픽은 Claude가 널리 쓰이는 암호 체계를 깨는 새로운 방법을 연구·개발하는 데 쓰이지 못하도록 이용 정책을 제한했다. 같은 날 미 국가안보국(NSA)은 AI 연구소들에 암호 해독 연구 중단을 요청했다는 보도에 대해 AI 발전을 늦추려는 것은 아니라고 해명했다. 마이크로소프트는 의회에 AI 안전 규범 체계를 제안하며 일부 고위험 AI는 민간 기업이 보유하기에 너무 위험할 수 있다는 입장을 밝혔다.",
-   "AI 에이전트 생태계에서는 표준 경쟁이 본격화하는 모습이다. 엔비디아·마이크로소프트·OpenAI는 노션과 함께 서로 다른 AI 에이전트 간 데이터 교환을 쉽게 하는 컨소시엄을 꾸린다고 밝혔다. 앤트로픽의 MCP, 구글의 A2A 등 기존 표준이 이미 자리를 잡아가는 가운데, 대화 기록과 개인화 정보는 각 플랫폼에 남길 수 있도록 한 점이 특징이다.",
-   "이 밖에 아마존은 텍사스 오스틴에서 네 발 달린 배송 로봇을 시험하고 있다. AI 데이터센터의 칩 수요가 차량용 반도체 공급을 압박해 내년 신차 가격을 끌어올릴 수 있다는 분석도 나와, AI 투자 붐의 파급 효과가 산업 전반으로 번지고 있는 것으로 보인다."
+   "엔비디아가 늦어졌던 분기보고서(10-Q)를 미 증권거래위원회(SEC) 최종 기한 직전에 제출했다. 로이터는 이번 지연을 계기로 엔비디아의 내부 통제와 거버넌스, 그리고 중국향 칩 유출 문제를 둘러싼 당국의 감시가 강해지고 있다고 전했다. CNBC는 엔비디아가 그동안 성장을 우선하며 관리 체계를 뒤로 미뤄왔고 이제 그 대가를 치르고 있다고 짚었다. 수출 통제 점검을 피하려고 일부 서버 유통업체가 B300 서버 주문을 미국 내 데이터센터로 돌리고 있다는 보도까지 나오면서, 수출 규제 준수가 엔비디아의 핵심 리스크로 부각되는 모습이다.",
+   "브로드컴은 구글·메타 등 하이퍼스케일러용 맞춤형 AI 가속기(ASIC)와 네트워킹 칩 수요에 힘입어 분기 AI 칩 매출이 전년 대비 245% 늘었다고 밝혔다. 다음 분기 AI 매출 전망도 260억 달러로 제시했다. 엔비디아 GPU에 대한 의존을 줄이려는 빅테크의 자체 칩 전략이 본격적인 매출로 이어지고 있다는 신호로 풀이된다. 같은 흐름에서 아마존은 오픈웨이트 AI 모델과 이를 돌리기 위한 자체 칩을 함께 내놓는 전략을 강화하고 있다고 월스트리트저널이 보도했다.",
+   "AI 안전과 규제를 둘러싼 압박도 이어졌다. 오픈AI는 폭력과 관련된 위험 상황에서 ChatGPT가 더 일찍 개입하도록 하는 안전장치를 발표했다. 앞서 한 총기 사건과 관련해 오픈AI가 경고 신호를 놓쳤다는 월스트리트저널 보도가 나온 직후다. 워싱턴에서는 트럼프 대통령이 AI를 활용한 해킹 위협을 두고 AI 자문단, 기업 경영진과 회의를 가졌고, 엘리자베스 워런 상원의원은 빅테크를 겨냥한 새 AI 규제 추진에 나섰다.",
+   "수요 측면에서는 신중론도 고개를 든다. 테크크런치는 AI 사용 비용이 떨어질수록 사용량이 폭증한다는 이른바 'AI의 제번스 역설'이 힘을 잃고 있을 수 있다고 분석했다. 빅테크의 막대한 AI 설비투자가 언제까지 이어질지에 대한 논쟁이 다시 불붙는 모습이다."
   ],
   "sources": [
    {
-    "source": "CNBC",
-    "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
-    "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html"
+    "source": "Reuters",
+    "title": "Nvidia files delayed quarterly report as governance, China chip scrutiny mounts",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDZCY2lJcjQ2ckh0RWRMaS1LZU1xSG5lX2JwQjk4VE1XWjk3WFNkNFREc2VTWHlrOXNNOW4zS3lMdG1IQmtTcEQtUTllX09CZHZLaHZJdHV4YlpaaHpSWHN6ZnBWd1VhZFloS25EVy1YVThfS09FbDFiMEJsSjU1bDFlRkhCUGZrSk5lZkRUZk5xeUFsVFhQRWNwcVo3bGJjWGM3emhlU0N0N3ktQlVnS0FXSWo5OFluMi1sc2EycUI?oc=5"
    },
    {
     "source": "CNBC",
-    "title": "Anthropic restricts Claude AI models from being used to break cryptography",
-    "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html"
+    "title": "Nvidia prioritized growth over governance. Now it's paying the price",
+    "url": "https://www.cnbc.com/2026/12/09/nvidia-jensen-huang-governance-controls.html"
+   },
+   {
+    "source": "CNBC",
+    "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+    "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
+   },
+   {
+    "source": "CNBC",
+    "title": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
+    "url": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html"
+   },
+   {
+    "source": "Reuters",
+    "title": "Trump meets with AI advisers, corporate executives about AI-powered hacks",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWldOQ1RDaGVwZzczb2JGcUdqc0EwXzBqSlZ4ejlxRE5wTnJ1Z2UzT1V1alluS2ExNVF2Z0hwU0M3OF9nb25MWWVZNC1rdG1aQ2oyYVFMTGhKTGNBbEJUWlhpRC03LWx6TFlBLWFDREpFaHV3T1VRRUdIWGFQQy1OaFZqazVOaUlRWElzSkpNX1RsVzhPcjdNM3Y0N1RHZlVLYVNMbmFZdGtSNVk2X2NRS0VaYnlXX2RJ?oc=5"
    },
    {
     "source": "TechCrunch",
-    "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-    "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
-   },
-   {
-    "source": "The Star (Bloomberg/Reuters)",
-    "title": "Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable",
-    "url": "https://www.thestar.com.my/tech/tech-news/2026/12/08/nvidia-openai-microsoft-to-form-consortium-to-make-ai-agents-interoperable-bloomberg-news-reports"
-   },
-   {
-    "source": "CNBC",
-    "title": "Amazon testing four-legged delivery robots in Austin",
-    "url": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html"
+    "title": "AI's Jevons paradox may be losing steam",
+    "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/"
    }
   ]
  }
