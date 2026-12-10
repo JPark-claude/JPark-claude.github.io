@@ -1,58 +1,52 @@
 {
- "date": "2026-12-10",
- "written": "2026-12-09T22:43:08Z",
+ "date": "2026-12-11",
+ "written": "2026-12-10T22:43:17Z",
  "market": {
-  "title": "연준 금리 인상에도 버틴 뉴욕증시…반도체지수 3%대 급등",
+  "title": "물가·금리 인상 충격에 AI 인프라 불안까지…뉴욕증시 3% 안팎 급락",
   "body": [
-   "9일(현지시간) 뉴욕증시는 연방준비제도(연준)의 금리 인상이라는 악재 속에서도 보합권에서 장을 마쳤다. S&P500은 0.01% 오른 7,258.07, 나스닥은 0.16% 오른 24,063.38에 마감했고, 다우는 0.01% 내린 50,735.17로 거의 제자리였다. 연준은 올해 마지막 회의에서 만장일치로 기준금리를 0.25%p 올리고 내년에도 추가 인상 가능성을 시사했다. 장중 한때 주요 지수가 0.6% 넘게 밀렸지만 장 막판 반도체주를 중심으로 매수세가 살아나며 낙폭을 대부분 되돌렸다. 인상 자체는 어느 정도 예상됐던 만큼 불확실성 해소로 받아들인 측면이 있는 것으로 풀이된다.",
-   "업종별로는 반도체가 단연 돋보였다. 필라델피아 반도체지수는 3.29% 급등했다. 마이크론은 반도체법(CHIPS Act) 보조금과 연계된 2년간의 자사주 매입 제한이 풀리면서 두 자릿수 가까이 뛰어 상승을 주도했고, 엔비디아는 늦어졌던 분기보고서를 제출 기한 내에 냈다. 반면 마이크로소프트는 장중 3% 넘게 밀리는 등 대형 소프트웨어주는 상대적으로 약했다. 중소형주 중심의 러셀2000도 0.68% 올랐다.",
-   "매크로 지표는 증시에 우호적으로 움직였다. 미 10년물 국채금리는 0.067%p 내린 4.937%로 5%선 아래에 머물렀고, 달러인덱스도 0.16% 내린 104.58을 기록했다. 공포지수로 불리는 VIX는 5.04% 하락한 20.73으로 긴장이 다소 누그러졌다. WTI 유가는 배럴당 82.35달러로 보합, 금 선물은 1.62% 올랐고 비트코인은 5만 달러선을 되찾았다. 마켓 데스크 심리 종합지수는 59.7로 '탐욕' 구간에 있다.",
-   "장 마감 후에는 실적이 엇갈렸다. 브로드컴은 분기 AI 칩 매출이 전년 대비 245% 늘어난 223억 달러를 기록하고 다음 분기 AI 매출 가이던스로 260억 달러를 제시해 시간외에서 강세를 보였다. 반면 어도비는 2027회계연도 매출 전망이 기대에 못 미쳐 하락했고, 룰루레몬도 부진한 매출에 시간외에서 약세를 나타냈다."
+   "10일(현지시간) 뉴욕증시는 3대 지수가 일제히 3% 안팎 밀리며 큰 폭으로 하락했다. 다우지수는 3.13% 떨어진 49,148.59로 5만 선을 내줬고, S&P500은 2.91% 내린 7,046.57, 나스닥종합지수는 3.03% 하락한 23,334.34에 마감했다. 러셀2000도 2.99% 빠졌다. 전날 연방준비제도(Fed)가 기준금리를 0.25%p 올리며 내년 추가 인상 가능성을 열어둔 상황에서, 11월 소비자물가지수(CPI)가 전년 대비 3.7% 오른 것으로 나와 물가 목표(2%)와의 거리가 여전히 멀다는 점이 확인됐다. 수치 자체는 예상과 크게 다르지 않았지만 '인상 사이클이 2027년까지 이어질 수 있다'는 우려를 키운 것으로 풀이된다.",
+   "매도세의 또 다른 축은 AI 인프라였다. 엔비디아가 투자한 영국 데이터센터 개발사 엔스케일이 자금 조달 문제로 미국 웨스트버지니아의 대형 데이터센터 공사를 사실상 멈추면서, AI 설비투자를 떠받쳐 온 자금 흐름에 대한 의구심이 번졌다. 필라델피아 반도체지수는 4.69% 급락했고, 엔비디아는 지연 제출한 분기 보고서에서 수출통제 관련 벌금 가능성과 내부통제 문제를 밝힌 데다 젠슨 황 CEO를 둘러싼 논란까지 겹치며 5% 안팎 떨어졌다. 코어위브 등 네오클라우드 업체와 데이터센터 장비 수요 기대가 컸던 캐터필러도 크게 밀리며, AI 투자 둔화 우려가 기술주 밖으로 번진 모습이었다.",
+   "매크로 지표에서는 위험 회피 심리가 뚜렷했다. 변동성지수(VIX)는 26.53% 뛴 26.23으로 올라섰고, 달러인덱스는 0.97% 오른 105.67을 기록했다. 미 10년물 국채금리는 4.929%로 0.008%p 내려 큰 변화가 없었다. WTI는 0.78% 내린 배럴당 81.37달러, 금은 2.54% 하락한 3,705.40달러였으며, 비트코인은 4만7천 달러 선까지 6%대 급락했다. 다만 마감 데이터를 반영한 마켓 데스크 심리 종합지수는 50.2로 아직 '중립' 구간에 머물러 있다.",
+   "시장의 시선은 금요일로 다가온 미 연방정부 임시예산 시한으로 옮겨가고 있다. 의회가 내년 3월까지의 단기 예산안을 논의 중이지만, 처리되지 않으면 12일부터 일부 정부 기능이 멈출 수 있어 변동성 요인으로 남아 있다. 이날 장 마감 후에는 코스트코가 실적을 발표했다."
   ],
   "watch": [
-   "22:30 미국 11월 소비자물가지수(CPI)",
-   "22:30 미국 주간 신규 실업수당 청구건수",
-   "11일 새벽 코스트코 실적 발표(장 마감 후)"
+   "23:30 뉴욕증시 개장 — 급락 이후 반도체·AI 인프라주 흐름",
+   "(토) 14:00 미 연방정부 임시예산 시한 만료 — 셧다운 여부"
   ]
  },
  "tech": {
-  "title": "엔비디아 거버넌스 논란·브로드컴 맞춤형 칩 질주…AI 안전 규제 압박도 커져",
+  "title": "엔스케일 공사 중단이 드러낸 AI 데이터센터 '자금 병목'…엔비디아는 유통 구조 손질",
   "body": [
-   "엔비디아가 늦어졌던 분기보고서(10-Q)를 미 증권거래위원회(SEC) 최종 기한 직전에 제출했다. 로이터는 이번 지연을 계기로 엔비디아의 내부 통제와 거버넌스, 그리고 중국향 칩 유출 문제를 둘러싼 당국의 감시가 강해지고 있다고 전했다. CNBC는 엔비디아가 그동안 성장을 우선하며 관리 체계를 뒤로 미뤄왔고 이제 그 대가를 치르고 있다고 짚었다. 수출 통제 점검을 피하려고 일부 서버 유통업체가 B300 서버 주문을 미국 내 데이터센터로 돌리고 있다는 보도까지 나오면서, 수출 규제 준수가 엔비디아의 핵심 리스크로 부각되는 모습이다.",
-   "브로드컴은 구글·메타 등 하이퍼스케일러용 맞춤형 AI 가속기(ASIC)와 네트워킹 칩 수요에 힘입어 분기 AI 칩 매출이 전년 대비 245% 늘었다고 밝혔다. 다음 분기 AI 매출 전망도 260억 달러로 제시했다. 엔비디아 GPU에 대한 의존을 줄이려는 빅테크의 자체 칩 전략이 본격적인 매출로 이어지고 있다는 신호로 풀이된다. 같은 흐름에서 아마존은 오픈웨이트 AI 모델과 이를 돌리기 위한 자체 칩을 함께 내놓는 전략을 강화하고 있다고 월스트리트저널이 보도했다.",
-   "AI 안전과 규제를 둘러싼 압박도 이어졌다. 오픈AI는 폭력과 관련된 위험 상황에서 ChatGPT가 더 일찍 개입하도록 하는 안전장치를 발표했다. 앞서 한 총기 사건과 관련해 오픈AI가 경고 신호를 놓쳤다는 월스트리트저널 보도가 나온 직후다. 워싱턴에서는 트럼프 대통령이 AI를 활용한 해킹 위협을 두고 AI 자문단, 기업 경영진과 회의를 가졌고, 엘리자베스 워런 상원의원은 빅테크를 겨냥한 새 AI 규제 추진에 나섰다.",
-   "수요 측면에서는 신중론도 고개를 든다. 테크크런치는 AI 사용 비용이 떨어질수록 사용량이 폭증한다는 이른바 'AI의 제번스 역설'이 힘을 잃고 있을 수 있다고 분석했다. 빅테크의 막대한 AI 설비투자가 언제까지 이어질지에 대한 논쟁이 다시 불붙는 모습이다."
+   "영국 데이터센터 개발사 엔스케일이 미국 웨스트버지니아에 짓고 있던 8기가와트 규모 '모나크 컴퓨트 캠퍼스'의 공사를 단계적으로 줄이며 사실상 중단했다. 회사는 프로젝트 파이낸싱을 마무리하는 동안의 '관리된 감속'이라고 설명했지만, 시장 여건 때문에 자금 조달이 늦어지고 있다며 내년 1분기 마무리를 목표로 제시했다. 이 캠퍼스는 초기 1.38기가와트 가운데 약 3분의 1을 앤트로픽에 공급할 예정이었고, 앤트로픽은 이곳에 들어설 엔비디아 칩 사용에 최대 450억 달러를 쓰겠다고 밝힌 바 있다. 지분 투자와 GPU 재판매 가격 보증 등으로 데이터센터 자금줄 역할을 해온 엔비디아의 이른바 '순환 금융' 구조가 한계에 부딪힌 사례로 해석되면서 AI 버블 논쟁이 다시 불붙었다.",
+   "엔비디아는 지연 제출한 분기 보고서에서 네오클라우드 파트너들의 자금 조달 지연, 부지·전력 확보 차질, 공급과 수요를 맞추는 어려움을 위험 요인으로 적시했다. 또 대만의 한 고객사로 나간 수출통제 품목과 관련해 상당한 벌금이 부과될 수 있다고 밝히고, 내부 재무통제를 더 이상 신뢰해서는 안 된다고 공시했다. 젠슨 황 CEO는 칩의 중국 우회 반입 의혹을 받는 싱가포르 업체 메가스피드 출신 인사와의 관계에 대해 '심각한 개인적 실수'라며 사과하고, 지역 클라우드 업체에 칩을 파는 대신 완성형 시스템을 공급하되 소유권은 엔비디아가 유지하는 방식으로 유통 구조를 바꾸겠다고 밝혔다. 칩이 최종적으로 어디서 쓰이는지 직접 관리하겠다는 뜻으로, 미 의회의 수출통제 압박에 대응하는 조치로 보인다.",
+   "반면 맞춤형 AI 칩을 앞세운 브로드컴은 강한 분기 실적을 내놨다. 분기 매출이 전년 대비 97% 늘었고, AI 칩 수요를 바탕으로 시장 예상을 웃도는 가이던스를 제시했으며, 배당을 11% 올리고 200억 달러 규모 자사주 매입도 승인했다. 범용 GPU를 둘러싼 불확실성이 커지는 가운데 빅테크들의 자체 칩 수요는 여전히 견조하다는 신호로 풀이된다.",
+   "AI 안전과 서비스 경쟁도 이어졌다. 마이크로소프트의 브래드 스미스 사장은 AI가 일으킨 사고가 60일 안에 핵심 기반시설을 타격할 수 있다며 '빌린 시간 위에 살고 있다'고 경고했다. 오픈AI는 사용자를 대신해 전화를 걸어주는 ChatGPT 신기능 'Dots'를 시험 중인 것으로 알려지는 등, 에이전트형 AI를 실생활 업무로 넓히려는 경쟁이 계속되고 있다."
   ],
   "sources": [
    {
-    "source": "Reuters",
-    "title": "Nvidia files delayed quarterly report as governance, China chip scrutiny mounts",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDZCY2lJcjQ2ckh0RWRMaS1LZU1xSG5lX2JwQjk4VE1XWjk3WFNkNFREc2VTWHlrOXNNOW4zS3lMdG1IQmtTcEQtUTllX09CZHZLaHZJdHV4YlpaaHpSWHN6ZnBWd1VhZFloS25EVy1YVThfS09FbDFiMEJsSjU1bDFlRkhCUGZrSk5lZkRUZk5xeUFsVFhQRWNwcVo3bGJjWGM3emhlU0N0N3ktQlVnS0FXSWo5OFluMi1sc2EycUI?oc=5"
-   },
-   {
-    "source": "CNBC",
-    "title": "Nvidia prioritized growth over governance. Now it's paying the price",
-    "url": "https://www.cnbc.com/2026/12/09/nvidia-jensen-huang-governance-controls.html"
-   },
-   {
-    "source": "CNBC",
-    "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
-    "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
-   },
-   {
-    "source": "CNBC",
-    "title": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
-    "url": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html"
-   },
-   {
-    "source": "Reuters",
-    "title": "Trump meets with AI advisers, corporate executives about AI-powered hacks",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWldOQ1RDaGVwZzczb2JGcUdqc0EwXzBqSlZ4ejlxRE5wTnJ1Z2UzT1V1alluS2ExNVF2Z0hwU0M3OF9nb25MWWVZNC1rdG1aQ2oyYVFMTGhKTGNBbEJUWlhpRC03LWx6TFlBLWFDREpFaHV3T1VRRUdIWGFQQy1OaFZqazVOaUlRWElzSkpNX1RsVzhPcjdNM3Y0N1RHZlVLYVNMbmFZdGtSNVk2X2NRS0VaYnlXX2RJ?oc=5"
-   },
-   {
     "source": "TechCrunch",
-    "title": "AI's Jevons paradox may be losing steam",
-    "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/"
+    "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+    "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+   },
+   {
+    "source": "Reuters",
+    "title": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMFdwQ1hZNjZFSll1OGNwYk90MmV5YnRPX25YMkJjTG5EWXdQSjdqekJocWQwS2ZYbXJVUHN5bXdla1dlbkdBOVdmd0tfSWU2a2tHeEJvMHdPQUM0bHVmajJEQXB6NjlaVUpJb1BoaGh1RF9TU3Y5MkxJazhpcTlNVThxSXV1eUc5LUVnSWQyZ1NkWXJfZmFOWWR5WlhqWVg4R2pxU01KNWctZ2JaYnAxMmppTmZTVFhDN2ZNNw?oc=5"
+   },
+   {
+    "source": "Decrypt",
+    "title": "Nvidia Shares Fall as Jensen Huang Faces Fresh Scrutiny Over AI Chip Smuggling to China",
+    "url": "https://decrypt.co/384983/nvidia-shares-fall-jensen-huang-scrutiny-ai-chip-china"
+   },
+   {
+    "source": "Yahoo Finance",
+    "title": "Broadcom Shares Rise as Quarterly Revenue Increases 97% and AI Chip Demand Supports Above-Consensus Guidance",
+    "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-shares-rise-quarterly-revenue-104840799.html"
+   },
+   {
+    "source": "Fortune",
+    "title": "‘Living on borrowed time’: Microsoft President Brad Smith says an AI accident could hit critical infrastructure within 60 days",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPOWNHaFBMQ2FHbVlYcE1uZkFYeHd5bk0xTk1GbEZibk1KNEpfR2FWZUlfUEIwSDJVZXF4bWJUTWdZbjNFZnBnc1U1c0ZiQUQ3SVdkdjJzalU4TnY0NVB6ZmdGQXVuV3VnTmFIaEFkRTN6QlJvMjBxU05lcm1JTWlodEJwV0dFZlg4S3Joanl3RQ?oc=5"
    }
   ]
  }
