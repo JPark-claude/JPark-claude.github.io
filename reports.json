@@ -1,6 +1,219 @@
 {
   "weeks": [
     {
+      "week": "2026-12-12",
+      "written": "2026-12-11T23:38:49Z",
+      "overview": "이번 주 리포트는 FOMC 금리 인상과 미국 10년물 5% 안팎의 고금리 속에서도 2027년 미국 증시 강세 전망을 유지하되, '실적과 현금흐름으로 증명하는 선별 장세'를 강조한 점이 공통이다. Wells Fargo(8,200~8,400)·RBC(8,050)·Morgan Stanley(8,700)가 지수 상승을 점쳤고, BlackRock은 AI 도입 기업 선별과 채권 비중 재평가를 제시했다. 반도체에서는 Goldman Sachs가 2027~28년 데이터센터 투자 지속을 주장한 반면 Citi는 AMD 목표가를 낮추는 등 AI주 변동성이 반영됐다. 이번 주에는 확인 가능한 국내 증권사의 미국 시장·기업 리포트를 찾지 못해 해외 리포트만 실었고, 무료 원문 중 Vanguard 자료는 11월 발간본이다.",
+      "items": [
+        {
+          "rank": 1,
+          "region": "해외",
+          "broker": "BlackRock (자산운용)",
+          "title": "Weekly commentary: 2027 Outlook – A consequential juncture",
+          "date": "2026-12-07",
+          "category": "미국 증시",
+          "tickers": [],
+          "must": false,
+          "summary": "BlackRock Investment Institute는 지난주 발표한 2027년 전망을 이번 주 금리·시장 상황에 맞춰 주간 코멘터리로 정리했다. 미국 10년물 금리가 5% 안팎으로 올라선 환경에서 AI 도입 기업 선별, 채권 비중 재평가, 포트폴리오 폭 넓히기를 세 가지 주제로 제시했다.",
+          "points": [
+            "미국 10년물 국채금리 약 5% (2022년 3% 미만에서 상승)",
+            "주간 기준 S&P 500 보합, 나스닥 +0.24% — 주 후반 AI주 매도",
+            "시장은 12/9 FOMC에서 금리 인상을 거의 확실시하는 상황으로 진단",
+            "전술적 견해: 미국 주식·미국 단기국채·신흥국 현지통화 채권 비중확대, 유로존 국채·장기 투자등급 회사채 비중축소"
+          ],
+          "why": "FOMC 주간에 나온 대형 운용사의 공식 시장 견해이며 원문 PDF를 무료로 받을 수 있다.",
+          "views": null,
+          "url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
+          "url_label": "리포트 페이지",
+          "files": [
+            {
+              "label": "원문 PDF",
+              "url": "https://www.blackrock.com/us/individual/literature/market-commentary/weekly-investment-commentary-en-us-20261207-2027-outlook-a-consequential-juncture.pdf",
+              "type": "pdf"
+            }
+          ],
+          "access": "무료 원문"
+        },
+        {
+          "rank": 2,
+          "region": "해외",
+          "broker": "Wells Fargo",
+          "title": "2027년 말 S&P 500 8,200~8,400 — '실적이 밸류에이션을 정당화해야 하는 해'",
+          "date": "2026-12-08",
+          "category": "미국 증시",
+          "tickers": [],
+          "must": false,
+          "summary": "Wells Fargo Investment Institute(Sameer Samana)와 자산관리 부문(Darrell Cronk)은 2027년에도 강세장이 이어질 것으로 보되, 유동성·멀티플 확장보다 매출·마진·현금흐름 같은 펀더멘털이 주가를 좌우할 것이라고 봤다. 같은 날 Morgan Stanley의 Mike Wilson도 CNBC 인터뷰에서 2027년 목표 8,700을 재확인했다.",
+          "points": [
+            "Wells Fargo 2027년 말 S&P 500 목표 8,200~8,400",
+            "소수 대형주가 2027년 이익 성장의 큰 몫을 담당할 것으로 보고 고품질 대형주 선호 — '약세가 아니라 더 선별적'",
+            "Morgan Stanley Wilson: 목표 8,700, 이르면 6월 도달 가능, 약세 시나리오 6,200(AI 붕괴+경기침체)",
+            "Wilson은 11월에 새 경기순환적 강세장이 시작됐다고 평가"
+          ],
+          "why": "FOMC 직전 미국 대형 증권사 두 곳의 2027년 지수 전망이 한꺼번에 나와 시장 방향 판단에 참고가 된다.",
+          "views": null,
+          "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-2027-outlook-morgan-stanley-sees-8-700-wells-fargo-says-earnings-must-justify-stock-valuations/cN5jjZTR9vg",
+          "url_label": "보도 기사",
+          "files": [],
+          "access": "원문 비공개 · 보도 요약"
+        },
+        {
+          "rank": 3,
+          "region": "해외",
+          "broker": "Citi",
+          "title": "AMD 목표가 800→720달러 하향, 매수 유지",
+          "date": "2026-12-10",
+          "category": "테크 기업",
+          "tickers": [
+            "AMD"
+          ],
+          "must": true,
+          "summary": "Citi의 Atif Malik은 AMD 목표주가를 800달러에서 720달러로 10% 낮추면서 매수 의견은 유지했다. 보도에는 Citi가 밝힌 구체적 하향 이유가 나오지 않으며, 이번 주 AI 반도체주 약세 속에 나온 조정이다.",
+          "points": [
+            "목표가 800달러 → 720달러(-10%), 투자의견 매수 유지",
+            "보도 시점 AMD 주가 약 412달러 — 새 목표가도 현 주가를 크게 웃돎",
+            "하향 이후 AMD 주가가 지지선을 밑돌았다는 보도가 뒤따름"
+          ],
+          "why": "고정 종목 AMD에 대해 이번 주 나온 대형 증권사 목표가 변경이다.",
+          "views": null,
+          "url": "https://www.gurufocus.com/news/9250997/amd-price-target-lowered-to-720-by-citigroup",
+          "url_label": "보도 기사",
+          "files": [],
+          "access": "원문 비공개 · 보도 요약"
+        },
+        {
+          "rank": 4,
+          "region": "해외",
+          "broker": "Mizuho",
+          "title": "클라우드플레어 목표가 375→415달러 상향 — 포스트 양자 암호 수요",
+          "date": "2026-12-07",
+          "category": "테크 기업",
+          "tickers": [
+            "NET"
+          ],
+          "must": true,
+          "summary": "Mizuho의 Gregg Moskowitz는 클라우드플레어 목표주가를 375달러에서 415달러로 올리고 Outperform 의견을 유지했다. 미 NSA의 포스트 양자 암호 전환 촉구를 계기로 이르면 2027년부터 다년간의 사이버보안 지출 사이클이 시작될 수 있다고 봤다.",
+          "points": [
+            "목표가 375달러 → 415달러, Outperform 유지(당일 종가 362.30달러 대비 약 15% 위)",
+            "3분기 매출 7억8,250만 달러로 39% 증가 — Akamai 6%, Zscaler 20%보다 높은 성장",
+            "클라우드플레어는 자체 포스트 양자 전환 목표를 2029년에서 2027년으로 앞당김",
+            "415달러는 2028년 EPS 추정치 2.52달러의 약 165배"
+          ],
+          "why": "고정 종목 NET에 대한 이번 주 목표가 상향 리포트다.",
+          "views": null,
+          "url": "https://www.tikr.com/blog/mizuho-raises-its-cloudflare-target-to-415-on-the-post-quantum-push-is-it-still-too-low",
+          "url_label": "보도 기사",
+          "files": [],
+          "access": "원문 비공개 · 보도 요약"
+        },
+        {
+          "rank": 5,
+          "region": "해외",
+          "broker": "Goldman Sachs",
+          "title": "AI 데이터센터 투자 2027·2028년에도 견조 — 매수 추천 AI 관련 6종목",
+          "date": "2026-12-03",
+          "category": "테크 기업",
+          "tickers": [
+            "NVDA",
+            "AMD",
+            "AVGO",
+            "AMAT",
+            "LRCX"
+          ],
+          "must": false,
+          "summary": "Goldman Sachs의 James Schneider는 데이터센터 수요가 2027년에 정점을 찍는다는 시장 우려가 틀렸다며 2027·2028년에도 투자가 견조할 것으로 봤다. 엔비디아·AMD·브로드컴을 주요 수혜주로, 어플라이드머티어리얼즈·램리서치를 장비 쪽 성장주로 꼽았다(보도 12/8).",
+          "points": [
+            "2027년 약 35GW 규모 데이터센터 건설 예상, 리스크는 상대적으로 낮다고 평가",
+            "2028년 최소 35GW 추가, 계획대로면 55~60GW 가능",
+            "메모리·첨단 로직 호조로 반도체 장비(WFE)는 2028년까지 강세 전망",
+            "주(州) 차원의 데이터센터 건설 유예 논의는 우려하지 않는다는 입장"
+          ],
+          "why": "AI 투자 사이클 지속 여부라는 이번 주 시장 핵심 논쟁에 대한 대형 증권사의 견해이며 AMD도 포함된다.",
+          "views": null,
+          "url": "https://www.businessinsider.jp/article/2612-goldman-sachs-ai-stocks-to-buy-nvda-mu-adi/",
+          "url_label": "보도 기사",
+          "files": [],
+          "access": "원문 비공개 · 보도 요약"
+        },
+        {
+          "rank": 6,
+          "region": "해외",
+          "broker": "RBC Capital Markets",
+          "title": "Higher ground, harder climb: 2027 outlook for US equities",
+          "date": "2026-12-01",
+          "category": "미국 증시",
+          "tickers": [],
+          "must": false,
+          "summary": "RBC는 2027년 말 S&P 500 목표를 8,050으로 제시했다. 가치주·소형주를 선호하고 금융·헬스케어 비중확대, 기술주는 중립으로 두는 등 지수 상승 속에서도 순환매를 예상했다.",
+          "points": [
+            "2027년 말 목표 8,050 — 후행 PER 18.81배 × 예상 EPS 429달러",
+            "AAII 순강세 4주 평균 약 -11.85%, 과거 이 수준 뒤 12개월 수익률 평균 약 15.1%",
+            "미국 10년물이 약 6.02%를 넘으면 크로스에셋 모델이 역사적 약세 구간에 진입",
+            "저점이 아직 아니라면 14~20% 추가 하락 가능성도 제시"
+          ],
+          "why": "지난주 목록에 없던 대형 증권사의 2027년 지수 전망으로, 금리 임계치를 수치로 제시했다.",
+          "views": null,
+          "url": "https://www.rbccm.com/en/insights/2026/12/higher-ground-harder-climb-2027-outlook-for-us-equities",
+          "url_label": "리포트 페이지",
+          "files": [],
+          "access": "원문 비공개 · 보도 요약"
+        },
+        {
+          "rank": 7,
+          "region": "해외",
+          "broker": "Jefferies",
+          "title": "마벨 목표가 450→250달러 하향, 매수 유지",
+          "date": "2026-12-02",
+          "category": "테크 기업",
+          "tickers": [
+            "MRVL"
+          ],
+          "must": true,
+          "summary": "이번 주 새 리포트가 없어 가장 최근 리포트(12/02)를 실었다. Jefferies의 Blayne Curtis는 3분기 실적을 '또 한 번의 강한 분기'라고 평가하면서도 목표주가를 450달러에서 250달러로 크게 낮추고 매수 의견을 유지했다. 광통신 사이클이 얼마나 지속될지가 논쟁거리라고 언급했다.",
+          "points": [
+            "3분기 매출 31.6억 달러(+52%), 데이터센터 매출 26.5억 달러(+75%, 매출의 84%)",
+            "4분기 매출 가이던스 39억 달러 — LSEG 컨센서스 37.5억 달러 상회",
+            "2028 회계연도 매출 전망 220억 달러 이상으로 상향(10월 200억 달러)",
+            "Lumentum 인수는 2027년 말 완료 예정 — 인수 가치 논란이 목표가 하향 배경으로 거론"
+          ],
+          "why": "고정 종목 MRVL의 가장 최근 대형 증권사 목표가 변경(지난주 UBS·모건스탠리와 다른 리포트)이다.",
+          "views": null,
+          "url": "https://247wallst.com/investing/2026/12/02/marvell-falls-6-despite-raised-outlook-as-jefferies-cuts-price-target-to-250-from-450-lumentum-drops-6-nvidia-dips/",
+          "url_label": "보도 기사",
+          "files": [],
+          "access": "원문 비공개 · 보도 요약"
+        },
+        {
+          "rank": 8,
+          "region": "해외",
+          "broker": "Vanguard (자산운용)",
+          "title": "AI, markets and the economy: what could 2027 bring for investors?",
+          "date": "2026-11",
+          "category": "미국 증시",
+          "tickers": [],
+          "must": false,
+          "summary": "11월에 나온 Vanguard 2027년 전망 요약본으로, 이번 주 새로 나온 리포트는 아니지만 무료 원문을 받을 수 있어 실었다. AI 투자가 2027년에도 강하게 이어지며 미국 성장을 받치겠지만, AI 구축에서 본격 활용 단계로 넘어가는 시점은 불확실하다고 봤다.",
+          "points": [
+            "미국 주식 향후 3~5년 연율 기대수익률 약 5~8%",
+            "2027년 미국 성장률 약 3%, 일부는 AI 투자 덕분",
+            "2027년 말 기준금리 약 4.4% 전망"
+          ],
+          "why": "보수적 장기 기대수익률을 제시한 대형 운용사 전망으로, 증권사들의 높은 지수 목표와 비교해 볼 만하다.",
+          "views": null,
+          "url": "https://www.vanguard.co.uk/content/dam/intl/europe/documents/en/ai-markets-and-the-economy-what-could-2027-bring-for-investors.pdf",
+          "url_label": "리포트 페이지",
+          "files": [
+            {
+              "label": "원문 PDF",
+              "url": "https://www.vanguard.co.uk/content/dam/intl/europe/documents/en/ai-markets-and-the-economy-what-could-2027-bring-for-investors.pdf",
+              "type": "pdf"
+            }
+          ],
+          "access": "무료 원문"
+        }
+      ]
+    },
+    {
       "week": "2026-12-05",
       "written": "2026-12-04T23:38:49Z",
       "overview": "이번 주는 씨티가 2027년 S&P 500 목표(8,300)를 내면서 월가 주요 증권사의 내년 지수 전망이 8,200~9,000 범위로 대부분 정리됐다. 운용사 전망에서는 블랙록이 미국 주식을 비중확대로 올리면서도 AI 인프라보다 'AI 도입 기업'을 선호한다고 밝히는 등, AI 설비투자의 회수 가능성과 부채 조달을 경계하는 목소리가 공통적으로 나왔다. 개별 종목에서는 마벨이 사상 최대 실적에도 증권사 평가가 엇갈렸고, 반도체 급락 속에서 BofA는 AMD 목표가를 올렸다. 이번 주에는 국내 증권사의 미국 관련 리포트를 확인하지 못해 해외 리포트로만 구성했으며, 무료 원문 2건 중 JP모건자산운용 전망은 11월 발간 자료다.",
