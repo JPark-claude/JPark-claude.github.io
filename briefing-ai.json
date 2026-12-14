@@ -1,52 +1,53 @@
 {
- "date": "2026-12-12",
- "written": "2026-12-11T22:42:47Z",
+ "date": "2026-12-15",
+ "written": "2026-12-14T22:42:47Z",
  "market": {
-  "title": "브로드컴 9% 급등에 나스닥 1% 반등…유가 6% 급락 속 다우는 약보합",
+  "title": "AI 투자 부담에 반도체 3% 급락…뉴욕 3대 지수 1%대 하락, 장 마감 후 오라클 호실적",
   "body": [
-   "11일(현지시간) 뉴욕증시는 전날의 급락을 일부 되돌리며 혼조세로 마감했다. 나스닥종합지수는 1.09% 오른 23,587.96, S&P500은 0.27% 상승한 7,066.17에 장을 마쳤다. 반면 다우지수는 0.31% 내린 48,993.88로 이틀째 5만 선 아래에 머물렀고, 러셀2000도 0.26% 밀렸다. 전날 연준의 금리 인상과 AI 인프라 자금 우려가 겹치며 3대 지수가 3% 안팎 급락한 뒤라 기술주 중심의 저가 매수가 유입된 것으로 풀이된다. 다만 상승이 대형 기술주에 집중돼 반등의 폭은 좁았다는 평가다.",
-   "반등을 이끈 것은 반도체였다. 브로드컴이 AI 칩 매출 전망을 밝게 제시하면서 8.72% 급등해 반도체 업종 전반의 투자심리를 되살렸고, 마이크론도 장중 큰 폭으로 올랐다. 시장에서는 AI 인프라를 '공급하는' 기업과 막대한 설비투자를 '집행하는' 기업을 구분해 보려는 움직임이 나타난 것으로 보인다. 반면 델은 공급망 변화 보도에 8.85% 떨어졌다. 업종별로는 유가 급락의 영향으로 에너지주가 약세를 보였고 셰브런이 5.53% 하락한 반면, 연료비 부담 완화 기대에 유나이티드항공이 10.81% 오르는 등 항공주가 강세를 보였다.",
-   "매크로 변수 가운데 가장 눈에 띈 것은 유가였다. 서부텍사스산원유(WTI)는 6% 가까이 떨어져 배럴당 77달러 안팎으로 8월 초 이후 최저 수준까지 내려왔다. 중동 긴장 완화 기대와 수요 둔화 우려가 함께 작용한 것으로 풀이되며, 물가 부담을 덜어줄 수 있다는 점에서 주목된다. 미 10년물 국채 금리는 4.9% 안팎에서 큰 변화가 없었고, 변동성지수(VIX)는 11% 넘게 내려 23선으로 낮아졌다. 금값은 온스당 3,750달러 안팎에서 보합권이었다. 시장 심리 종합지수는 53.2로 '중립' 구간에 머물렀다.",
-   "주간으로는 연준의 0.25%p 인상과 2027년 추가 인상 시사, 11월 소비자물가(전년 대비 3.7%) 확인, AI 데이터센터 자금 조달 우려가 한꺼번에 겹친 변동성 큰 한 주였다. 고금리 장기화 전망 속에서 연말 랠리 기대가 약해졌다는 시각도 나온다."
+   "14일(현지시간) 뉴욕 증시는 장 초반 상승분을 지키지 못하고 일제히 1%대 하락 마감했다. S&P 500은 1.15% 내린 6,984.58로 7,000선을 다시 내줬고, 나스닥은 1.18% 하락한 23,308.75, 다우는 1.01% 내린 48,499.55에 거래를 마쳤다. 다우는 장 초반 오름세를 보였지만 매도세가 다시 강해지며 하락 전환했다. 장 마감 후 예정된 오라클 실적을 앞두고 AI 인프라 투자 규모와 높은 밸류에이션을 실적이 정당화할 수 있을지에 대한 의구심이 커진 것이 주된 배경으로 풀이된다. 변동성지수(VIX)는 5.85% 오른 24.61로 불안 심리가 짙어졌다.",
+   "낙폭은 반도체에서 가장 컸다. 필라델피아 반도체지수는 3.07% 급락해 시장 전체 하락폭의 세 배 가까이 떨어졌고, 엔비디아가 3%가량, 마이크론이 2%대 하락하는 등 AI 관련 대형주 전반에 차익실현 매물이 쏟아졌다. 메타와 마이크로소프트도 각각 4%, 3% 가까이 밀리며 빅테크 약세를 이끌었다. 반면 테슬라는 중국에서 완전자율주행(FSD) 기능이 확대된다는 보도에 3%대 상승하며 역행했고, 업종별로는 유틸리티가 강세를 보이는 등 방어적 흐름이 나타났다. 러셀 2000도 0.97% 내려 중소형주 역시 하락을 피하지 못했다.",
+   "매크로 변수는 엇갈렸다. 미 10년물 국채금리는 0.024%p 내린 4.859%로 소폭 하락했지만 달러 인덱스는 0.37% 오른 105.905를 기록했다. WTI 유가는 배럴당 77.31달러로 0.14% 오르는 데 그쳤고, 금은 1.53% 내린 3,686.5달러, 비트코인은 3.94% 하락한 45,710달러 수준으로 위험자산 전반에서 매도 압력이 확인됐다. 이번 주 물가 지표와 연준 관련 일정을 앞두고 경계감이 이어지는 모습이며, 마켓 데스크 심리 종합지수는 50.6으로 '중립' 구간에 머물렀다.",
+   "장 마감 후 발표된 오라클 실적은 시장 예상을 웃돌았다. 클라우드 매출이 큰 폭으로 늘고 가이던스도 기대 이상으로 제시되면서, AI 수요에 대한 우려를 일부 덜어낼 수 있을지 주목된다. 블룸버그는 오라클 호실적이 아시아 기술주에 지지 요인이 될 수 있다고 전했다. 이번 주 후반 예정된 마이크론 실적도 AI 반도체 투자 흐름을 가늠할 시험대가 될 것으로 보인다."
   ],
   "watch": [
-   "주말 — 미국 증시 휴장, 의회 임시예산(정부 셧다운 방지) 처리 여부",
-   "다음 주 금요일(18일) — 일본은행 통화정책 결정"
+   "23:30 뉴욕 개장 – 오라클 실적 이후 AI·반도체주 반응",
+   "이번 주 – 생산자물가(PPI) 등 물가 지표와 연준 인사 발언",
+   "이번 주 – 마이크론 실적 발표"
   ]
  },
  "tech": {
-  "title": "오픈AI 'GPT-6.3 아스트라' 공개, 엔비디아는 칩 밀수·대중 수출 논란에 '임대 모델' 꺼내",
+  "title": "오라클 클라우드 80% 급성장, OpenAI·구글은 'AI 에이전트' 경쟁 가열",
   "body": [
-   "오픈AI가 11일(현지시간) 새 주력 모델 'GPT-6.3 아스트라'를 공개했다. 오디오와 영상을 기본적으로 인식하는 기능과 최대 24시간 동안 작업을 이어가는 '지속(Persistent) 모드'를 내세웠다. 직전 모델이 미지근한 반응을 얻은 데다 매출 성장 둔화 보도가 이어진 상황이어서, 앤트로픽 등 경쟁사와의 격차를 좁히기 위한 반격 카드로 풀이된다.",
-   "엔비디아는 첨단 AI 칩의 중국 유입 논란에 대응해 칩을 판매하는 대신 지역 클라우드 사업자에 임대해 소유권을 유지하는 방식을 차세대 '베라 루빈'부터 도입하겠다는 구상을 내놓은 것으로 전해졌다. 젠슨 황 CEO가 의회에서 칩 밀수 가능성을 언급하고 의원들의 강도 높은 질의를 받은 가운데, 미 의회는 중국 기업이 해외 데이터센터를 통해 엔비디아 칩을 빌려 쓰는 '원격 접근' 우회로를 막는 방안을 추진하고 있다. 규제 대응이 엔비디아의 사업 모델과 고객 부담에 어떤 영향을 줄지가 관심사로 떠올랐다.",
-   "반도체 쪽에서는 브로드컴이 주목받았다. 분기 매출이 전년 대비 두 배 가까이 늘고 AI 칩 매출 전망을 높게 제시하면서, 맞춤형 AI 가속기(ASIC) 수요가 엔비디아 GPU와 함께 성장 축으로 자리 잡고 있다는 평가가 나온다. 반면 영국 엔스케일이 앤트로픽 연계 웨스트버지니아 데이터센터 공사를 자금 조달 문제로 멈춘 사례는 AI 인프라 투자 속도가 자금 여건에 좌우될 수 있음을 보여준다.",
-   "앤트로픽은 내부 차세대 모델('모델 7')과 관련해 고위험 AI 위험이 커졌다는 경고를 내놓으며 안전성 논쟁을 다시 불러일으켰다. 같은 날 타임지는 다리오 아모데이 앤트로픽 CEO를 '올해의 인물'로 선정한 것으로 보도됐다."
+   "오라클이 시장 예상을 웃도는 분기 실적과 가이던스를 내놨다. CNBC에 따르면 클라우드 매출이 80% 급증하며 성장을 이끌었고, 텍사스 대형 데이터센터 완공 소식도 함께 전해졌다. 최근 AI 인프라 투자의 수익성과 부채 부담에 대한 의구심이 커지던 시점이라, 오라클의 수치는 AI 데이터센터 수요가 여전히 견조하다는 신호로 받아들여질 수 있다는 해석이 나온다.",
+   "AI 에이전트 경쟁도 한층 뜨거워졌다. OpenAI는 사용자가 말로 컴퓨터를 조작할 수 있게 하는 새 기능 '스카이다이브(Skydive)'를 공개했다. 음성 명령으로 화면을 빠르게 제어하는 '컴퓨터 사용' 기능으로, 챗봇을 넘어 실제 작업을 대신 수행하는 방향으로 경쟁의 축이 옮겨가고 있음을 보여준다. 구글도 같은 날 제미나이(Gemini) AI 에이전트를 대대적으로 개편하며 경쟁 서비스에 맞불을 놨다.",
+   "애플은 애플워치용 AI 청취 기능인 '시리 리캡(Siri Recap)'과 '라이브 리와인드(Live Rewind)'를 최신 소프트웨어 업데이트에 넣지 않고 출시를 미뤘다. 회사는 피드백을 반영하기 위한 조치라고 설명했지만, 경쟁사들이 AI 기능을 빠르게 내놓는 가운데 애플의 AI 일정이 또 한 번 늦춰졌다는 점에서 시장의 시선이 쏠릴 것으로 보인다.",
+   "AI 스타트업으로의 자금 유입은 계속되고 있다. AI 검색 업체 퍼플렉시티는 엔비디아가 참여한 투자 라운드에서 350억 달러의 기업가치를 인정받았다. 한편 미국 의회에서는 중국으로의 AI 칩 수출과 중국 AI 기업 투자를 금지하는 법안이 공화당 상원의원에 의해 발의됐고, G20 무대에서는 반도체 장비 수출 통제를 둘러싼 미국과 네덜란드의 이견이 드러났다는 보도도 나와 기술 규제 논의가 다시 부각되는 모습이다."
   ],
   "sources": [
    {
-    "source": "Reuters",
-    "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0l3WVFGajh6ZTVmYzdkd19Mcy1jVDg3ZXJVMUtuSjNBRm9YM01Pd0tOaW85YXkxNTlIaGtELVZ3c1dJVTlqZ296Q1NHWEFGTXhjV0E3SEFqTENiQm5nM2VVZ1VFV3J0U1daZEhVWS1xMkgyWGpEX1AtNXdnZjdqNEFtTHJvRjI5LXJ3QndKYzh2Rk80NXNfMUExd0hDUEtHd1U5azBTeFlJdw?oc=5"
+    "source": "CNBC",
+    "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+    "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
    },
    {
-    "source": "Fortune",
-    "title": "US lawmakers crack down on smuggled chips and China's remote-access loophole",
-    "url": "https://fortune.com/2026/12/09/us-lawmakers-crack-down-on-smuggled-chips-china-remote-access-loophole-american-data-centers/"
+    "source": "TechCrunch",
+    "title": "OpenAI's Skydive offers high-speed voice-controlled computer use",
+    "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
    },
    {
-    "source": "TechRepublic",
-    "title": "Jensen Huang Tells Senate He Suspects Nvidia Chips Smuggled Into China",
-    "url": "https://www.techrepublic.com/article/news-nvidia-senate-chip-smuggling-apac-china/"
+    "source": "CNBC",
+    "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
+    "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html"
    },
    {
-    "source": "The Motley Fool",
-    "title": "Stock Market Today, Dec. 11: Broadcom Jumps Nearly 9% as Nasdaq Bounces, but Dow Slips",
-    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/"
+    "source": "TechCrunch",
+    "title": "Apple says Siri Recap and Live Rewind won't ship with its latest software update",
+    "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
    },
    {
-    "source": "The Motley Fool",
-    "title": "Why Broadcom Stock Is Jumping Again",
-    "url": "https://www.fool.com/investing/2026/12/11/why-broadcom-stock-is-jumping-again/"
+    "source": "TechCrunch",
+    "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+    "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
    }
   ]
  }
