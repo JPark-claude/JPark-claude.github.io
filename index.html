@@ -169,6 +169,11 @@ button.primary:hover{color:var(--surface);filter:brightness(1.08)}
 .addform{display:none;flex-wrap:wrap;gap:8px;align-items:center;padding-top:4px}
 .editing .addform{display:flex}
 .addform input{width:110px}
+.wl-empty{padding:14px 0;color:var(--muted);font-size:13.5px}
+.ghsync{display:none;flex-wrap:wrap;gap:8px;align-items:center;padding-top:8px}
+.editing .ghsync{display:flex}
+.ghsync input{width:220px;font-family:var(--font-mono)}
+.sync-state{font-size:12.5px;color:var(--muted)}
 #add-t{font-family:var(--font-mono);text-transform:uppercase}
 
 .tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
@@ -474,13 +479,19 @@ body{overflow-x:hidden}
         <div id="wl"></div>
         <form class="addform" id="addform">
           <input id="add-t" placeholder="티커" maxlength="16" required>
-          <input id="add-n" placeholder="이름">
+          <input id="add-n" placeholder="이름 (한글)">
+          <input id="add-en" placeholder="영문명 (뉴스 검색용)">
           <select id="add-g" aria-label="그룹"></select>
           <input id="add-newg" placeholder="새 그룹 이름">
           <button class="primary" type="submit">추가</button>
-          <button type="button" id="reset-btn">기본 목록으로</button>
+          <button type="button" id="reset-btn">전체 비우기</button>
         </form>
-        <p class="note">티커를 누르면 TradingView 차트가 새 창으로 열려요. 해외 종목은 TSE:5802처럼 거래소를 붙여 넣으세요. 목록은 이 브라우저에만 저장돼요.</p>
+        <div class="ghsync" id="ghsync">
+          <input id="gh-token" type="password" placeholder="GitHub 토큰 (github_pat_…)" autocomplete="off">
+          <button type="button" id="gh-save">연결</button>
+          <span class="sync-state" id="sync-state"></span>
+        </div>
+        <p class="note">목록은 저장소의 tickers.json에 저장돼 모든 기기에서 같아요. 종목을 추가·삭제하면 뉴스 수집이 바로 다시 돌아 1~2분 뒤 뉴스 탭에 반영돼요. 해외 종목은 TSE:5802처럼 거래소를 붙여 넣으세요.</p>
       </section>
     </div>
   </section>
@@ -789,17 +800,32 @@ body{overflow-x:hidden}
   function secType(t, type){ return SEC + encodeURIComponent(t) + "&type=" + encodeURIComponent(type); }
 
   /* ================= watchlist data ================= */
-  var WL_KEY = "md-watch-v2";
-  var DEFAULT_WL = [
-    {g:"핵심 종목", items:[["NVDA","엔비디아"],["PLTR","팔란티어"],["AVGO","브로드컴"],["STM","ST마이크로"],["INTC","인텔"],["MRVL","마벨"],["MPWR","모놀리식 파워"]]},
-    {g:"반도체 장비", items:[["ASML","ASML"],["AMAT","어플라이드 머티리얼즈"],["LRCX","램리서치"]]},
-    {g:"광통신", items:[["FN","파브리넷"],["COHR","코히런트"],["LITE","루멘텀"],["GLW","코닝"],["AAOI","어플라이드 옵토"],["POET","POET 테크놀로지스"],["LWLG","라이트웨이브 로직"]]},
-    {g:"InP 기판·소재", items:[["AXTI","AXT"],["TSE:5802","스미토모 전기"],["TSE:5016","JX 어드밴스드 메탈"],["TSE:4004","레조낙"]]},
-    {g:"우주 통신", items:[["ASTS","AST 스페이스모바일"]]}
-  ];
+  /* 관심 종목의 원본은 저장소의 tickers.json. 이 브라우저에는 마지막 목록만 캐시해 둔다. */
+  var WL_KEY = "md-watch-v3";
+  var YH = {"TSE":".T","KRX":".KS","KOSDAQ":".KQ","HKEX":".HK","LSE":".L","TWSE":".TW","XETR":".DE","TSX":".TO","ASX":".AX"};
+  function yahooOf(t){ var m = t.split(":"); return m.length === 2 && YH[m[0]] ? m[1] + YH[m[0]] : null; }
+  function toGroups(list){
+    var gs = [], idx = {};
+    (list || []).forEach(function(tk){
+      if (!tk || !tk.t) return;
+      var g = tk.g || "관심 종목";
+      if (!(g in idx)){ idx[g] = gs.length; gs.push({g: g, items: []}); }
+      gs[idx[g]].items.push([tk.t, tk.ko || tk.t, tk.en || "", tk.yahoo || ""]);
+    });
+    return gs;
+  }
+  function toList(gs){
+    var out = [];
+    gs.forEach(function(g){ g.items.forEach(function(it){
+      var o = {t: it[0], ko: it[1] || it[0], en: it[2] || (it[1] && /^[\x00-\x7F]+$/.test(it[1]) ? it[1] : it[0]), g: g.g};
+      var y = it[3] || yahooOf(it[0]); if (y) o.yahoo = y;
+      out.push(o);
+    }); });
+    return out;
+  }
   var wl;
   try { wl = JSON.parse(store.get(WL_KEY)) || null; } catch(e){ wl = null; }
-  if (!Array.isArray(wl)) wl = JSON.parse(JSON.stringify(DEFAULT_WL));
+  if (!Array.isArray(wl)) wl = [];
   function allItems(){ var a = []; wl.forEach(function(g){ g.items.forEach(function(it){ a.push(it); }); }); return a; }
   function nameOf(t){ var f = allItems().filter(function(it){ return it[0] === t; })[0]; return f ? f[1] : ""; }
 
@@ -1432,10 +1458,31 @@ body{overflow-x:hidden}
   }
 
   /* ================= watchlist UI ================= */
-  function saveWL(){ store.set(WL_KEY, JSON.stringify(wl)); renderSymChips(); if (active === "home") views.home(); }
+  var TOKEN_KEY = "md-gh-token", REPO_API = "https://api.github.com/repos/JPark-claude/JPark-claude.github.io/contents/tickers.json";
+  var syncState = document.getElementById("sync-state");
+  function setSync(msg){ syncState.textContent = msg; }
+  function b64(str){ return btoa(unescape(encodeURIComponent(str))); }
+  function pushTickers(){
+    var tok = store.get(TOKEN_KEY);
+    if (!tok){ setSync("GitHub 토큰을 연결해야 모든 기기에 저장돼요. 지금은 이 브라우저에만 바뀌었어요."); return; }
+    var hd = {"Authorization": "Bearer " + tok, "Accept": "application/vnd.github+json"};
+    var body = JSON.stringify(toList(wl), null, 2) + "\n";
+    setSync("저장 중…");
+    fetch(REPO_API + "?ref=main&ts=" + Date.now(), {headers: hd, cache: "no-store"})
+      .then(function(r){ if (r.status === 401) throw new Error("토큰이 맞지 않아요"); if (!r.ok && r.status !== 404) throw new Error("읽기 실패 " + r.status); return r.ok ? r.json() : {}; })
+      .then(function(cur){
+        var req = {message: "관심 종목 갱신", content: b64(body), branch: "main"};
+        if (cur.sha) req.sha = cur.sha;
+        return fetch(REPO_API, {method: "PUT", headers: hd, body: JSON.stringify(req)});
+      })
+      .then(function(r){ if (!r.ok) throw new Error(r.status === 403 || r.status === 404 ? "토큰 권한(Contents: Read and write)을 확인하세요" : "저장 실패 " + r.status); setSync("저장됨 · 1~2분 뒤 뉴스가 갱신돼요"); })
+      .catch(function(e){ setSync("저장 못 함: " + e.message); });
+  }
+  function saveWL(sync){ store.set(WL_KEY, JSON.stringify(wl)); renderSymChips(); if (active === "home") views.home(); if (sync) pushTickers(); }
   var wlBox = document.getElementById("wl"), gSel = document.getElementById("add-g");
   function renderWL(){
     wlBox.textContent = ""; gSel.textContent = "";
+    if (!wl.length) wlBox.appendChild(el("div", {"class":"wl-empty"}, "관심 종목이 비어 있어요. '편집'을 눌러 알고 싶은 종목을 추가하세요."));
     wl.forEach(function(group, gi){
       gSel.appendChild(el("option", {value: String(gi)}, group.g));
       if (!group.items.length) return;
@@ -1459,34 +1506,52 @@ body{overflow-x:hidden}
         del.addEventListener("click", function(){
           wl[gi].items.splice(ii, 1);
           if (!wl[gi].items.length) wl.splice(gi, 1);
-          saveWL(); renderWL();
+          saveWL(true); renderWL();
         });
         row.appendChild(del);
         box.appendChild(row);
       });
       wlBox.appendChild(box);
     });
-    gSel.appendChild(el("option", {value:"new"}, "새 그룹…"));
+    gSel.appendChild(el("option", {value:"new"}, wl.length ? "새 그룹…" : "관심 종목"));
   }
   renderWL();
+  /* 저장소의 최신 목록을 불러와 반영 (다른 기기에서 바꾼 것도 따라온다) */
+  fetch("tickers.json?ts=" + Math.floor(Date.now() / 60000), {cache:"no-store"})
+    .then(function(r){ return r.ok ? r.json() : null; })
+    .then(function(list){
+      if (!Array.isArray(list)) return;
+      var remote = toGroups(list);
+      if (JSON.stringify(toList(remote)) === JSON.stringify(toList(wl))) return;
+      wl = remote; saveWL(false); renderWL();
+    }).catch(function(){});
   var panel = document.getElementById("wl-panel"), editBtn = document.getElementById("edit-btn");
   editBtn.addEventListener("click", function(){ var on = panel.classList.toggle("editing"); editBtn.textContent = on ? "완료" : "편집"; });
+  var tokIn = document.getElementById("gh-token");
+  if (store.get(TOKEN_KEY)) setSync("GitHub 연결됨");
+  document.getElementById("gh-save").addEventListener("click", function(){
+    var v = tokIn.value.trim();
+    if (!v){ store.set(TOKEN_KEY, ""); setSync("연결 해제됨"); return; }
+    store.set(TOKEN_KEY, v); tokIn.value = ""; setSync("GitHub 연결됨");
+  });
   document.getElementById("addform").addEventListener("submit", function(ev){
     ev.preventDefault();
     var t = clean(document.getElementById("add-t").value); if (!t) return;
+    if (allItems().some(function(it){ return it[0] === t; })){ setSync(t + "는 이미 목록에 있어요"); return; }
     var n = document.getElementById("add-n").value.trim() || t;
+    var en = document.getElementById("add-en").value.trim();
     var gv = gSel.value, gi;
-    if (gv === "new"){ wl.push({g: document.getElementById("add-newg").value.trim() || "기타", items:[]}); gi = wl.length - 1; }
+    if (gv === "new"){ wl.push({g: document.getElementById("add-newg").value.trim() || (wl.length ? "기타" : "관심 종목"), items:[]}); gi = wl.length - 1; }
     else gi = parseInt(gv, 10);
-    wl[gi].items.push([t, n]);
-    saveWL(); renderWL(); gSel.value = String(gi);
-    ["add-t","add-n","add-newg"].forEach(function(id){ document.getElementById(id).value = ""; });
+    wl[gi].items.push([t, n, en, yahooOf(t) || ""]);
+    saveWL(true); renderWL(); gSel.value = String(gi);
+    ["add-t","add-n","add-en","add-newg"].forEach(function(id){ document.getElementById(id).value = ""; });
   });
   var resetArmed = false, resetBtn = document.getElementById("reset-btn");
   resetBtn.addEventListener("click", function(){
-    if (!resetArmed){ resetArmed = true; resetBtn.textContent = "한 번 더 누르면 초기화"; setTimeout(function(){ resetArmed = false; resetBtn.textContent = "기본 목록으로"; }, 3000); return; }
-    wl = JSON.parse(JSON.stringify(DEFAULT_WL)); saveWL(); renderWL();
-    resetArmed = false; resetBtn.textContent = "기본 목록으로";
+    if (!resetArmed){ resetArmed = true; resetBtn.textContent = "한 번 더 누르면 전체 삭제"; setTimeout(function(){ resetArmed = false; resetBtn.textContent = "전체 비우기"; }, 3000); return; }
+    wl = []; saveWL(true); renderWL();
+    resetArmed = false; resetBtn.textContent = "전체 비우기";
   });
 
   /* ================= market tiles → chart tab ================= */
