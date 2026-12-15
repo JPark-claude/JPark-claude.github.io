@@ -25,6 +25,11 @@
       "date": "2026-12-02",
       "value": 8.0,
       "source": "AAII 강세 42.7% / 약세 34.7% (TheStreet Pro 12/3 보도)"
+    },
+    {
+      "date": "2026-12-09",
+      "value": 5.7,
+      "source": "AAII 강세 41.5% / 약세 35.8%"
     }
   ],
   "naaim": [
@@ -47,6 +52,11 @@
       "date": "2026-12-02",
       "value": 48.6,
       "source": "NAAIM (TheStreet Pro 12/4 보도)"
+    },
+    {
+      "date": "2026-12-09",
+      "value": 57.3,
+      "source": "NAAIM (palmafutures 12/13 주간 정리, 전주 48.6)"
     }
   ]
 }

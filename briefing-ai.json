@@ -1,53 +1,59 @@
 {
- "date": "2026-12-15",
- "written": "2026-12-14T22:42:47Z",
+ "date": "2026-12-16",
+ "written": "2026-12-15T22:42:41Z",
  "market": {
-  "title": "AI 투자 부담에 반도체 3% 급락…뉴욕 3대 지수 1%대 하락, 장 마감 후 오라클 호실적",
+  "title": "물가 부담에 다우 1.6% 급락…다우·나스닥, 올해 상승분 모두 반납",
   "body": [
-   "14일(현지시간) 뉴욕 증시는 장 초반 상승분을 지키지 못하고 일제히 1%대 하락 마감했다. S&P 500은 1.15% 내린 6,984.58로 7,000선을 다시 내줬고, 나스닥은 1.18% 하락한 23,308.75, 다우는 1.01% 내린 48,499.55에 거래를 마쳤다. 다우는 장 초반 오름세를 보였지만 매도세가 다시 강해지며 하락 전환했다. 장 마감 후 예정된 오라클 실적을 앞두고 AI 인프라 투자 규모와 높은 밸류에이션을 실적이 정당화할 수 있을지에 대한 의구심이 커진 것이 주된 배경으로 풀이된다. 변동성지수(VIX)는 5.85% 오른 24.61로 불안 심리가 짙어졌다.",
-   "낙폭은 반도체에서 가장 컸다. 필라델피아 반도체지수는 3.07% 급락해 시장 전체 하락폭의 세 배 가까이 떨어졌고, 엔비디아가 3%가량, 마이크론이 2%대 하락하는 등 AI 관련 대형주 전반에 차익실현 매물이 쏟아졌다. 메타와 마이크로소프트도 각각 4%, 3% 가까이 밀리며 빅테크 약세를 이끌었다. 반면 테슬라는 중국에서 완전자율주행(FSD) 기능이 확대된다는 보도에 3%대 상승하며 역행했고, 업종별로는 유틸리티가 강세를 보이는 등 방어적 흐름이 나타났다. 러셀 2000도 0.97% 내려 중소형주 역시 하락을 피하지 못했다.",
-   "매크로 변수는 엇갈렸다. 미 10년물 국채금리는 0.024%p 내린 4.859%로 소폭 하락했지만 달러 인덱스는 0.37% 오른 105.905를 기록했다. WTI 유가는 배럴당 77.31달러로 0.14% 오르는 데 그쳤고, 금은 1.53% 내린 3,686.5달러, 비트코인은 3.94% 하락한 45,710달러 수준으로 위험자산 전반에서 매도 압력이 확인됐다. 이번 주 물가 지표와 연준 관련 일정을 앞두고 경계감이 이어지는 모습이며, 마켓 데스크 심리 종합지수는 50.6으로 '중립' 구간에 머물렀다.",
-   "장 마감 후 발표된 오라클 실적은 시장 예상을 웃돌았다. 클라우드 매출이 큰 폭으로 늘고 가이던스도 기대 이상으로 제시되면서, AI 수요에 대한 우려를 일부 덜어낼 수 있을지 주목된다. 블룸버그는 오라클 호실적이 아시아 기술주에 지지 요인이 될 수 있다고 전했다. 이번 주 후반 예정된 마이크론 실적도 AI 반도체 투자 흐름을 가늠할 시험대가 될 것으로 보인다."
+   "15일(현지시간) 뉴욕 증시는 이틀 연속 하락했다. 다우는 1.62% 내린 47,713.51로 낙폭이 가장 컸고, S&P 500은 1.30% 하락한 6,893.46, 나스닥은 0.87% 내린 23,106.43에 마감했다. 이로써 다우와 나스닥은 올해 상승분을 모두 반납했고, 다우는 8월 고점 대비 10% 넘게 떨어진 조정 국면에 들어섰다. 11월 생산자물가 가운데 식품과 에너지를 뺀 근원 지표가 0.4% 오르면서 연준이 1월에 금리를 추가로 올릴 수 있다는 경계감이 커진 영향으로 풀이된다.",
+   "AI 관련주는 방향이 엇갈렸다. 전날 장 마감 후 호실적을 내놓은 오라클은 10% 가까이 뛰었지만 시장 전체를 끌어올리지는 못했다. 엔비디아는 일부 AI 칩의 중국 출하를 멈췄다는 보도 속에 3.56% 하락해 지난해 5월 이후 가장 낮은 종가를 기록했다. 다만 AMD와 브로드컴은 약세 흐름을 비켜가 필라델피아 반도체지수의 낙폭은 0.52%에 그쳤다. 매도세는 은행주로 번졌고, 유가 하락에 에너지 업종이 특히 부진했다. 러셀 2000도 1.34% 내렸다.",
+   "금리 인상 우려에도 미 10년물 국채금리는 0.020%p 내린 4.839%를 기록했고, 달러 인덱스도 0.12% 하락한 105.798로 쉬어 갔다. WTI는 1.81% 내린 배럴당 76.12달러였고, 금은 0.96% 올라 온스당 3,724.9달러가 됐다. 비트코인은 장중 4만5,000달러 부근까지 밀렸다. 변동성지수(VIX)는 3.21% 오른 25.40으로 불안 심리가 이어졌다. 전날 밤 집계된 마켓 데스크 심리 종합지수는 49.8로 '중립'이지만 일주일 전 57.6보다는 뚜렷이 낮아졌다.",
+   "오늘 밤 나올 소매판매는 미국 소비가 얼마나 버티고 있는지 보여줄 지표이고, 17일(현지시간)로 예정된 마이크론 실적은 AI 메모리 수요를 가늠할 잣대가 될 것으로 보인다."
   ],
   "watch": [
-   "23:30 뉴욕 개장 – 오라클 실적 이후 AI·반도체주 반응",
-   "이번 주 – 생산자물가(PPI) 등 물가 지표와 연준 인사 발언",
-   "이번 주 – 마이크론 실적 발표"
+   "22:30 미국 11월 소매판매",
+   "23:30 뉴욕 증시 개장 – 이틀 연속 하락 이후 흐름",
+   "17일(현지시간) 마이크론 실적 발표 예정"
   ]
  },
  "tech": {
-  "title": "오라클 클라우드 80% 급성장, OpenAI·구글은 'AI 에이전트' 경쟁 가열",
+  "title": "엔비디아, 허용된 AI 칩도 중국 출하 중단…워싱턴은 수출 통제 추궁",
   "body": [
-   "오라클이 시장 예상을 웃도는 분기 실적과 가이던스를 내놨다. CNBC에 따르면 클라우드 매출이 80% 급증하며 성장을 이끌었고, 텍사스 대형 데이터센터 완공 소식도 함께 전해졌다. 최근 AI 인프라 투자의 수익성과 부채 부담에 대한 의구심이 커지던 시점이라, 오라클의 수치는 AI 데이터센터 수요가 여전히 견조하다는 신호로 받아들여질 수 있다는 해석이 나온다.",
-   "AI 에이전트 경쟁도 한층 뜨거워졌다. OpenAI는 사용자가 말로 컴퓨터를 조작할 수 있게 하는 새 기능 '스카이다이브(Skydive)'를 공개했다. 음성 명령으로 화면을 빠르게 제어하는 '컴퓨터 사용' 기능으로, 챗봇을 넘어 실제 작업을 대신 수행하는 방향으로 경쟁의 축이 옮겨가고 있음을 보여준다. 구글도 같은 날 제미나이(Gemini) AI 에이전트를 대대적으로 개편하며 경쟁 서비스에 맞불을 놨다.",
-   "애플은 애플워치용 AI 청취 기능인 '시리 리캡(Siri Recap)'과 '라이브 리와인드(Live Rewind)'를 최신 소프트웨어 업데이트에 넣지 않고 출시를 미뤘다. 회사는 피드백을 반영하기 위한 조치라고 설명했지만, 경쟁사들이 AI 기능을 빠르게 내놓는 가운데 애플의 AI 일정이 또 한 번 늦춰졌다는 점에서 시장의 시선이 쏠릴 것으로 보인다.",
-   "AI 스타트업으로의 자금 유입은 계속되고 있다. AI 검색 업체 퍼플렉시티는 엔비디아가 참여한 투자 라운드에서 350억 달러의 기업가치를 인정받았다. 한편 미국 의회에서는 중국으로의 AI 칩 수출과 중국 AI 기업 투자를 금지하는 법안이 공화당 상원의원에 의해 발의됐고, G20 무대에서는 반도체 장비 수출 통제를 둘러싼 미국과 네덜란드의 이견이 드러났다는 보도도 나와 기술 규제 논의가 다시 부각되는 모습이다."
+   "엔비디아가 현행 미국 수출 규정상 판매할 수 있는 AI 칩까지 중국 출하를 멈췄다고 로이터가 소식통을 인용해 보도했다. 테크크런치에 따르면 중단 대상은 L20, RTX 프로 5000, RTX 프로 6000D 등 4종이다. 12월로 잡혀 있던 신제품 RTX 프로 5500의 출하도 취소됐는데, 연산 성능이 미국의 통제 기준을 넘을 수 있다는 점이 이유 중 하나로 전해졌다. 바이트댄스와 알리바바, 텐센트는 이 제품을 사려고 모두 350억 달러 넘게 준비해 둔 것으로 알려졌다.",
+   "이번 조치는 규정 자체보다 강해진 감시의 영향으로 보인다. 엔비디아는 지난달에도 새 수출 통제에 맞춰 동남아 일부 국가로 가는 출하를 멈춘 것으로 보도됐다. 같은 날 미 상원에서는 의원들이 러트닉 상무장관에게 중국 관련 반도체 정책을 따져 물었고, 러트닉 장관은 바이든 전 행정부에 책임을 돌렸다고 로이터가 전했다. 합법적인 제품도 정치적 부담 때문에 팔기 어려워질 수 있다는 점에서, 중국 고객사의 조달 계획에도 불확실성이 커진 것으로 풀이된다.",
+   "AI를 어떻게 관리할지를 둘러싼 논의도 갈라지고 있다. 더힐에 따르면 OpenAI는 미 의회에 연방 및 국제 차원의 AI 기구를 두자고 제안했다. 반면 트럼프 대통령은 G20에서 국제적인 AI 규칙에 반대했고, 시진핑 주석과 유럽 정상들은 협력을 촉구했다고 로이터는 보도했다. 당분간 나라마다 다른 규제에 대응해야 하는 상황이 이어질 가능성이 있다.",
+   "데이터센터의 전력 사용은 새로운 쟁점으로 떠올랐다. 미국 민주당 상원의원들이 AI 데이터센터의 전력 사용량에 세금을 매기는 법안을 발의했다. 블룸버그는 진보파와 중도파가 함께 추진한다고 전했다. 실제 입법까지 갈지는 불투명하지만, AI 인프라 확대의 비용을 누가 부담할지를 정치권이 본격적으로 묻기 시작했다는 의미가 있다.",
+   "유럽에서는 테슬라가 주행보조 시스템에 대한 유럽연합(EU)의 승인을 받았다고 CNBC가 보도했다. 유럽 당국의 논의는 안전성 우려 속에 지난달 한 차례 미뤄진 바 있다. 테슬라로서는 미국 밖에서 주행보조 소프트웨어 사업을 넓힐 발판을 얻은 셈으로 풀이된다."
   ],
   "sources": [
    {
+    "source": "TechCrunch",
+    "title": "Nvidia reportedly pauses AI chip shipments to China",
+    "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china"
+   },
+   {
+    "source": "Reuters",
+    "title": "Lutnick blames Biden as US senators scrutinize his China chip record",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ1A4TUZyTldtMHJnQ2UwNDB1Z240OE9TQ0p3V1NadlNSeXhUdmpidElfc0pIdVBxZUVSWDdyTFQwbGNRZXVEMU5qSENPdGN6Zms4LURBT3B5YlNEV0lTSHltV0QtQlJra0N3WlhoTU5sOVlHc1dsR1BkY3p1Vm5welFGLWV2aGlGYzMyeXFvRjJiZDZmU0VSVVloOHZtSlBXV2RYRjNBUjFMQW9USnRKeUlqNWt4QTlzcHc?oc=5"
+   },
+   {
+    "source": "The Hill",
+    "title": "OpenAI pitches Congress on federal, international AI panel",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOd0c4SWs2c0dOYmJTZ3hlTV91WDZKWTJSR1pIQlFvaUhtN3NiTVlJQUZORFpzcVpDUmh2WjgtSmtzaXFRQVNGLTZ2ejgyQ2luUmJWaElwd21JZFU4RFdsMUszanhjTzRXanE5azk4NHZKbm9LZmdXeG5Qc1lGM3JBeU1jdnJfcEnSAYwBQVVfeXFMT01aY2drS2VRbnl4MEtCYXNFbW5ZNHFjcUlxNXpCTEttWjc1NExGaW5kUWJfemd2RlhaeEhrZkVCTVFpN1FzeUtjdFV0QnNLQ18wTEJRQkNmQ25nUFFNRjZZd0l5djRkdGNXSW5RNWVlcF9LX0xJR1g0c2NvMXJETmd1ZE1jbV9lYnNGN2U?oc=5"
+   },
+   {
+    "source": "Reuters",
+    "title": "Trump rejects global AI rules at G20 as Xi, Europeans urge cooperation",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb081NWRjeV9RZzBUT0tiRU12Q0hoc1V6Zm5Qd3NXOEdPdkhoQkRwUERncXdQUEptQTFiTWdsdDlSQ19zRVMxOV9hLTJLdHpPb3ROREpZZkNfMEZSaXlJdnB6bGVfa01rUWRmdVozdjVhNmdUc25ST3d1MUYyUV9aNElHdG0xSUVXTUU2Uk8xUURkS2V6UzV1QU8yUnVtdjAyRXMwNjNn?oc=5"
+   },
+   {
+    "source": "Bloomberg",
+    "title": "AI Data Center Tax Pushed by Progressive, Moderate Democrats",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZWcweGhyRjZfd1AzaFVyN2RDbXFGalRyTDVoNzhFTkdoYVI2djBsMDA0OW14MjR5ZmxLN25wWVdiWnpLcFJwejgwTjJCbDViR0hFSDFoN1lQaGFyWFJtODhCX3RPM3ltaG5SNmszckg4dEw5NTJWLUM3bVR2bmlvc3lubFhHU1dOa3dTdlFOc0Z2NndsSnZ2cWhRSHMyYzNxbWlMeWFha0w3eHJTdllj?oc=5"
+   },
+   {
     "source": "CNBC",
-    "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
-    "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
-   },
-   {
-    "source": "TechCrunch",
-    "title": "OpenAI's Skydive offers high-speed voice-controlled computer use",
-    "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
-   },
-   {
-    "source": "CNBC",
-    "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
-    "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html"
-   },
-   {
-    "source": "TechCrunch",
-    "title": "Apple says Siri Recap and Live Rewind won't ship with its latest software update",
-    "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
-   },
-   {
-    "source": "TechCrunch",
-    "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
-    "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+    "title": "Tesla gets EU approval for assisted driving system",
+    "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html"
    }
   ]
  }
