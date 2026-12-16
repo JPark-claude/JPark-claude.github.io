@@ -1,59 +1,59 @@
 {
- "date": "2026-12-16",
- "written": "2026-12-15T22:42:41Z",
+ "date": "2026-12-17",
+ "written": "2026-12-16T22:42:36Z",
  "market": {
-  "title": "물가 부담에 다우 1.6% 급락…다우·나스닥, 올해 상승분 모두 반납",
+  "title": "애플·마이크론 계약에 반도체지수 6% 급등…나스닥 1.5% 반등",
   "body": [
-   "15일(현지시간) 뉴욕 증시는 이틀 연속 하락했다. 다우는 1.62% 내린 47,713.51로 낙폭이 가장 컸고, S&P 500은 1.30% 하락한 6,893.46, 나스닥은 0.87% 내린 23,106.43에 마감했다. 이로써 다우와 나스닥은 올해 상승분을 모두 반납했고, 다우는 8월 고점 대비 10% 넘게 떨어진 조정 국면에 들어섰다. 11월 생산자물가 가운데 식품과 에너지를 뺀 근원 지표가 0.4% 오르면서 연준이 1월에 금리를 추가로 올릴 수 있다는 경계감이 커진 영향으로 풀이된다.",
-   "AI 관련주는 방향이 엇갈렸다. 전날 장 마감 후 호실적을 내놓은 오라클은 10% 가까이 뛰었지만 시장 전체를 끌어올리지는 못했다. 엔비디아는 일부 AI 칩의 중국 출하를 멈췄다는 보도 속에 3.56% 하락해 지난해 5월 이후 가장 낮은 종가를 기록했다. 다만 AMD와 브로드컴은 약세 흐름을 비켜가 필라델피아 반도체지수의 낙폭은 0.52%에 그쳤다. 매도세는 은행주로 번졌고, 유가 하락에 에너지 업종이 특히 부진했다. 러셀 2000도 1.34% 내렸다.",
-   "금리 인상 우려에도 미 10년물 국채금리는 0.020%p 내린 4.839%를 기록했고, 달러 인덱스도 0.12% 하락한 105.798로 쉬어 갔다. WTI는 1.81% 내린 배럴당 76.12달러였고, 금은 0.96% 올라 온스당 3,724.9달러가 됐다. 비트코인은 장중 4만5,000달러 부근까지 밀렸다. 변동성지수(VIX)는 3.21% 오른 25.40으로 불안 심리가 이어졌다. 전날 밤 집계된 마켓 데스크 심리 종합지수는 49.8로 '중립'이지만 일주일 전 57.6보다는 뚜렷이 낮아졌다.",
-   "오늘 밤 나올 소매판매는 미국 소비가 얼마나 버티고 있는지 보여줄 지표이고, 17일(현지시간)로 예정된 마이크론 실적은 AI 메모리 수요를 가늠할 잣대가 될 것으로 보인다."
+   "16일(현지시간) 뉴욕 증시가 반도체주를 앞세워 반등했다. S&P 500은 1.17% 오른 6,974.08, 나스닥은 1.48% 상승한 23,448.50에 마감했다. 다우는 0.43% 오른 47,916.42로 5거래일 연속 하락을 끊었고, 러셀 2000도 0.82% 올랐다. 애플이 마이크론과 맺은 대규모 메모리 공급 계약과 미·중 반도체 갈등이 누그러질 수 있다는 기대가 겹치면서, 최근 크게 밀렸던 기술주에 매수세가 돌아온 것으로 풀이된다.",
+   "필라델피아 반도체지수는 5.99% 뛰어 주요 지수 가운데 상승 폭이 가장 컸다. 애플은 마이크론의 미국산 메모리를 85억 달러어치 조달하기로 했다고 발표했다. 실제 생산은 2028년부터지만, AI 투자를 둘러싼 의구심이 커진 시점에 대형 고객의 장기 수요가 확인됐다는 점이 투자 심리를 되살린 것으로 보인다. 전날 지난해 5월 이후 최저 종가를 기록했던 엔비디아도 반등했다. 트럼프 대통령이 반도체 분야에서 협력하기로 했다는 중국 측 발표가 힘을 보탰다.",
+   "반면 금리와 달러, 유가는 나란히 올라 부담으로 남았다. 11월 소매판매는 휘발유 가격 하락의 영향으로 전달과 같은 수준에 머물렀지만, 근원 소매판매는 예상보다 강했던 것으로 전해졌다. 미 10년물 국채금리는 0.056%p 오른 4.895%, 달러 인덱스는 0.79% 상승한 106.555를 기록했다. WTI는 3.47% 오른 배럴당 78.72달러, 금은 1.65% 내린 온스당 3,676.5달러였다. 변동성지수(VIX)는 6.42% 하락한 23.77로 내려왔고, 마켓 데스크 심리 종합지수는 51.8로 '중립'이다.",
+   "시장의 시선은 17일(현지시간) 장 마감 후 나올 마이크론 실적으로 옮겨 가고 있다. 시장이 약 620억 달러의 매출을 예상하는 가운데, 이번 반등이 이어질지를 가늠할 첫 시험대가 될 것으로 보인다."
   ],
   "watch": [
-   "22:30 미국 11월 소매판매",
-   "23:30 뉴욕 증시 개장 – 이틀 연속 하락 이후 흐름",
-   "17일(현지시간) 마이크론 실적 발표 예정"
+   "22:30 미국 주간 신규 실업수당 청구 건수",
+   "17일(현지시간) 러트닉 상무장관 의회 증언 – 엔비디아 칩 수출 쟁점",
+   "18일 새벽(미 증시 마감 후) 마이크론 실적 발표"
   ]
  },
  "tech": {
-  "title": "엔비디아, 허용된 AI 칩도 중국 출하 중단…워싱턴은 수출 통제 추궁",
+  "title": "미국 4개 주, AI 기업들 상대로 소송…'고위험 모델' 출시 전 안전장치 요구",
   "body": [
-   "엔비디아가 현행 미국 수출 규정상 판매할 수 있는 AI 칩까지 중국 출하를 멈췄다고 로이터가 소식통을 인용해 보도했다. 테크크런치에 따르면 중단 대상은 L20, RTX 프로 5000, RTX 프로 6000D 등 4종이다. 12월로 잡혀 있던 신제품 RTX 프로 5500의 출하도 취소됐는데, 연산 성능이 미국의 통제 기준을 넘을 수 있다는 점이 이유 중 하나로 전해졌다. 바이트댄스와 알리바바, 텐센트는 이 제품을 사려고 모두 350억 달러 넘게 준비해 둔 것으로 알려졌다.",
-   "이번 조치는 규정 자체보다 강해진 감시의 영향으로 보인다. 엔비디아는 지난달에도 새 수출 통제에 맞춰 동남아 일부 국가로 가는 출하를 멈춘 것으로 보도됐다. 같은 날 미 상원에서는 의원들이 러트닉 상무장관에게 중국 관련 반도체 정책을 따져 물었고, 러트닉 장관은 바이든 전 행정부에 책임을 돌렸다고 로이터가 전했다. 합법적인 제품도 정치적 부담 때문에 팔기 어려워질 수 있다는 점에서, 중국 고객사의 조달 계획에도 불확실성이 커진 것으로 풀이된다.",
-   "AI를 어떻게 관리할지를 둘러싼 논의도 갈라지고 있다. 더힐에 따르면 OpenAI는 미 의회에 연방 및 국제 차원의 AI 기구를 두자고 제안했다. 반면 트럼프 대통령은 G20에서 국제적인 AI 규칙에 반대했고, 시진핑 주석과 유럽 정상들은 협력을 촉구했다고 로이터는 보도했다. 당분간 나라마다 다른 규제에 대응해야 하는 상황이 이어질 가능성이 있다.",
-   "데이터센터의 전력 사용은 새로운 쟁점으로 떠올랐다. 미국 민주당 상원의원들이 AI 데이터센터의 전력 사용량에 세금을 매기는 법안을 발의했다. 블룸버그는 진보파와 중도파가 함께 추진한다고 전했다. 실제 입법까지 갈지는 불투명하지만, AI 인프라 확대의 비용을 누가 부담할지를 정치권이 본격적으로 묻기 시작했다는 의미가 있다.",
-   "유럽에서는 테슬라가 주행보조 시스템에 대한 유럽연합(EU)의 승인을 받았다고 CNBC가 보도했다. 유럽 당국의 논의는 안전성 우려 속에 지난달 한 차례 미뤄진 바 있다. 테슬라로서는 미국 밖에서 주행보조 소프트웨어 사업을 넓힐 발판을 얻은 셈으로 풀이된다."
+   "미국 4개 주가 OpenAI와 앤트로픽, 구글 모회사 알파벳, 메타, 스페이스X 등 주요 AI 기업을 상대로 소송을 냈다. 중국 AI 기업도 피고에 포함된 것으로 전해졌다. 주 정부들은 첨단 AI 모델 개발을 '극도로 위험한 활동'으로 규정하고, 고위험 모델을 내놓기 전에 안전 조치와 독립적인 감독을 거치게 해 달라고 요구했다. 개별 피해의 배상을 넘어 개발과 출시 절차 자체를 법정에서 다투는 시도라는 점에서 의미가 크다. OpenAI는 연방 차원의 규칙을 촉구하고 있어, 주와 연방 중 누가 AI 규제를 주도할지를 둘러싼 논쟁도 커질 것으로 보인다.",
+   "구글은 미 연방거래위원회(FTC)와의 합의에 따라 10억 달러를 내기로 했다. 구글 검색을 쓰는 학교가 AI 기능을 끌 수 있도록 하는 조치도 합의에 담겼다. AI 기능을 기본 서비스에 넣는 흐름 속에서 규제 당국이 '쓰지 않을 선택권'을 요구한 사례로, 교육 시장을 겨냥한 다른 기업의 제품 설계에도 영향을 줄 수 있다는 해석이 가능하다.",
+   "AI 칩의 공급 구도에도 변화가 예고됐다. 로이터는 스페이스X가 브로드컴과 함께 자체 AI 칩을 개발하고 있다고 소식통을 인용해 보도했다. 목표 시점은 2028년으로 알려졌다. 엔비디아 의존도를 낮추려는 움직임으로 풀이되며, 대형 AI 수요처가 맞춤형 칩으로 눈을 돌리는 흐름이 이어지고 있다는 신호로 읽힌다.",
+   "엔비디아를 향한 조사 압박은 한층 거세졌다. 뉴욕타임스는 레티샤 제임스 뉴욕주 법무장관이 엔비디아에 대한 조사에 착수했다고 전했다. CBS는 엔비디아 칩이 '조직적이고 산업적인 규모'로 중국에 빼돌려지고 있다는 내용의 국무부 전문을 보도했다. 수출 통제 논란이 규정의 강도를 넘어, 당국과 기업이 우회 유출을 제대로 막았는지로 번지는 모습이다.",
+   "한편 중국 딥시크는 엔비디아와 화웨이 칩으로 학습시킨 AI 모델 개선판을 공개했다고 월스트리트저널이 보도했다. 미국의 통제 속에서도 중국 기업이 자국산 칩을 학습에 함께 활용했다는 점에서 눈길을 끈다."
   ],
   "sources": [
    {
-    "source": "TechCrunch",
-    "title": "Nvidia reportedly pauses AI chip shipments to China",
-    "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china"
+    "source": "AP News",
+    "title": "Four states sue AI companies to require safety measures before release of ‘high-risk’ models",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQam04emFTQWljRFZ3MUg1dkVlWlVoX0poVzk2OVBhUmJJM2dEb0Rla0QwUGhrSlJ6Q3l3OUItbXFYYktOQm1lV1RORU81eU9mbmJ3TU53YXVjczF2bFJINmhCZ0xad2kwa1FPRnVkS2xaUHQ4Z09BMHpCdHd3ODcyQVA1WjFCRkQ4V3h3Wm1SU196Nm1tWUJkbURIaTc3OUxPWWpaS3V5cHlmZjg?oc=5"
    },
    {
-    "source": "Reuters",
-    "title": "Lutnick blames Biden as US senators scrutinize his China chip record",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ1A4TUZyTldtMHJnQ2UwNDB1Z240OE9TQ0p3V1NadlNSeXhUdmpidElfc0pIdVBxZUVSWDdyTFQwbGNRZXVEMU5qSENPdGN6Zms4LURBT3B5YlNEV0lTSHltV0QtQlJra0N3WlhoTU5sOVlHc1dsR1BkY3p1Vm5welFGLWV2aGlGYzMyeXFvRjJiZDZmU0VSVVloOHZtSlBXV2RYRjNBUjFMQW9USnRKeUlqNWt4QTlzcHc?oc=5"
+    "source": "NBC News",
+    "title": "Google AI search on student devices: Schools can disable features in $1B FTC settlement",
+    "url": "https://www.nbcnews.com/tech/tech-news/google-ai-search-student-devices-schools-can-disable-features-1b-ftc-s-rcna614970"
    },
    {
-    "source": "The Hill",
-    "title": "OpenAI pitches Congress on federal, international AI panel",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOd0c4SWs2c0dOYmJTZ3hlTV91WDZKWTJSR1pIQlFvaUhtN3NiTVlJQUZORFpzcVpDUmh2WjgtSmtzaXFRQVNGLTZ2ejgyQ2luUmJWaElwd21JZFU4RFdsMUszanhjTzRXanE5azk4NHZKbm9LZmdXeG5Qc1lGM3JBeU1jdnJfcEnSAYwBQVVfeXFMT01aY2drS2VRbnl4MEtCYXNFbW5ZNHFjcUlxNXpCTEttWjc1NExGaW5kUWJfemd2RlhaeEhrZkVCTVFpN1FzeUtjdFV0QnNLQ18wTEJRQkNmQ25nUFFNRjZZd0l5djRkdGNXSW5RNWVlcF9LX0xJR1g0c2NvMXJETmd1ZE1jbV9lYnNGN2U?oc=5"
+    "source": "Reuters (Investing.com)",
+    "title": "Exclusive-SpaceX developing in-house AI chip with Broadcom, sources say",
+    "url": "https://www.investing.com/news/stock-market-news/exclusivespacex-developing-inhouse-ai-chip-with-broadcom-sources-say-5090932"
    },
    {
-    "source": "Reuters",
-    "title": "Trump rejects global AI rules at G20 as Xi, Europeans urge cooperation",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb081NWRjeV9RZzBUT0tiRU12Q0hoc1V6Zm5Qd3NXOEdPdkhoQkRwUERncXdQUEptQTFiTWdsdDlSQ19zRVMxOV9hLTJLdHpPb3ROREpZZkNfMEZSaXlJdnB6bGVfa01rUWRmdVozdjVhNmdUc25ST3d1MUYyUV9aNElHdG0xSUVXTUU2Uk8xUURkS2V6UzV1QU8yUnVtdjAyRXMwNjNn?oc=5"
+    "source": "The New York Times",
+    "title": "Letitia James, NY Attorney General, Opens Nvidia Investigation",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUTJGZHR6MXUyS1hINEo1b0ZwREpmSncybldKbjB1LTczMm9iSElaOTB5cVo0SXRhTTFsTEVWczBoNnVQeGFza0xLNDAtdlVsanczUXN0a0M5QzVUQWVHSUx0ZjVGUFVlMzJGTGdOaEJHY3ZwR1BiaWQzdGhNUXhrbWNTdlVrdS16d3NIblNRMGxUblZpaGpDelBZdTJGaTVDbnJQOA?oc=5"
    },
    {
-    "source": "Bloomberg",
-    "title": "AI Data Center Tax Pushed by Progressive, Moderate Democrats",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZWcweGhyRjZfd1AzaFVyN2RDbXFGalRyTDVoNzhFTkdoYVI2djBsMDA0OW14MjR5ZmxLN25wWVdiWnpLcFJwejgwTjJCbDViR0hFSDFoN1lQaGFyWFJtODhCX3RPM3ltaG5SNmszckg4dEw5NTJWLUM3bVR2bmlvc3lubFhHU1dOa3dTdlFOc0Z2NndsSnZ2cWhRSHMyYzNxbWlMeWFha0w3eHJTdllj?oc=5"
+    "source": "CBS News",
+    "title": "State Dept. cable revealed \"systemic, industrial-scale diversion\" of Nvidia chips to China",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMFpxYU01cUVfTTNQRTJYR2RzS19JNVFnbWNXREc5MUh1bkV1VS1lMUJWeXlsTE12eHdqSkFMZ3hpc2RLLVlwby1YYXAzRURIMDZIMEdIdXphWTd4X1RwQWZpY2wtNGVab2k0d1FocTBXZV9KemFDZzY1dTMydmNkZzRJcUNfdHpZVFV2VzBzTG95SjFncjZpZ1d3?oc=5"
    },
    {
-    "source": "CNBC",
-    "title": "Tesla gets EU approval for assisted driving system",
-    "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html"
+    "source": "WSJ",
+    "title": "China’s DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdzBnOHN6Y3dVdE9FTkU3b1RlYWhSM1J2WmY1QkZkcUNvaC1oRmNzV2dMb1BQSnluUzNyMGtFX0xzcno1d0ZWLWNtRFQyTVczZ3JwcWpCTV9kM2h3QlRXREppZmhKc2NZaEczb2puZkN0cU1nRFFDNnVMalk5LTRObG9HeEc3ZHlvaFJxS1NPb1czRlRGdnU0QkJVZUZ3R0tvZ05mbXJOeUdtckpIUEE?oc=5"
    }
   ]
  }
