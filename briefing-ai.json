@@ -1,59 +1,58 @@
 {
- "date": "2026-12-17",
- "written": "2026-12-16T22:42:36Z",
+ "date": "2026-12-18",
+ "written": "2026-12-17T22:42:39Z",
  "market": {
-  "title": "애플·마이크론 계약에 반도체지수 6% 급등…나스닥 1.5% 반등",
+  "title": "엔비디아 12% 급등에 나스닥 4.1% 랠리…마이크론은 호실적에도 시간외 약세",
   "body": [
-   "16일(현지시간) 뉴욕 증시가 반도체주를 앞세워 반등했다. S&P 500은 1.17% 오른 6,974.08, 나스닥은 1.48% 상승한 23,448.50에 마감했다. 다우는 0.43% 오른 47,916.42로 5거래일 연속 하락을 끊었고, 러셀 2000도 0.82% 올랐다. 애플이 마이크론과 맺은 대규모 메모리 공급 계약과 미·중 반도체 갈등이 누그러질 수 있다는 기대가 겹치면서, 최근 크게 밀렸던 기술주에 매수세가 돌아온 것으로 풀이된다.",
-   "필라델피아 반도체지수는 5.99% 뛰어 주요 지수 가운데 상승 폭이 가장 컸다. 애플은 마이크론의 미국산 메모리를 85억 달러어치 조달하기로 했다고 발표했다. 실제 생산은 2028년부터지만, AI 투자를 둘러싼 의구심이 커진 시점에 대형 고객의 장기 수요가 확인됐다는 점이 투자 심리를 되살린 것으로 보인다. 전날 지난해 5월 이후 최저 종가를 기록했던 엔비디아도 반등했다. 트럼프 대통령이 반도체 분야에서 협력하기로 했다는 중국 측 발표가 힘을 보탰다.",
-   "반면 금리와 달러, 유가는 나란히 올라 부담으로 남았다. 11월 소매판매는 휘발유 가격 하락의 영향으로 전달과 같은 수준에 머물렀지만, 근원 소매판매는 예상보다 강했던 것으로 전해졌다. 미 10년물 국채금리는 0.056%p 오른 4.895%, 달러 인덱스는 0.79% 상승한 106.555를 기록했다. WTI는 3.47% 오른 배럴당 78.72달러, 금은 1.65% 내린 온스당 3,676.5달러였다. 변동성지수(VIX)는 6.42% 하락한 23.77로 내려왔고, 마켓 데스크 심리 종합지수는 51.8로 '중립'이다.",
-   "시장의 시선은 17일(현지시간) 장 마감 후 나올 마이크론 실적으로 옮겨 가고 있다. 시장이 약 620억 달러의 매출을 예상하는 가운데, 이번 반등이 이어질지를 가늠할 첫 시험대가 될 것으로 보인다."
+   "17일(현지시간) 뉴욕 증시가 기술주를 중심으로 큰 폭으로 뛰었다. S&P 500은 3.19% 오른 7,196.60, 나스닥은 4.14% 급등한 24,420.18에 마감했다. 다우도 1,057포인트(2.21%) 상승한 48,973.79를 기록했고, 러셀 2000은 2.34% 올랐다. 엔비디아가 새로운 사업 모델을 추진한다는 보도에 AI 투자 기대가 되살아났고, 러트닉 상무장관의 상원 청문회가 우려했던 만큼의 악재 없이 지나갔다는 안도감이 더해진 결과로 풀이된다.",
+   "필라델피아 반도체지수는 8.65% 치솟아 이틀째 급등했다. 엔비디아가 약 12% 뛰며 상승을 이끌었고 AMD와 브로드컴, 인텔도 함께 올랐다. S&P 500의 11개 업종이 모두 오른 가운데 기술 업종의 상승 폭이 가장 컸고, 유가 상승에 에너지주도 강세를 보였다.",
+   "금리 부담은 오히려 커졌다. 주간 신규 실업수당 청구가 18만 1,000건으로 예상치(19만 5,000건)를 밑돌며 고용이 견조하다는 신호를 준 가운데, 미 10년물 국채금리는 0.076%p 오른 4.971%로 5%에 바짝 다가섰다. 달러 인덱스는 0.54% 내린 106.048, WTI는 2.94% 오른 배럴당 80.64달러, 금은 2.07% 상승한 온스당 3,714.2달러였다. 변동성지수(VIX)는 14.26% 떨어진 20.38로 내려왔고, 마켓 데스크 심리 종합지수는 작성 시점 기준 57.6으로 '탐욕' 구간에 들어섰다.",
+   "장 마감 후 실적을 내놓은 마이크론은 시간외 거래에서 5% 안팎 하락했다. 매출은 1년 전보다 366% 늘어난 636억 달러, 조정 주당순이익은 39.93달러로 모두 예상을 웃돌았다. 다음 분기 매출 전망 680억 달러도 시장 예상(673억 달러)보다 높았지만, 성장 속도가 둔화된다는 점이 높아진 눈높이를 채우지 못한 것으로 보인다."
   ],
   "watch": [
-   "22:30 미국 주간 신규 실업수당 청구 건수",
-   "17일(현지시간) 러트닉 상무장관 의회 증언 – 엔비디아 칩 수출 쟁점",
-   "18일 새벽(미 증시 마감 후) 마이크론 실적 발표"
+   "18일 밤(미 증시 개장 전) 카니발·다든 레스토랑 실적 발표",
+   "19일 00:00 미시간대 12월 소비자심리지수 확정치",
+   "19일 새벽 선물·옵션 동시 만기(트리플 위칭) – 거래량·변동성 확대 가능성"
   ]
  },
  "tech": {
-  "title": "미국 4개 주, AI 기업들 상대로 소송…'고위험 모델' 출시 전 안전장치 요구",
+  "title": "엔비디아, 칩 '판매'에서 '수익 공유'로?…청문회선 칩 밀수 책임 공방",
   "body": [
-   "미국 4개 주가 OpenAI와 앤트로픽, 구글 모회사 알파벳, 메타, 스페이스X 등 주요 AI 기업을 상대로 소송을 냈다. 중국 AI 기업도 피고에 포함된 것으로 전해졌다. 주 정부들은 첨단 AI 모델 개발을 '극도로 위험한 활동'으로 규정하고, 고위험 모델을 내놓기 전에 안전 조치와 독립적인 감독을 거치게 해 달라고 요구했다. 개별 피해의 배상을 넘어 개발과 출시 절차 자체를 법정에서 다투는 시도라는 점에서 의미가 크다. OpenAI는 연방 차원의 규칙을 촉구하고 있어, 주와 연방 중 누가 AI 규제를 주도할지를 둘러싼 논쟁도 커질 것으로 보인다.",
-   "구글은 미 연방거래위원회(FTC)와의 합의에 따라 10억 달러를 내기로 했다. 구글 검색을 쓰는 학교가 AI 기능을 끌 수 있도록 하는 조치도 합의에 담겼다. AI 기능을 기본 서비스에 넣는 흐름 속에서 규제 당국이 '쓰지 않을 선택권'을 요구한 사례로, 교육 시장을 겨냥한 다른 기업의 제품 설계에도 영향을 줄 수 있다는 해석이 가능하다.",
-   "AI 칩의 공급 구도에도 변화가 예고됐다. 로이터는 스페이스X가 브로드컴과 함께 자체 AI 칩을 개발하고 있다고 소식통을 인용해 보도했다. 목표 시점은 2028년으로 알려졌다. 엔비디아 의존도를 낮추려는 움직임으로 풀이되며, 대형 AI 수요처가 맞춤형 칩으로 눈을 돌리는 흐름이 이어지고 있다는 신호로 읽힌다.",
-   "엔비디아를 향한 조사 압박은 한층 거세졌다. 뉴욕타임스는 레티샤 제임스 뉴욕주 법무장관이 엔비디아에 대한 조사에 착수했다고 전했다. CBS는 엔비디아 칩이 '조직적이고 산업적인 규모'로 중국에 빼돌려지고 있다는 내용의 국무부 전문을 보도했다. 수출 통제 논란이 규정의 강도를 넘어, 당국과 기업이 우회 유출을 제대로 막았는지로 번지는 모습이다.",
-   "한편 중국 딥시크는 엔비디아와 화웨이 칩으로 학습시킨 AI 모델 개선판을 공개했다고 월스트리트저널이 보도했다. 미국의 통제 속에서도 중국 기업이 자국산 칩을 학습에 함께 활용했다는 점에서 눈길을 끈다."
+   "엔비디아가 AI 칩을 파는 방식 자체를 바꾸려 한다는 보도가 나왔다. 블룸버그에 따르면 엔비디아는 클라우드 업체들에 새 칩을 두고 매출을 나누는 방식을 제안했고, 일부 고객에게 가격과 조건까지 제시하기 시작했다. 클라우드 업체로서는 초기 투자 부담을 덜 수 있고, 엔비디아로서는 한 번의 판매로 끝나던 매출을 지속적인 수입으로 바꿀 수 있다는 해석이 가능하다. 다만 수요가 식을 때의 위험도 엔비디아가 더 많이 떠안게 될 수 있어, 구체적인 계약 조건이 관건으로 보인다.",
+   "AI 인프라의 자금 조달 방식도 달라지고 있다. 앤트로픽은 엔비디아 칩을 사기 위해 약 170억 달러를 빌리는 방안을 논의하고 있는 것으로 전해졌다. 골드만삭스와 아폴로, 블랙스톤이 주선을 맡고 있으며, 성사되면 엔비디아가 지난 8월 금융사들과 만든 5,000억 달러 규모 조달 플랫폼의 첫 거래가 된다. 아직 초기 협의 단계라 규모와 구조는 바뀔 수 있다. 칩 구매 부담이 외부 대출기관으로 옮겨 가는 만큼, AI 기업의 성장세가 꺾이면 충격이 금융권으로 번질 수 있다는 점은 짚어볼 대목이다.",
+   "워싱턴에서는 엔비디아 칩의 중국 유출을 둘러싼 공방이 이어졌다. 러트닉 상무장관은 17일 상원 청문회에서 밀수가 있었다는 점은 '확실하다'고 인정하면서도, 베선트 재무장관과 그리어 무역대표부 대표 등에게 화살을 돌렸다. 그는 관련자 기소가 임박했다고 말했지만, 블랜치 법무장관은 그런 정보가 없다고 밝혀 정부 안에서도 말이 엇갈렸다. 칩 위치를 추적하도록 하는 의무 규정을 준비 중이라는 발언도 나왔다. 현실화하면 수출 통제의 초점이 판매 허가에서 판매 이후의 관리로 넓어질 것으로 풀이된다.",
+   "AI 학습 데이터를 둘러싼 저작권 분쟁도 커졌다. 뉴스위크는 OpenAI가 자사 기사를 무단으로 수집해 모델 학습에 썼다며 집단소송을 제기했다. 개별 언론사의 소송과 달리 사용 계약을 맺지 못한 다른 매체들까지 아우르려는 시도라는 점에서, 결과에 따라 AI 기업의 콘텐츠 비용 구조에 영향을 줄 수 있다."
   ],
   "sources": [
    {
-    "source": "AP News",
-    "title": "Four states sue AI companies to require safety measures before release of ‘high-risk’ models",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQam04emFTQWljRFZ3MUg1dkVlWlVoX0poVzk2OVBhUmJJM2dEb0Rla0QwUGhrSlJ6Q3l3OUItbXFYYktOQm1lV1RORU81eU9mbmJ3TU53YXVjczF2bFJINmhCZ0xad2kwa1FPRnVkS2xaUHQ4Z09BMHpCdHd3ODcyQVA1WjFCRkQ4V3h3Wm1SU196Nm1tWUJkbURIaTc3OUxPWWpaS3V5cHlmZjg?oc=5"
+    "source": "Yahoo Finance",
+    "title": "Nvidia stock jumps nearly 12% on cloud business model report as AI trade rally reignites",
+    "url": "https://finance.yahoo.com/markets/article/nvidia-stock-jumps-as-investors-eye-lutnick-hearing-micron-earnings-145240840.html"
    },
    {
-    "source": "NBC News",
-    "title": "Google AI search on student devices: Schools can disable features in $1B FTC settlement",
-    "url": "https://www.nbcnews.com/tech/tech-news/google-ai-search-student-devices-schools-can-disable-features-1b-ftc-s-rcna614970"
+    "source": "Newsquawk (Bloomberg 인용)",
+    "title": "Nvidia (NVDA) proposes revenue‑sharing to cloud providers for its new chips, according to Bloomberg",
+    "url": "https://www.newsquawk.com/headlines/nvidia-nvda-proposes-revenuesharing-to-cloud-providers-for-its-new-chips"
    },
    {
-    "source": "Reuters (Investing.com)",
-    "title": "Exclusive-SpaceX developing in-house AI chip with Broadcom, sources say",
-    "url": "https://www.investing.com/news/stock-market-news/exclusivespacex-developing-inhouse-ai-chip-with-broadcom-sources-say-5090932"
+    "source": "Yahoo Finance",
+    "title": "Anthropic Is in Talks to Borrow $17 Billion for Nvidia Chips. That’s Good News for Nvidia’s Cash Flow",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-talks-borrow-17-billion-204530743.html"
    },
    {
-    "source": "The New York Times",
-    "title": "Letitia James, NY Attorney General, Opens Nvidia Investigation",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUTJGZHR6MXUyS1hINEo1b0ZwREpmSncybldKbjB1LTczMm9iSElaOTB5cVo0SXRhTTFsTEVWczBoNnVQeGFza0xLNDAtdlVsanczUXN0a0M5QzVUQWVHSUx0ZjVGUFVlMzJGTGdOaEJHY3ZwR1BiaWQzdGhNUXhrbWNTdlVrdS16d3NIblNRMGxUblZpaGpDelBZdTJGaTVDbnJQOA?oc=5"
+    "source": "CNBC",
+    "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
+    "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html"
    },
    {
-    "source": "CBS News",
-    "title": "State Dept. cable revealed \"systemic, industrial-scale diversion\" of Nvidia chips to China",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMFpxYU01cUVfTTNQRTJYR2RzS19JNVFnbWNXREc5MUh1bkV1VS1lMUJWeXlsTE12eHdqSkFMZ3hpc2RLLVlwby1YYXAzRURIMDZIMEdIdXphWTd4X1RwQWZpY2wtNGVab2k0d1FocTBXZV9KemFDZzY1dTMydmNkZzRJcUNfdHpZVFV2VzBzTG95SjFncjZpZ1d3?oc=5"
+    "source": "The Standard (HK)",
+    "title": "Lutnick says chip-tracking requirement in the works",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNLVFvNXdlTVhjRnVrNlZnczN1ZW5QalowMUpwQXlyc3I3dnp1TGdidkxDemFCUnVTcDQxTHdNM2xpZ0JwdTBRTXVaSkFybnc3bFkyV0JvZ29xMTdrU3F5V2UxQW9vdjhjbXJON0s0YzBDS3RBbTJtUEsyWGFJX2VhNHRidW1Bd3RLbGZNamZ0SkppYUVtOHd6Z1FiVjFLNGdPUXloc0xR?oc=5"
    },
    {
-    "source": "WSJ",
-    "title": "China’s DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdzBnOHN6Y3dVdE9FTkU3b1RlYWhSM1J2WmY1QkZkcUNvaC1oRmNzV2dMb1BQSnluUzNyMGtFX0xzcno1d0ZWLWNtRFQyTVczZ3JwcWpCTV9kM2h3QlRXREppZmhKc2NZaEczb2puZkN0cU1nRFFDNnVMalk5LTRObG9HeEc3ZHlvaFJxS1NPb1czRlRGdnU0QkJVZUZ3R0tvZ05mbXJOeUdtckpIUEE?oc=5"
+    "source": "The Washington Post",
+    "title": "ChatGPT maker OpenAI faces new class-action lawsuit filed by Newsweek",
+    "url": "https://www.washingtonpost.com/business/2026/12/17/chatgpt-maker-openai-faces-new-class-action-lawsuit-filed-by-newsweek/"
    }
   ]
  }
