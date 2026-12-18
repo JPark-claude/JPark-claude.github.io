@@ -1,59 +1,24 @@
-{
- "date": "2026-12-18",
- "written": "2026-12-17T22:42:39Z",
- "market": {
-  "title": "엔비디아 12% 급등에 나스닥 4.1% 랠리…마이크론은 호실적에도 시간외 약세",
+{"date": "2026-12-19", "written": "WRITTEN",
+ "market": {"title": "뉴욕증시 3일 연속 상승…저가 매수에 S&P 500 주간 3%대 반등, 마이크론은 6% 하락",
   "body": [
-   "17일(현지시간) 뉴욕 증시가 기술주를 중심으로 큰 폭으로 뛰었다. S&P 500은 3.19% 오른 7,196.60, 나스닥은 4.14% 급등한 24,420.18에 마감했다. 다우도 1,057포인트(2.21%) 상승한 48,973.79를 기록했고, 러셀 2000은 2.34% 올랐다. 엔비디아가 새로운 사업 모델을 추진한다는 보도에 AI 투자 기대가 되살아났고, 러트닉 상무장관의 상원 청문회가 우려했던 만큼의 악재 없이 지나갔다는 안도감이 더해진 결과로 풀이된다.",
-   "필라델피아 반도체지수는 8.65% 치솟아 이틀째 급등했다. 엔비디아가 약 12% 뛰며 상승을 이끌었고 AMD와 브로드컴, 인텔도 함께 올랐다. S&P 500의 11개 업종이 모두 오른 가운데 기술 업종의 상승 폭이 가장 컸고, 유가 상승에 에너지주도 강세를 보였다.",
-   "금리 부담은 오히려 커졌다. 주간 신규 실업수당 청구가 18만 1,000건으로 예상치(19만 5,000건)를 밑돌며 고용이 견조하다는 신호를 준 가운데, 미 10년물 국채금리는 0.076%p 오른 4.971%로 5%에 바짝 다가섰다. 달러 인덱스는 0.54% 내린 106.048, WTI는 2.94% 오른 배럴당 80.64달러, 금은 2.07% 상승한 온스당 3,714.2달러였다. 변동성지수(VIX)는 14.26% 떨어진 20.38로 내려왔고, 마켓 데스크 심리 종합지수는 작성 시점 기준 57.6으로 '탐욕' 구간에 들어섰다.",
-   "장 마감 후 실적을 내놓은 마이크론은 시간외 거래에서 5% 안팎 하락했다. 매출은 1년 전보다 366% 늘어난 636억 달러, 조정 주당순이익은 39.93달러로 모두 예상을 웃돌았다. 다음 분기 매출 전망 680억 달러도 시장 예상(673억 달러)보다 높았지만, 성장 속도가 둔화된다는 점이 높아진 눈높이를 채우지 못한 것으로 보인다."
+   "18일(현지시간) 뉴욕증시는 3거래일 연속 올랐다. S&P 500은 1.46% 오른 7,301.33, 나스닥은 1.92% 오른 24,888.18, 다우는 1.23% 오른 49,574.63에 마감했다. 두 달가량 이어진 조정으로 낙폭이 컸던 종목을 중심으로 저가 매수가 들어오고, 연말 절세성 매도가 잦아든 것이 반등 배경으로 꼽힌다. 분기 옵션 만기일이 겹치며 거래량도 20일 평균을 크게 웃돌았다. 이번 주 S&P 500은 3.33%, 나스닥은 5.51% 올랐다.",
+   "S&P 500 11개 업종이 모두 올랐고, 경기소비재가 2%대 상승으로 가장 강했다. 반면 이틀 새 15% 넘게 급등했던 필라델피아 반도체지수는 0.14% 오르는 데 그쳤다. 전날 장 마감 후 시장 예상을 웃도는 분기 실적을 낸 마이크론이 미국 수출 통제와 중국 수요 둔화, 데이터센터 관련 규제 강화를 위험 요인으로 언급하면서 6.2% 하락해 반도체주의 상승 탄력을 눌렀다. 엔비디아는 장 초반 약세를 딛고 오름세로 마감했다.",
+   "변동성지수(VIX)는 14.67% 내린 17.39로 떨어져 투자자 불안이 한층 누그러진 모습이다. 미 10년물 국채 금리는 0.008%p 오른 4.979%로 5% 문턱 아래에서 머물렀고, 달러 인덱스는 0.37% 오른 106.44를 기록했다. WTI 유가는 0.56% 내린 배럴당 81.05달러, 금 선물은 1.59% 하락했다. 마켓 데스크 심리 종합지수는 56.5로 '탐욕' 구간에 있다.",
+   "개별 실적 중에서는 중국 매출 부진과 매출 전망 미달을 드러낸 나이키가 6.7% 내린 반면, 크루즈 업체 카니발은 분기 실적 호조에 6.5% 올랐다. 다음 주는 크리스마스 연휴로 거래일이 줄어드는 만큼 거래량이 얇은 가운데 연말 랠리가 이어질지가 관심사로 풀이된다."
   ],
-  "watch": [
-   "18일 밤(미 증시 개장 전) 카니발·다든 레스토랑 실적 발표",
-   "19일 00:00 미시간대 12월 소비자심리지수 확정치",
-   "19일 새벽 선물·옵션 동시 만기(트리플 위칭) – 거래량·변동성 확대 가능성"
-  ]
- },
- "tech": {
-  "title": "엔비디아, 칩 '판매'에서 '수익 공유'로?…청문회선 칩 밀수 책임 공방",
+  "watch": ["12/25(금) 03:00 미 증시 크리스마스이브 조기 폐장(현지 24일 오후 1시)", "12/25(금) 크리스마스로 미 증시 휴장"]},
+ "tech": {"title": "앤트로픽 시가총액 2조 달러 돌파…엔비디아 칩 우회 수출 둘러싼 워싱턴 압박은 거세져",
   "body": [
-   "엔비디아가 AI 칩을 파는 방식 자체를 바꾸려 한다는 보도가 나왔다. 블룸버그에 따르면 엔비디아는 클라우드 업체들에 새 칩을 두고 매출을 나누는 방식을 제안했고, 일부 고객에게 가격과 조건까지 제시하기 시작했다. 클라우드 업체로서는 초기 투자 부담을 덜 수 있고, 엔비디아로서는 한 번의 판매로 끝나던 매출을 지속적인 수입으로 바꿀 수 있다는 해석이 가능하다. 다만 수요가 식을 때의 위험도 엔비디아가 더 많이 떠안게 될 수 있어, 구체적인 계약 조건이 관건으로 보인다.",
-   "AI 인프라의 자금 조달 방식도 달라지고 있다. 앤트로픽은 엔비디아 칩을 사기 위해 약 170억 달러를 빌리는 방안을 논의하고 있는 것으로 전해졌다. 골드만삭스와 아폴로, 블랙스톤이 주선을 맡고 있으며, 성사되면 엔비디아가 지난 8월 금융사들과 만든 5,000억 달러 규모 조달 플랫폼의 첫 거래가 된다. 아직 초기 협의 단계라 규모와 구조는 바뀔 수 있다. 칩 구매 부담이 외부 대출기관으로 옮겨 가는 만큼, AI 기업의 성장세가 꺾이면 충격이 금융권으로 번질 수 있다는 점은 짚어볼 대목이다.",
-   "워싱턴에서는 엔비디아 칩의 중국 유출을 둘러싼 공방이 이어졌다. 러트닉 상무장관은 17일 상원 청문회에서 밀수가 있었다는 점은 '확실하다'고 인정하면서도, 베선트 재무장관과 그리어 무역대표부 대표 등에게 화살을 돌렸다. 그는 관련자 기소가 임박했다고 말했지만, 블랜치 법무장관은 그런 정보가 없다고 밝혀 정부 안에서도 말이 엇갈렸다. 칩 위치를 추적하도록 하는 의무 규정을 준비 중이라는 발언도 나왔다. 현실화하면 수출 통제의 초점이 판매 허가에서 판매 이후의 관리로 넓어질 것으로 풀이된다.",
-   "AI 학습 데이터를 둘러싼 저작권 분쟁도 커졌다. 뉴스위크는 OpenAI가 자사 기사를 무단으로 수집해 모델 학습에 썼다며 집단소송을 제기했다. 개별 언론사의 소송과 달리 사용 계약을 맺지 못한 다른 매체들까지 아우르려는 시도라는 점에서, 결과에 따라 AI 기업의 콘텐츠 비용 구조에 영향을 줄 수 있다."
+   "AI 기업 앤트로픽의 주가가 18일 12% 급등하며 시가총액이 처음으로 2조 달러를 넘어섰다. CNBC 등에 따르면 앤트로픽은 기업 고객 기반을 빠르게 넓히는 가운데 나스닥-100 지수 편입을 앞두고 있어, 지수 추종 자금 유입 기대가 주가를 밀어 올린 것으로 풀이된다. 다만 상승 속도가 월가의 낙관적 전망마저 앞지르고 있다는 지적도 나온다.",
+   "미국 정부의 AI 반도체 수출 통제는 엔비디아를 정면으로 겨누고 있다. 하워드 러트닉 상무장관은 상원 청문회를 전후해 엔비디아 칩의 중국 밀반입 문제와 관련해 회사 측 책임을 강조했고, 상무부는 청문회 이후 수십 곳의 기관을 거래 제한 명단에 추가한 것으로 전해졌다. 상원 위원회는 칩 우회 수출에 관한 정보 보고서 제출까지 요구했으며, 엔비디아는 고객사에 수출 규정 준수 협조를 요청한 것으로 알려졌다. 통제 강화는 AI 칩 공급망 전반의 불확실성 요인으로 보인다.",
+   "메모리 업체 마이크론은 사상 최대 분기 실적으로 AI 인프라 투자가 여전히 견조하다는 신호를 보냈지만, 수출 통제와 중국 수요 둔화를 위험 요인으로 짚으면서 AI 투자 사이클의 지속성을 둘러싼 회의론도 완전히 걷히지는 않았다.",
+   "AI 서비스와 안전 분야에서도 움직임이 이어졌다. 오픈AI는 영상까지 실시간 양방향으로 주고받는 'GPT-Live-1.2'를 공개했고, 블룸버그는 오픈AI와 앤트로픽이 스스로 성능을 개선하는 AI의 한계선을 설정하려 한다고 보도했다. 마이크로소프트는 미 국가안보국(NSA)의 경고 이후 양자내성암호(PQC) 전환 준비 목표를 2027년으로 앞당겼고, 아마존은 드론 배송 경쟁사 집라인과 제휴를 맺었다."
   ],
   "sources": [
-   {
-    "source": "Yahoo Finance",
-    "title": "Nvidia stock jumps nearly 12% on cloud business model report as AI trade rally reignites",
-    "url": "https://finance.yahoo.com/markets/article/nvidia-stock-jumps-as-investors-eye-lutnick-hearing-micron-earnings-145240840.html"
-   },
-   {
-    "source": "Newsquawk (Bloomberg 인용)",
-    "title": "Nvidia (NVDA) proposes revenue‑sharing to cloud providers for its new chips, according to Bloomberg",
-    "url": "https://www.newsquawk.com/headlines/nvidia-nvda-proposes-revenuesharing-to-cloud-providers-for-its-new-chips"
-   },
-   {
-    "source": "Yahoo Finance",
-    "title": "Anthropic Is in Talks to Borrow $17 Billion for Nvidia Chips. That’s Good News for Nvidia’s Cash Flow",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-talks-borrow-17-billion-204530743.html"
-   },
-   {
-    "source": "CNBC",
-    "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
-    "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html"
-   },
-   {
-    "source": "The Standard (HK)",
-    "title": "Lutnick says chip-tracking requirement in the works",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNLVFvNXdlTVhjRnVrNlZnczN1ZW5QalowMUpwQXlyc3I3dnp1TGdidkxDemFCUnVTcDQxTHdNM2xpZ0JwdTBRTXVaSkFybnc3bFkyV0JvZ29xMTdrU3F5V2UxQW9vdjhjbXJON0s0YzBDS3RBbTJtUEsyWGFJX2VhNHRidW1Bd3RLbGZNamZ0SkppYUVtOHd6Z1FiVjFLNGdPUXloc0xR?oc=5"
-   },
-   {
-    "source": "The Washington Post",
-    "title": "ChatGPT maker OpenAI faces new class-action lawsuit filed by Newsweek",
-    "url": "https://www.washingtonpost.com/business/2026/12/17/chatgpt-maker-openai-faces-new-class-action-lawsuit-filed-by-newsweek/"
-   }
-  ]
- }
-}
+   {"source": "CNBC", "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time", "url": "URL_ANTH"},
+   {"source": "Bloomberg", "title": "Lutnick Points Fingers, Intensifies Pressure on Nvidia Over Chip Smuggling", "url": "URL_LUT"},
+   {"source": "The New York Times", "title": "Senate Panel Demands Intelligence Reports on Chip Diversion to China", "url": "URL_NYT"},
+   {"source": "CNBC", "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains", "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html"},
+   {"source": "CNBC", "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning", "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html"},
+   {"source": "Reuters (Investing.com)", "title": "Equities climb in broad rally but Micron warning weighs on semis", "url": "https://www.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis-5095535"}
+  ]}}
