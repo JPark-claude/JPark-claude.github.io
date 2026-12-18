@@ -1,13 +1,21 @@
-{"date": "2026-12-19", "written": "WRITTEN",
- "market": {"title": "뉴욕증시 3일 연속 상승…저가 매수에 S&P 500 주간 3%대 반등, 마이크론은 6% 하락",
+{
+ "date": "2026-12-19",
+ "written": "2026-12-18T22:47:16Z",
+ "market": {
+  "title": "뉴욕증시 3일 연속 상승…저가 매수에 S&P 500 주간 3%대 반등, 마이크론은 6% 하락",
   "body": [
    "18일(현지시간) 뉴욕증시는 3거래일 연속 올랐다. S&P 500은 1.46% 오른 7,301.33, 나스닥은 1.92% 오른 24,888.18, 다우는 1.23% 오른 49,574.63에 마감했다. 두 달가량 이어진 조정으로 낙폭이 컸던 종목을 중심으로 저가 매수가 들어오고, 연말 절세성 매도가 잦아든 것이 반등 배경으로 꼽힌다. 분기 옵션 만기일이 겹치며 거래량도 20일 평균을 크게 웃돌았다. 이번 주 S&P 500은 3.33%, 나스닥은 5.51% 올랐다.",
    "S&P 500 11개 업종이 모두 올랐고, 경기소비재가 2%대 상승으로 가장 강했다. 반면 이틀 새 15% 넘게 급등했던 필라델피아 반도체지수는 0.14% 오르는 데 그쳤다. 전날 장 마감 후 시장 예상을 웃도는 분기 실적을 낸 마이크론이 미국 수출 통제와 중국 수요 둔화, 데이터센터 관련 규제 강화를 위험 요인으로 언급하면서 6.2% 하락해 반도체주의 상승 탄력을 눌렀다. 엔비디아는 장 초반 약세를 딛고 오름세로 마감했다.",
    "변동성지수(VIX)는 14.67% 내린 17.39로 떨어져 투자자 불안이 한층 누그러진 모습이다. 미 10년물 국채 금리는 0.008%p 오른 4.979%로 5% 문턱 아래에서 머물렀고, 달러 인덱스는 0.37% 오른 106.44를 기록했다. WTI 유가는 0.56% 내린 배럴당 81.05달러, 금 선물은 1.59% 하락했다. 마켓 데스크 심리 종합지수는 56.5로 '탐욕' 구간에 있다.",
    "개별 실적 중에서는 중국 매출 부진과 매출 전망 미달을 드러낸 나이키가 6.7% 내린 반면, 크루즈 업체 카니발은 분기 실적 호조에 6.5% 올랐다. 다음 주는 크리스마스 연휴로 거래일이 줄어드는 만큼 거래량이 얇은 가운데 연말 랠리가 이어질지가 관심사로 풀이된다."
   ],
-  "watch": ["12/25(금) 03:00 미 증시 크리스마스이브 조기 폐장(현지 24일 오후 1시)", "12/25(금) 크리스마스로 미 증시 휴장"]},
- "tech": {"title": "앤트로픽 시가총액 2조 달러 돌파…엔비디아 칩 우회 수출 둘러싼 워싱턴 압박은 거세져",
+  "watch": [
+   "12/25(금) 03:00 미 증시 크리스마스이브 조기 폐장(현지 24일 오후 1시)",
+   "12/25(금) 크리스마스로 미 증시 휴장"
+  ]
+ },
+ "tech": {
+  "title": "앤트로픽 시가총액 2조 달러 돌파…엔비디아 칩 우회 수출 둘러싼 워싱턴 압박은 거세져",
   "body": [
    "AI 기업 앤트로픽의 주가가 18일 12% 급등하며 시가총액이 처음으로 2조 달러를 넘어섰다. CNBC 등에 따르면 앤트로픽은 기업 고객 기반을 빠르게 넓히는 가운데 나스닥-100 지수 편입을 앞두고 있어, 지수 추종 자금 유입 기대가 주가를 밀어 올린 것으로 풀이된다. 다만 상승 속도가 월가의 낙관적 전망마저 앞지르고 있다는 지적도 나온다.",
    "미국 정부의 AI 반도체 수출 통제는 엔비디아를 정면으로 겨누고 있다. 하워드 러트닉 상무장관은 상원 청문회를 전후해 엔비디아 칩의 중국 밀반입 문제와 관련해 회사 측 책임을 강조했고, 상무부는 청문회 이후 수십 곳의 기관을 거래 제한 명단에 추가한 것으로 전해졌다. 상원 위원회는 칩 우회 수출에 관한 정보 보고서 제출까지 요구했으며, 엔비디아는 고객사에 수출 규정 준수 협조를 요청한 것으로 알려졌다. 통제 강화는 AI 칩 공급망 전반의 불확실성 요인으로 보인다.",
@@ -15,10 +23,31 @@
    "AI 서비스와 안전 분야에서도 움직임이 이어졌다. 오픈AI는 영상까지 실시간 양방향으로 주고받는 'GPT-Live-1.2'를 공개했고, 블룸버그는 오픈AI와 앤트로픽이 스스로 성능을 개선하는 AI의 한계선을 설정하려 한다고 보도했다. 마이크로소프트는 미 국가안보국(NSA)의 경고 이후 양자내성암호(PQC) 전환 준비 목표를 2027년으로 앞당겼고, 아마존은 드론 배송 경쟁사 집라인과 제휴를 맺었다."
   ],
   "sources": [
-   {"source": "CNBC", "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time", "url": "URL_ANTH"},
-   {"source": "Bloomberg", "title": "Lutnick Points Fingers, Intensifies Pressure on Nvidia Over Chip Smuggling", "url": "URL_LUT"},
-   {"source": "The New York Times", "title": "Senate Panel Demands Intelligence Reports on Chip Diversion to China", "url": "URL_NYT"},
-   {"source": "CNBC", "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains", "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html"},
-   {"source": "CNBC", "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning", "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html"},
-   {"source": "Reuters (Investing.com)", "title": "Equities climb in broad rally but Micron warning weighs on semis", "url": "https://www.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis-5095535"}
-  ]}}
+   {
+    "source": "CNBC",
+    "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tWG9oVzVLcnBtT1oyU21QODhCcUZJMHJuek9jQ251ZlBDTDlsbkRRQmVtUGJhV1JRM2dpdW5wRHM2YWlkaU9yb0FzLWNNX3pXeUd2OUwtVmE2d3hXNmk2SmtyY1lTc2hHcXlkaTdqNTAzb2xXVGfSAXtBVV95cUxPbUVteGM0ZWswcXYyWkNmaEVnZENyc2FhT1FaWk85SUZ0QzB6QjhGbjU2SUtFekdGcURVOFoxcWNka0toX2tnZHJaQ2xkRjhCdjhkOWlESWVpUlRWN3ZfOUxlajhXLUJncVdadkFSMlZ2aGVycy1YWms1a1k?oc=5"
+   },
+   {
+    "source": "The New York Times",
+    "title": "Senate Panel Demands Intelligence Reports on Chip Diversion to China",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdVZSbmEycldqcUxyck9IMEw0VWhHWnRmVVhiYTRmZFFnXzM1ZUZJMDlRZVZzU2k4b0tzMXNJQlh0TGo0cS1LNHB5dnU0cmk1Y3p5QTRhdndiWThlTng3aDY3amFfOWp6WXVwX0Q2VG5hWFF5OEpWUTZjaEY1UE4zY2pHYUdNYzU3M2JB?oc=5"
+   },
+   {
+    "source": "CNBC",
+    "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+    "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html"
+   },
+   {
+    "source": "CNBC",
+    "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+    "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html"
+   },
+   {
+    "source": "Reuters (Investing.com)",
+    "title": "Equities climb in broad rally but Micron warning weighs on semis",
+    "url": "https://www.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis-5095535"
+   }
+  ]
+ }
+}
