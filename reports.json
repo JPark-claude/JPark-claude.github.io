@@ -1,6 +1,242 @@
 {
   "weeks": [
     {
+      "week": "2026-12-19",
+      "written": "2026-12-18T23:39:32Z",
+      "overview": "이번 주 월가 리포트는 연준의 금리 인상과 AI 투자 자금 조달 우려 속에 엇갈렸다. JPMorgan은 2027년 S&P 500 목표를 7,700으로 낮춘 반면, Goldman Sachs(8,700)와 Citi는 이익과 경기를 근거로 낙관을 유지했고, BlackRock은 조정 이후 미국 주식을 비중확대로 올렸다. 종목에서는 BofA의 마벨 매수 상향, Wells Fargo의 AMD 최선호주 선정, Jefferies의 클라우드플레어 매수 상향 등 AI 인프라·네트워킹 종목에 대한 긍정적 의견이 이어졌다. 주 후반에는 미·중 반도체 수출 기대와 마이크론 실적으로 반도체주가 급반등했다.",
+      "items": [
+        {
+          "rank": 1,
+          "region": "해외",
+          "broker": "BlackRock (자산운용)",
+          "title": "Weekly commentary: The next phase of the AI revolution",
+          "date": "2026-12-14",
+          "category": "미국 증시",
+          "tickers": [],
+          "must": false,
+          "summary": "BlackRock Investment Institute는 빅테크의 2030년까지 AI 인프라 투자 추정치가 1년 새 약 3배로 늘었다며, 아직 소수에 머문 AI의 실적 효과가 점차 넓게 퍼질 것으로 봤다. 최근 조정으로 밸류에이션이 낮아진 점을 들어 미국 주식 전술 의견을 중립에서 비중확대로 올렸다.",
+          "points": [
+            "하이퍼스케일러 2030년까지 설비투자 컨센서스 약 6조 달러 — 1년 새 약 3배",
+            "미국 주식 전술 의견 중립→비중확대, 미국 단기국채·신흥국 현지통화 채권 비중확대 유지",
+            "주간 S&P 500 -3.2%(조정 근접), 나스닥 -2.5%(조정 진입)",
+            "미국 10년물 금리 13bp 하락한 4.89%, 2년물 4.76%"
+          ],
+          "why": "대형 운용사가 조정 국면에서 미국 주식 의견을 상향한 공식 견해이며 원문 PDF를 무료로 받을 수 있다.",
+          "views": null,
+          "url": "https://www.blackrock.com/investing/insights/weekly-commentary",
+          "url_label": "리포트 페이지",
+          "files": [
+            {
+              "label": "원문 PDF",
+              "url": "https://www.blackrock.com/us/individual/literature/market-commentary/weekly-investment-commentary-en-us-20261214-the-next-phase-of-the-ai-revolution.pdf",
+              "type": "pdf"
+            }
+          ],
+          "access": "무료 원문"
+        },
+        {
+          "rank": 2,
+          "region": "해외",
+          "broker": "JPMorgan",
+          "title": "2027년 말 S&P 500 목표 8,200→7,700 하향",
+          "date": "2026-12-15",
+          "category": "미국 증시",
+          "tickers": [],
+          "must": false,
+          "summary": "JPMorgan(두브라브코 라코스-부야스 팀)은 지난달 내놓은 2027년 말 S&P 500 목표치를 3주 만에 약 6% 낮췄다. 연준의 추가 긴축 가능성과 AI 투자 자금 조달·규제 환경 악화 위험을 이유로 들었으며, 컴퓨팅 수요 자체의 둔화를 예상한 것은 아니라고 밝혔다.",
+          "points": [
+            "목표치 8,200→7,700 — 전일 종가(7,000 바로 아래) 대비 약 10% 상승 여지",
+            "2027년 EPS 전망 430→415달러(약 13% 성장, 컨센서스 약 16%)",
+            "적용 PER 약 19배→18.5배",
+            "연준 기준금리 4.00~4.25%로 인상, 2027년 2회 추가 인상 전망을 반영"
+          ],
+          "why": "월가 대형사가 연간 전망을 내놓은 지 몇 주 만에 하향한 것으로 국내외 언론에 폭넓게 인용됐다.",
+          "views": null,
+          "url": "https://investinglive.com/stocks/icymi-jpmorgan-cuts-2027-s-p-500-target-to-7-700-weeks-after-setting-it-at-8-200/",
+          "url_label": "보도 기사",
+          "files": [],
+          "access": "원문 비공개 · 보도 요약"
+        },
+        {
+          "rank": 3,
+          "region": "해외",
+          "broker": "Bank of America",
+          "title": "마벨 투자의견 중립→매수 상향, 목표가 180→200달러",
+          "date": "2026-12-14",
+          "category": "테크 기업",
+          "tickers": [
+            "MRVL"
+          ],
+          "must": true,
+          "summary": "BofA 비벡 아리아 애널리스트는 마벨을 AI 데이터센터의 'IP 강자'로 평가하며 투자의견을 매수로 올렸다. 네트워킹·광통신이 컴퓨트보다 빠르게 성장할 수 있다고 봤고, 루멘텀 인수 발표 이후 약 40% 하락은 과도하다고 판단했다.",
+          "points": [
+            "목표가 180→200달러, 중립→매수",
+            "11/2 루멘텀 인수 발표 후 주가 약 40% 하락 vs 같은 기간 SOX 지수 -24%",
+            "회사 측 전망: 스케일아웃 인터커넥트 매출 FY2027·FY2028 각각 2배, 스케일업 광학 매출 FY2028 말 연환산 10억 달러",
+            "리스크로 루멘텀 인수 시너지와 엔비디아·구글 고객 집중도를 제시"
+          ],
+          "why": "고정 종목(MRVL)이며 광통신·AI 네트워킹 투자 논리를 정면으로 다룬 투자의견 상향이다.",
+          "views": null,
+          "url": "https://cryptobriefing.com/bank-of-america-upgrades-marvell-buy",
+          "url_label": "보도 기사",
+          "files": [],
+          "access": "원문 비공개 · 보도 요약"
+        },
+        {
+          "rank": 4,
+          "region": "해외",
+          "broker": "Wells Fargo",
+          "title": "AMD를 2027년 반도체 최선호주로 선정, 목표가 650달러",
+          "date": "2026-12-17",
+          "category": "테크 기업",
+          "tickers": [
+            "AMD"
+          ],
+          "must": true,
+          "summary": "Wells Fargo 커티 탁 애널리스트는 AMD를 2027년 반도체 최선호주(Top Pick)로 꼽고 목표가를 650달러로 제시했다. Helios 랙 스케일 AI 플랫폼 출하 본격화와 시장이 과소평가한 마진 확대 여지를 근거로 들었다.",
+          "points": [
+            "목표가 650달러 — 보도 시점 주가 대비 약 43% 상승 여지(Wells Fargo 추정)",
+            "3분기 데이터센터 매출 전년 대비 97% 증가, 4분기 가이던스 170억 달러 충족·상회 경로로 평가",
+            "ROCm 7.0이 대규모 추론에서 CUDA와 성능 대등 수준에 도달했다고 판단",
+            "같은 주 미·중 반도체 수출 확대 기대에 AMD 주가 이틀 연속 급등"
+          ],
+          "why": "고정 종목(AMD)이며 연말 최선호주 선정으로 주가 반등 국면과 맞물렸다.",
+          "views": null,
+          "url": "https://api.finexus.net/api/news/earnings/139138/html",
+          "url_label": "보도 기사",
+          "files": [],
+          "access": "원문 비공개 · 보도 요약"
+        },
+        {
+          "rank": 5,
+          "region": "해외",
+          "broker": "Goldman Sachs",
+          "title": "2027년 말 S&P 500 8,700 — 방어주 반등은 밸류에이션보다 이익 추정치에 달려",
+          "date": "2026-12-11",
+          "category": "미국 증시",
+          "tickers": [],
+          "must": false,
+          "summary": "Goldman Sachs 벤 스나이더 팀은 2027년 말 S&P 500 목표 8,700을 유지하면서, 방어 섹터 성과가 밸류에이션보다 이익 추정치 수정과 AI 심리에 좌우된다고 분석했다. 포지셔닝이 바닥권에 가까워졌지만 과거 주요 저점보다는 아직 높다고 진단했다.",
+          "points": [
+            "목표 8,700 — 12/10 지수 대비 약 23% 상승 여지, 2027·2028년 이익 각 11% 성장 전망",
+            "S&P 500은 10/6 고점 대비 약 10% 하락, AI 관련주 제외 지수는 +3%",
+            "포지셔닝 지표 +0.7→약 -0.4",
+            "선행 PER 20배 미만·이익 성장 5% 이상 방어주 27개 선별(유나이티드헬스, CVS, 암젠 등)"
+          ],
+          "why": "AI 조정 국면에서 지수 목표를 유지한 근거와 섹터 전략을 함께 제시했다(노트 12/11, 보도 12/14).",
+          "views": null,
+          "url": "https://investinglive.com/stocks/goldman-sees-s-p-500-at-8-700-by-end-2027-as-defensive-rally-hinges-on-earnings-not-p-es/",
+          "url_label": "보도 기사",
+          "files": [],
+          "access": "원문 비공개 · 보도 요약"
+        },
+        {
+          "rank": 6,
+          "region": "해외",
+          "broker": "Jefferies",
+          "title": "클라우드플레어 투자의견 보유→매수, 목표가 315→500달러",
+          "date": "2026-12-11",
+          "category": "테크 기업",
+          "tickers": [
+            "NET"
+          ],
+          "must": true,
+          "summary": "이번 주(12/12~18) 나온 클라우드플레어 리포트는 목표가 조정 위주여서, 직전 거래일인 12/11에 나온 가장 의미 있는 리포트를 실었다. Jefferies는 Workers 개발자 플랫폼이 주도하는 성장 변곡점과 AI가 이끄는 애플리케이션 서비스·제로트러스트 성장을 근거로 투자의견을 매수로 올렸다.",
+          "points": [
+            "보유→매수, 목표가 315→500달러(EV/CY28 매출 37배 적용)",
+            "최근 12개월 매출 약 27.3억 달러, 전년 대비 약 36% 성장, 매출총이익률 약 72%",
+            "성장 조정 밸류에이션 0.88배 — 팔로알토 1.41배, 크라우드스트라이크 1.15배, 포티넷 1.10배",
+            "이번 주: RBC 목표가 350→371달러(12/15, 시장수익률 상회), Bernstein 363달러·시장수익률(12/16)"
+          ],
+          "why": "고정 종목(NET)이며 AI '에이전틱 인터넷' 수혜 논리를 담은 투자의견 상향이다.",
+          "views": null,
+          "url": "https://cryptobriefing.com/jefferies-upgrades-cloudflare-buy-500-target/",
+          "url_label": "보도 기사",
+          "files": [],
+          "access": "원문 비공개 · 보도 요약"
+        },
+        {
+          "rank": 7,
+          "region": "해외",
+          "broker": "Citi",
+          "title": "시장은 성장을 지나치게 비관 — 2027년 미국 성장 컨센서스 상회 전망",
+          "date": "2026-12-14",
+          "category": "미국 증시",
+          "tickers": [],
+          "must": false,
+          "summary": "Citi Wealth 최고투자책임자실의 JP 코비엘로는 미국 증시 조정에도 미국 경제에 대한 낙관을 유지하며, 시장이 성장 둔화를 과도하게 반영하고 있다고 주장했다. 기록적인 기업 이익, 폭넓은 설비투자 증가, 실질금리 상승을 강한 경제의 신호로 봤다.",
+          "points": [
+            "주가는 10월 초 고점 대비 약 12% 하락했으나 채권은 성장 우려를 반영하지 않았다고 평가",
+            "기업 이익이 75년 만의 최고 수준 부근",
+            "2026년 대형주 전 섹터 이익 증가 전망 — 금융위기 이후 두 번뿐인 경우",
+            "2027년 미국 성장률이 수개월 안에 컨센서스를 웃돌 것으로 예상"
+          ],
+          "why": "조정 국면에서 거시 경기 낙관론의 근거를 정리한 대형사 견해다.",
+          "views": null,
+          "url": "https://www.businessinsider.jp/article/2612-stock-market-sell-off-citi-resilient-ai-economy-outlook/",
+          "url_label": "보도 기사",
+          "files": [],
+          "access": "원문 비공개 · 보도 요약"
+        },
+        {
+          "rank": 8,
+          "region": "해외",
+          "broker": "J.P. Morgan Asset Management (자산운용)",
+          "title": "Weekly Market Recap — week of December 14, 2026",
+          "date": "2026-12-14",
+          "category": "미국 증시",
+          "tickers": [],
+          "must": false,
+          "summary": "J.P. Morgan Asset Management는 주간 리캡에서 연준의 25bp 인상과 미국 11월 물가를 정리하고, '이번 주의 생각'으로 AI 인프라 투자에 따른 기업 차입 증가가 채권 금리에 상승 압력을 줄 수 있다고 짚었다.",
+          "points": [
+            "연준 기준금리 25bp 인상, 4.00~4.25%",
+            "미국 11월 CPI 전월 대비 -0.1%, 전년 대비 3.7%",
+            "IIF 집계 글로벌 부채 3Q26 말 사상 최대 372조 달러 — AI 인프라 구축으로 자본집약도 상승",
+            "글로벌 자본 확보 경쟁이 채권 금리 상승 압력으로 이어질 수 있다고 평가"
+          ],
+          "why": "AI 투자와 금리의 연결고리를 짚은 공개 자료로, 원문 PDF를 무료로 받을 수 있다.",
+          "views": null,
+          "url": "https://am.jpmorgan.com/sg/en/asset-management/adv/insights/market-insights/market-updates/weekly-market-recap/",
+          "url_label": "리포트 페이지",
+          "files": [
+            {
+              "label": "원문 PDF (매주 같은 주소로 갱신)",
+              "url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/institutional/insights/market-insights/market-updates/weekly-market-recap/wmr-weekly.pdf",
+              "type": "pdf"
+            }
+          ],
+          "access": "무료 원문"
+        },
+        {
+          "rank": 9,
+          "region": "국내",
+          "broker": "키움증권",
+          "title": "미국 반도체 급등·마이크론 실적 점검 — 메모리 전망 훼손 아니다",
+          "date": "2026-12-18",
+          "category": "테크 기업",
+          "tickers": [
+            "MU",
+            "NVDA",
+            "AMD"
+          ],
+          "must": false,
+          "summary": "키움증권 한지영 연구원은 미·중 반도체 협력 기대와 AI 인프라 투자 기대로 미국 반도체주가 급등한 흐름을 점검하며, 마이크론의 시간외 약세는 메모리 전망이 나빠진 것이 아니므로 지나치게 부정적으로 볼 필요는 없다고 진단했다. 다만 차익실현과 일본은행 회의 경계로 상승 여력은 제한될 수 있다고 봤다.",
+          "points": [
+            "12/17 필라델피아 반도체지수 +8.65%, 나스닥 +4.14% — 엔비디아 +11.75%, AMD +11.60%",
+            "마이크론 FQ1 매출 636.1억 달러(컨센서스 619.9억 달러 상회), 2분기 가이던스 680억 달러로 일부 기대(700억 달러+)에는 못 미쳐",
+            "마이크론 뉴욕주 250억 달러 HBM 패키징 공장, 360억 달러 자사주 매입 승인 추가",
+            "미국 선물·옵션 동시 만기에 따른 단기 수급 변동성 유의"
+          ],
+          "why": "국내 증권사가 이번 주 미국 반도체 랠리와 마이크론 실적을 함께 정리한 코멘트다.",
+          "views": null,
+          "url": "https://www.etoday.co.kr/news/view/2662479",
+          "url_label": "보도 기사",
+          "files": [],
+          "access": "보도·증권사 페이지 요약"
+        }
+      ]
+    },
+    {
       "week": "2026-12-12",
       "written": "2026-12-11T23:38:49Z",
       "overview": "이번 주 리포트는 FOMC 금리 인상과 미국 10년물 5% 안팎의 고금리 속에서도 2027년 미국 증시 강세 전망을 유지하되, '실적과 현금흐름으로 증명하는 선별 장세'를 강조한 점이 공통이다. Wells Fargo(8,200~8,400)·RBC(8,050)·Morgan Stanley(8,700)가 지수 상승을 점쳤고, BlackRock은 AI 도입 기업 선별과 채권 비중 재평가를 제시했다. 반도체에서는 Goldman Sachs가 2027~28년 데이터센터 투자 지속을 주장한 반면 Citi는 AMD 목표가를 낮추는 등 AI주 변동성이 반영됐다. 이번 주에는 확인 가능한 국내 증권사의 미국 시장·기업 리포트를 찾지 못해 해외 리포트만 실었고, 무료 원문 중 Vanguard 자료는 11월 발간본이다.",
