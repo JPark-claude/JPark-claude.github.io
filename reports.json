@@ -30,6 +30,11 @@
               "label": "원문 PDF",
               "url": "https://www.blackrock.com/us/individual/literature/market-commentary/weekly-investment-commentary-en-us-20261214-the-next-phase-of-the-ai-revolution.pdf",
               "type": "pdf"
+            },
+            {
+              "label": "한글 해설",
+              "url": "https://jpark-claude.github.io/reports/2026-12-19/blackrock-weekly-ko.html",
+              "type": "html"
             }
           ],
           "access": "무료 원문"
@@ -203,6 +208,11 @@
               "label": "원문 PDF (매주 같은 주소로 갱신)",
               "url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/institutional/insights/market-insights/market-updates/weekly-market-recap/wmr-weekly.pdf",
               "type": "pdf"
+            },
+            {
+              "label": "한글 해설",
+              "url": "https://jpark-claude.github.io/reports/2026-12-19/jpmam-weekly-recap-ko.html",
+              "type": "html"
             }
           ],
           "access": "무료 원문"
