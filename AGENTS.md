@@ -18,7 +18,8 @@ sw.js, manifest.webmanifest, icons/   PWA(휴대폰 앱 설치). 캐시 이름 m
 scripts/fetch_news.py      관심 종목·테크 뉴스 수집 → news.json (표준 라이브러리만 사용)
 scripts/build_briefing.py  지수·금리·환율·원자재·헤드라인 수집 → briefing.json
 scripts/build_sentiment.py 미국 증시 심리 종합지수(0~100) 계산 → sentiment.json
-tickers.json           관심 종목 목록 (사이트의 도구 탭에서 GitHub 토큰으로 저장하면 이 파일이 갱신됨)
+tickers.json           관심 종목 목록. 기본은 빈 목록([])이 정상이다 — 사용자가 필요할 때 사이트에서 등록한다
+                       (도구 탭에서 GitHub 토큰으로 저장하면 이 파일이 갱신되고, 등록된 종목만 뉴스를 모은다)
 news.json, briefing.json, sentiment.json   GitHub Actions가 자동 커밋하는 데이터
 briefing-ai.json       증시 모닝 브리핑 글 + 테크 브리핑 글 (Claude 예약 작업이 작성)
 reports.json, reports/YYYY-MM-DD/*-ko.html  주간 증권사·운용사 리포트 모음과 한글 해설 (Claude 예약 작업이 작성)
@@ -30,7 +31,7 @@ sentiment_manual.json  AAII·NAAIM 주간값 수동 기록 (Claude 예약 작업
 
 홈 · 테크 · 리포트 · 공시 · 실적 · 뉴스 · 내부자거래 · 스톡맵 · 도구
 
-- **홈**: 증시 모닝 브리핑 글(briefing-ai.json의 market), 심리 종합지수, 시장 개요, 관심 종목.
+- **홈**: 증시 모닝 브리핑 글(briefing-ai.json의 market), 심리 종합지수, 시장 개요, 관심 종목(필요할 때 등록, 비어 있어도 정상).
   관심 종목 등락은 브리핑 글에 넣지 않는다.
 - **테크**: 미국·해외 테크 브리핑 글(briefing-ai.json의 tech)과 해외 테크 뉴스. **한국 테크 뉴스는 제외**.
 - **리포트**: 섹션 제목 '주간 증권사·운용사 리포트'. 매주 토요일 5~10개, MRVL·AMD·NET은 매주 필수.
