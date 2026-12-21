@@ -1,53 +1,59 @@
 {
- "date": "2026-12-19",
- "written": "2026-12-18T22:47:16Z",
- "market": {
-  "title": "뉴욕증시 3일 연속 상승…저가 매수에 S&P 500 주간 3%대 반등, 마이크론은 6% 하락",
-  "body": [
-   "18일(현지시간) 뉴욕증시는 3거래일 연속 올랐다. S&P 500은 1.46% 오른 7,301.33, 나스닥은 1.92% 오른 24,888.18, 다우는 1.23% 오른 49,574.63에 마감했다. 두 달가량 이어진 조정으로 낙폭이 컸던 종목을 중심으로 저가 매수가 들어오고, 연말 절세성 매도가 잦아든 것이 반등 배경으로 꼽힌다. 분기 옵션 만기일이 겹치며 거래량도 20일 평균을 크게 웃돌았다. 이번 주 S&P 500은 3.33%, 나스닥은 5.51% 올랐다.",
-   "S&P 500 11개 업종이 모두 올랐고, 경기소비재가 2%대 상승으로 가장 강했다. 반면 이틀 새 15% 넘게 급등했던 필라델피아 반도체지수는 0.14% 오르는 데 그쳤다. 전날 장 마감 후 시장 예상을 웃도는 분기 실적을 낸 마이크론이 미국 수출 통제와 중국 수요 둔화, 데이터센터 관련 규제 강화를 위험 요인으로 언급하면서 6.2% 하락해 반도체주의 상승 탄력을 눌렀다. 엔비디아는 장 초반 약세를 딛고 오름세로 마감했다.",
-   "변동성지수(VIX)는 14.67% 내린 17.39로 떨어져 투자자 불안이 한층 누그러진 모습이다. 미 10년물 국채 금리는 0.008%p 오른 4.979%로 5% 문턱 아래에서 머물렀고, 달러 인덱스는 0.37% 오른 106.44를 기록했다. WTI 유가는 0.56% 내린 배럴당 81.05달러, 금 선물은 1.59% 하락했다. 마켓 데스크 심리 종합지수는 56.5로 '탐욕' 구간에 있다.",
-   "개별 실적 중에서는 중국 매출 부진과 매출 전망 미달을 드러낸 나이키가 6.7% 내린 반면, 크루즈 업체 카니발은 분기 실적 호조에 6.5% 올랐다. 다음 주는 크리스마스 연휴로 거래일이 줄어드는 만큼 거래량이 얇은 가운데 연말 랠리가 이어질지가 관심사로 풀이된다."
-  ],
-  "watch": [
-   "12/25(금) 03:00 미 증시 크리스마스이브 조기 폐장(현지 24일 오후 1시)",
-   "12/25(금) 크리스마스로 미 증시 휴장"
-  ]
- },
- "tech": {
-  "title": "앤트로픽 시가총액 2조 달러 돌파…엔비디아 칩 우회 수출 둘러싼 워싱턴 압박은 거세져",
-  "body": [
-   "AI 기업 앤트로픽의 주가가 18일 12% 급등하며 시가총액이 처음으로 2조 달러를 넘어섰다. CNBC 등에 따르면 앤트로픽은 기업 고객 기반을 빠르게 넓히는 가운데 나스닥-100 지수 편입을 앞두고 있어, 지수 추종 자금 유입 기대가 주가를 밀어 올린 것으로 풀이된다. 다만 상승 속도가 월가의 낙관적 전망마저 앞지르고 있다는 지적도 나온다.",
-   "미국 정부의 AI 반도체 수출 통제는 엔비디아를 정면으로 겨누고 있다. 하워드 러트닉 상무장관은 상원 청문회를 전후해 엔비디아 칩의 중국 밀반입 문제와 관련해 회사 측 책임을 강조했고, 상무부는 청문회 이후 수십 곳의 기관을 거래 제한 명단에 추가한 것으로 전해졌다. 상원 위원회는 칩 우회 수출에 관한 정보 보고서 제출까지 요구했으며, 엔비디아는 고객사에 수출 규정 준수 협조를 요청한 것으로 알려졌다. 통제 강화는 AI 칩 공급망 전반의 불확실성 요인으로 보인다.",
-   "메모리 업체 마이크론은 사상 최대 분기 실적으로 AI 인프라 투자가 여전히 견조하다는 신호를 보냈지만, 수출 통제와 중국 수요 둔화를 위험 요인으로 짚으면서 AI 투자 사이클의 지속성을 둘러싼 회의론도 완전히 걷히지는 않았다.",
-   "AI 서비스와 안전 분야에서도 움직임이 이어졌다. 오픈AI는 영상까지 실시간 양방향으로 주고받는 'GPT-Live-1.2'를 공개했고, 블룸버그는 오픈AI와 앤트로픽이 스스로 성능을 개선하는 AI의 한계선을 설정하려 한다고 보도했다. 마이크로소프트는 미 국가안보국(NSA)의 경고 이후 양자내성암호(PQC) 전환 준비 목표를 2027년으로 앞당겼고, 아마존은 드론 배송 경쟁사 집라인과 제휴를 맺었다."
-  ],
-  "sources": [
-   {
-    "source": "CNBC",
-    "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tWG9oVzVLcnBtT1oyU21QODhCcUZJMHJuek9jQ251ZlBDTDlsbkRRQmVtUGJhV1JRM2dpdW5wRHM2YWlkaU9yb0FzLWNNX3pXeUd2OUwtVmE2d3hXNmk2SmtyY1lTc2hHcXlkaTdqNTAzb2xXVGfSAXtBVV95cUxPbUVteGM0ZWswcXYyWkNmaEVnZENyc2FhT1FaWk85SUZ0QzB6QjhGbjU2SUtFekdGcURVOFoxcWNka0toX2tnZHJaQ2xkRjhCdjhkOWlESWVpUlRWN3ZfOUxlajhXLUJncVdadkFSMlZ2aGVycy1YWms1a1k?oc=5"
-   },
-   {
-    "source": "The New York Times",
-    "title": "Senate Panel Demands Intelligence Reports on Chip Diversion to China",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdVZSbmEycldqcUxyck9IMEw0VWhHWnRmVVhiYTRmZFFnXzM1ZUZJMDlRZVZzU2k4b0tzMXNJQlh0TGo0cS1LNHB5dnU0cmk1Y3p5QTRhdndiWThlTng3aDY3amFfOWp6WXVwX0Q2VG5hWFF5OEpWUTZjaEY1UE4zY2pHYUdNYzU3M2JB?oc=5"
-   },
-   {
-    "source": "CNBC",
-    "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-    "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html"
-   },
-   {
-    "source": "CNBC",
-    "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
-    "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html"
-   },
-   {
-    "source": "Reuters (Investing.com)",
-    "title": "Equities climb in broad rally but Micron warning weighs on semis",
-    "url": "https://www.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis-5095535"
-   }
-  ]
- }
+  "date": "2026-12-22",
+  "written": "2026-12-21T22:49:59Z",
+  "market": {
+    "title": "뉴욕증시 4거래일 연속 상승…빅테크 강세 속 반도체는 수출통제 법안에 '주춤'",
+    "body": [
+      "21일(현지시간) 뉴욕증시는 3대 지수가 나란히 올라 4거래일 연속 상승했다. S&P500은 0.66% 오른 7,349.16, 나스닥종합은 0.52% 오른 25,017.28, 다우는 0.45% 오른 49,799.83에 마감했다. 러셀2000도 0.32% 올랐고 변동성지수(VIX)는 17.0으로 낮아졌다. 연말 휴장을 앞둔 얇은 거래 속에서 현금 창출력이 큰 대형 기술주로 매수세가 몰리며 이른바 '산타 랠리' 기대가 이어진 것으로 풀이된다.",
+      "다만 반도체는 흐름이 달랐다. 필라델피아 반도체지수는 0.67% 내린 10,125.62로 지수 상승에서 소외됐다. 미 상원이 중국 등으로의 반도체 장비 수출 통제를 강화하는 수출통제현대화법을 통과시킨 데 이어 하원에서도 관련 법안이 처리되면서, 중국 매출 비중이 큰 장비주가 부담을 받았다. 어플라이드머티어리얼즈는 중국이 지난해 매출의 약 27%를 차지했던 만큼 하루 새 약 5% 밀렸다. AI 투자 수혜주 안에서도 재무 체력과 규제 노출도에 따라 옥석 가리기가 진행되는 모습으로 보인다.",
+      "매크로 변수는 비교적 잠잠했다. 미 10년물 국채금리는 0.03%p 오른 5.01%로 5%대를 유지했고, 달러인덱스는 0.14% 내린 106.14였다. WTI는 0.69% 오른 배럴당 81.81달러, 금은 1.18% 내린 3,634.6달러를 기록했다. 비트코인은 2.92% 하락한 4만5천 달러 선에서 거래되며 위험자산 가운데 약세가 두드러졌다. 원/달러 환율은 1,332원대로 내려왔다. 마켓 데스크 심리 종합지수는 62.1로 '탐욕' 구간에 머물러 있다.",
+      "이번 주는 성탄절 연휴로 24일 조기 폐장, 25일 휴장이 예정돼 거래일이 짧다. 23일 한꺼번에 나오는 개인소비지출(PCE) 물가와 3분기 GDP 확정치가 연초 금리 경로에 대한 시장의 판단을 가늠할 변수로 꼽힌다."
+    ],
+    "watch": [
+      "23일(수) 22:30 미국 11월 PCE 물가·내구재 주문·3분기 GDP 확정치",
+      "24일(목) 미국 증시 조기 폐장",
+      "25일(금) 성탄절 미국 증시 휴장"
+    ]
+  },
+  "tech": {
+    "title": "미 의회, AI 칩 수출통제 법안 처리…엔비디아 신뢰 회복 과제 속 AI 모델 경쟁은 가속",
+    "body": [
+      "미국 의회가 AI 반도체 수출 통제를 직접 손에 쥐었다. 하원은 21일(현지시간) AI 칩 수출 통제를 강화하는 법안들을 통과시켜 트럼프 대통령에게 넘겼다. 앞서 상원은 상무부 산업안보국(BIS)이 통제 대상 반도체 장비를 지정하고, 이미 해외에 판매한 장비의 수리·업데이트에도 허가를 받도록 하는 수출통제현대화법을 만장일치로 처리했다. 그동안 행정부 재량에 맡겨졌던 대중국 칩 정책을 의회가 법으로 묶으려는 움직임이어서, 엔비디아·ASML 등 공급망 전반의 중국 사업에 장기적인 제약이 될 수 있다는 해석이 나온다.",
+      "이번 입법은 최근 엔비디아를 둘러싼 논란과 의회 청문회의 여파 속에서 속도가 붙었다. 젠슨 황 엔비디아 CEO는 직원들에게 보낸 연말 서한에서 신뢰를 되찾기 위해 '쉼 없이' 노력하겠다고 밝혔다. 규제 강화와 평판 회복이라는 두 과제가 내년 엔비디아의 사업 환경을 좌우할 변수로 보인다.",
+      "AI 모델 경쟁은 연말에도 쉬지 않았다. 앤트로픽은 Claude Opus 5.6과 Sonnet 5.6을 내놓았고, 오픈AI도 새 모델을 발표했다. 오픈AI는 반도체 설계와 게임 개발을 겨냥한 'Voyager'를 공개했는데, AMD와 에픽게임즈가 첫 고객으로 이름을 올렸다. AI가 칩 설계 과정 자체에 들어가기 시작했다는 점에서 눈길을 끈다.",
+      "AI 안전과 보안을 둘러싼 논쟁도 커지고 있다. 마이크로소프트 CEO는 AI 연구소들이 사이버보안 위기를 만들어 놓고 그 해결책으로 돈을 번다고 비판했고, 오픈AI는 보안 전문가에 한해 모델 사용 제한을 완화하기로 했다. 구글에서는 프런티어 AI 개발 속도에 대한 우려를 이유로 또 한 명의 AI 연구자가 회사를 떠났고, AI 검색과 웹 트래픽 감소를 다룬 블로그 글을 삭제한 뒤 '편집상 실수'였다고 해명했다."
+    ],
+    "sources": [
+      {
+        "source": "CNBC",
+        "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+        "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
+      },
+      {
+        "source": "Wired",
+        "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+        "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/"
+      },
+      {
+        "source": "CNBC",
+        "title": "Nvidia CEO Jensen Huang vows to work 'tirelessly' to regain trust. Here's his holiday letter to employees",
+        "url": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html"
+      },
+      {
+        "source": "CNBC",
+        "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
+        "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html"
+      },
+      {
+        "source": "TechCrunch",
+        "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it",
+        "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
+      },
+      {
+        "source": "TechCrunch",
+        "title": "Another AI employee leaves Google over frontier pacing concerns",
+        "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/"
+      }
+    ]
+  }
 }
