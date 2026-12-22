@@ -1,59 +1,49 @@
 {
-  "date": "2026-12-22",
-  "written": "2026-12-21T22:49:59Z",
-  "market": {
-    "title": "뉴욕증시 4거래일 연속 상승…빅테크 강세 속 반도체는 수출통제 법안에 '주춤'",
-    "body": [
-      "21일(현지시간) 뉴욕증시는 3대 지수가 나란히 올라 4거래일 연속 상승했다. S&P500은 0.66% 오른 7,349.16, 나스닥종합은 0.52% 오른 25,017.28, 다우는 0.45% 오른 49,799.83에 마감했다. 러셀2000도 0.32% 올랐고 변동성지수(VIX)는 17.0으로 낮아졌다. 연말 휴장을 앞둔 얇은 거래 속에서 현금 창출력이 큰 대형 기술주로 매수세가 몰리며 이른바 '산타 랠리' 기대가 이어진 것으로 풀이된다.",
-      "다만 반도체는 흐름이 달랐다. 필라델피아 반도체지수는 0.67% 내린 10,125.62로 지수 상승에서 소외됐다. 미 상원이 중국 등으로의 반도체 장비 수출 통제를 강화하는 수출통제현대화법을 통과시킨 데 이어 하원에서도 관련 법안이 처리되면서, 중국 매출 비중이 큰 장비주가 부담을 받았다. 어플라이드머티어리얼즈는 중국이 지난해 매출의 약 27%를 차지했던 만큼 하루 새 약 5% 밀렸다. AI 투자 수혜주 안에서도 재무 체력과 규제 노출도에 따라 옥석 가리기가 진행되는 모습으로 보인다.",
-      "매크로 변수는 비교적 잠잠했다. 미 10년물 국채금리는 0.03%p 오른 5.01%로 5%대를 유지했고, 달러인덱스는 0.14% 내린 106.14였다. WTI는 0.69% 오른 배럴당 81.81달러, 금은 1.18% 내린 3,634.6달러를 기록했다. 비트코인은 2.92% 하락한 4만5천 달러 선에서 거래되며 위험자산 가운데 약세가 두드러졌다. 원/달러 환율은 1,332원대로 내려왔다. 마켓 데스크 심리 종합지수는 62.1로 '탐욕' 구간에 머물러 있다.",
-      "이번 주는 성탄절 연휴로 24일 조기 폐장, 25일 휴장이 예정돼 거래일이 짧다. 23일 한꺼번에 나오는 개인소비지출(PCE) 물가와 3분기 GDP 확정치가 연초 금리 경로에 대한 시장의 판단을 가늠할 변수로 꼽힌다."
-    ],
-    "watch": [
-      "23일(수) 22:30 미국 11월 PCE 물가·내구재 주문·3분기 GDP 확정치",
-      "24일(목) 미국 증시 조기 폐장",
-      "25일(금) 성탄절 미국 증시 휴장"
-    ]
-  },
-  "tech": {
-    "title": "미 의회, AI 칩 수출통제 법안 처리…엔비디아 신뢰 회복 과제 속 AI 모델 경쟁은 가속",
-    "body": [
-      "미국 의회가 AI 반도체 수출 통제를 직접 손에 쥐었다. 하원은 21일(현지시간) AI 칩 수출 통제를 강화하는 법안들을 통과시켜 트럼프 대통령에게 넘겼다. 앞서 상원은 상무부 산업안보국(BIS)이 통제 대상 반도체 장비를 지정하고, 이미 해외에 판매한 장비의 수리·업데이트에도 허가를 받도록 하는 수출통제현대화법을 만장일치로 처리했다. 그동안 행정부 재량에 맡겨졌던 대중국 칩 정책을 의회가 법으로 묶으려는 움직임이어서, 엔비디아·ASML 등 공급망 전반의 중국 사업에 장기적인 제약이 될 수 있다는 해석이 나온다.",
-      "이번 입법은 최근 엔비디아를 둘러싼 논란과 의회 청문회의 여파 속에서 속도가 붙었다. 젠슨 황 엔비디아 CEO는 직원들에게 보낸 연말 서한에서 신뢰를 되찾기 위해 '쉼 없이' 노력하겠다고 밝혔다. 규제 강화와 평판 회복이라는 두 과제가 내년 엔비디아의 사업 환경을 좌우할 변수로 보인다.",
-      "AI 모델 경쟁은 연말에도 쉬지 않았다. 앤트로픽은 Claude Opus 5.6과 Sonnet 5.6을 내놓았고, 오픈AI도 새 모델을 발표했다. 오픈AI는 반도체 설계와 게임 개발을 겨냥한 'Voyager'를 공개했는데, AMD와 에픽게임즈가 첫 고객으로 이름을 올렸다. AI가 칩 설계 과정 자체에 들어가기 시작했다는 점에서 눈길을 끈다.",
-      "AI 안전과 보안을 둘러싼 논쟁도 커지고 있다. 마이크로소프트 CEO는 AI 연구소들이 사이버보안 위기를 만들어 놓고 그 해결책으로 돈을 번다고 비판했고, 오픈AI는 보안 전문가에 한해 모델 사용 제한을 완화하기로 했다. 구글에서는 프런티어 AI 개발 속도에 대한 우려를 이유로 또 한 명의 AI 연구자가 회사를 떠났고, AI 검색과 웹 트래픽 감소를 다룬 블로그 글을 삭제한 뒤 '편집상 실수'였다고 해명했다."
-    ],
-    "sources": [
-      {
-        "source": "CNBC",
-        "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
-        "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
-      },
-      {
-        "source": "Wired",
-        "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
-        "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/"
-      },
-      {
-        "source": "CNBC",
-        "title": "Nvidia CEO Jensen Huang vows to work 'tirelessly' to regain trust. Here's his holiday letter to employees",
-        "url": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html"
-      },
-      {
-        "source": "CNBC",
-        "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
-        "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html"
-      },
-      {
-        "source": "TechCrunch",
-        "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it",
-        "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
-      },
-      {
-        "source": "TechCrunch",
-        "title": "Another AI employee leaves Google over frontier pacing concerns",
-        "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/"
-      }
-    ]
-  }
+ "date": "2026-12-23",
+ "written": "2026-12-22T22:47:26Z",
+ "market": {
+  "title": "미 의회 반도체 수출통제 법안 통과에 반도체 급락…나스닥 1.1%↓, 나흘 랠리 마감",
+  "body": [
+   "22일(현지시간) 뉴욕증시는 반도체주 급락에 밀려 나흘 연속 상승을 마감했다. 나스닥 종합지수는 1.08% 내린 24,745.98, S&P 500은 0.42% 하락한 7,318.07로 장을 마쳤다. 다우지수는 0.04% 내린 49,781.23으로 사실상 보합에 그쳤다. 미 하원이 중국 등 외국의 첨단 AI 칩 접근을 제한하는 '수출통제 현대화법(Export Controls Modernization Act)'을 331대 0으로 가결하면서 기술주 전반에 매물이 쏟아진 영향으로 풀이된다.",
+   "충격은 반도체에 집중됐다. 필라델피아 반도체지수는 4.57% 급락한 9,662.63을 기록했다. 엔비디아는 S&P글로벌의 신용등급 하향 소식까지 겹치며 4.6% 내렸고, AMD는 5.8%, 브로드컴은 2.7% 하락했다. 중국 매출 비중이 있는 마벨·마이크론·코히런트 등 AI 인프라·광통신 관련주도 약세를 보인 것으로 전해졌다. 연말 랠리를 이끌던 AI 반도체 업종이 정책 리스크에 다시 노출됐다는 평가가 나온다.",
+   "매크로 변수는 엇갈렸다. 미 10년물 국채금리는 5.011%로 전날과 거의 같았고, 달러인덱스도 106.14로 보합이었다. 반면 WTI 유가는 3.15% 뛴 배럴당 84.52달러로 인플레이션 경계를 키웠고, 금 선물은 0.55% 내렸다. 비트코인은 하루 새 7%대 급등해 4만8천 달러선을 회복했다. 변동성지수(VIX)는 17.35로 2% 남짓 올랐고, 마켓 데스크의 미국 증시 심리 종합지수는 61.3으로 여전히 '탐욕' 구간에 머물렀다.",
+   "성탄절 연휴를 앞두고 거래가 얇아지는 가운데, 이날 밤 발표되는 11월 개인소비지출(PCE) 물가와 내구재 주문이 연준의 금리 경로를 가늠할 다음 변수로 꼽힌다. 유가 반등과 겹쳐 물가 지표가 예상보다 높게 나오면 고금리 장기화 우려가 다시 부각될 수 있다는 관측이다."
+  ],
+  "watch": [
+   "22:30 미국 11월 PCE 물가·개인소득/지출 (12/23)",
+   "22:30 미국 11월 내구재 주문 (12/23)",
+   "22:30 미국 주간 신규 실업수당 청구 (12/24) · 24일 미 증시 조기 폐장"
+  ]
+ },
+ "tech": {
+  "title": "미 의회, AI 칩 수출통제 입법 완료…공은 트럼프에게, 엔비디아는 신용등급 강등까지",
+  "body": [
+   "미국 의회가 AI 반도체 수출을 직접 통제하는 입법을 마무리했다. 하원은 22일 '수출통제 현대화법'을 331대 0 만장일치로 통과시켰고, 상원은 앞서 큰 표차로 가결했다. 법안은 중국을 비롯한 외국이 엔비디아 등의 첨단 AI 칩에 접근하는 것을 막는 내용으로, 그동안 행정부 재량에 맡겨졌던 칩 수출 결정에 의회가 관여하려는 흐름의 연장선으로 풀이된다. 트럼프 대통령은 서명 여부에 대해 확답을 피했고, 업계에서는 내년 추가 규제 가능성도 거론된다.",
+   "엔비디아는 겹악재를 맞았다. CNBC에 따르면 S&P글로벌은 잠재적 수출 규정 위반 가능성과 경영진에 대한 감독 부족을 이유로 엔비디아의 신용등급을 낮췄다. S&P는 지난달 이사회 독립성 문제를 들어 엔비디아의 AA 등급을 하향 검토 대상에 올린 바 있다. 젠슨 황 CEO는 의회 논의 과정에서 감독 강화를 약속하면서도 미국 칩 수출 확대 필요성을 거듭 강조해 왔다.",
+   "규제의 반대편에서는 중국 AI 산업의 적응이 빨라지고 있다. 블룸버그는 중국 AI 기업들이 엔비디아 칩 없는 환경을 전제로 개발 방식을 재편하고 있다고 전했다. 미국 내에서는 정보기관이 중국과의 경쟁을 이유로 주요 AI 기업들과 정보를 공유하고 있다는 보도도 나와, AI가 안보 정책의 한가운데로 들어왔음을 보여준다.",
+   "한편 앤트로픽이 Claude가 정리한 양자컴퓨팅 위협 대비 암호화폐 보안 연구 노트를 공개하자 비트코인이 4만8천 달러를 넘어섰고 지캐시는 25% 급등했다. AI 연구가 암호 보안 논쟁에 직접 영향을 주는 사례로 꼽힌다. 우주 분야에서는 스페이스X가 스타십 시험비행에서 처음으로 부스터와 우주선을 모두 회수하는 데 성공했다."
+  ],
+  "sources": [
+   {
+    "source": "CNBC",
+    "title": "Trump leaves open whether he'll sign AI chip export control bill",
+    "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
+   },
+   {
+    "source": "The Motley Fool",
+    "title": "Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-nvidia-slides-after-congress-passes-tighter-chip-export-rules/"
+   },
+   {
+    "source": "Tom's Hardware",
+    "title": "Credit rating agency puts Nvidia on notice for possible downgrade",
+    "url": "https://www.tomshardware.com/tech-industry/credit-rating-agency-puts-nvidia-on-notice-for-possible-downgrade-s-and-p-global-ratings-says-board-members-may-have-compromised-their-independence"
+   },
+   {
+    "source": "CNBC",
+    "title": "SpaceX recovers Starship's booster and spacecraft for the first time in test flight",
+    "url": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html"
+   }
+  ]
+ }
 }
