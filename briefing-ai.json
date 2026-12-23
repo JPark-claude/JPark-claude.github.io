@@ -1,49 +1,23 @@
-{
- "date": "2026-12-23",
- "written": "2026-12-22T22:47:26Z",
- "market": {
-  "title": "미 의회 반도체 수출통제 법안 통과에 반도체 급락…나스닥 1.1%↓, 나흘 랠리 마감",
+{"date": "2026-12-24", "written": "2026-12-23T22:48:21Z",
+ "market": {"title": "뉴욕증시, 반도체 반등에 3대 지수 상승…다우 5만 선 회복",
   "body": [
-   "22일(현지시간) 뉴욕증시는 반도체주 급락에 밀려 나흘 연속 상승을 마감했다. 나스닥 종합지수는 1.08% 내린 24,745.98, S&P 500은 0.42% 하락한 7,318.07로 장을 마쳤다. 다우지수는 0.04% 내린 49,781.23으로 사실상 보합에 그쳤다. 미 하원이 중국 등 외국의 첨단 AI 칩 접근을 제한하는 '수출통제 현대화법(Export Controls Modernization Act)'을 331대 0으로 가결하면서 기술주 전반에 매물이 쏟아진 영향으로 풀이된다.",
-   "충격은 반도체에 집중됐다. 필라델피아 반도체지수는 4.57% 급락한 9,662.63을 기록했다. 엔비디아는 S&P글로벌의 신용등급 하향 소식까지 겹치며 4.6% 내렸고, AMD는 5.8%, 브로드컴은 2.7% 하락했다. 중국 매출 비중이 있는 마벨·마이크론·코히런트 등 AI 인프라·광통신 관련주도 약세를 보인 것으로 전해졌다. 연말 랠리를 이끌던 AI 반도체 업종이 정책 리스크에 다시 노출됐다는 평가가 나온다.",
-   "매크로 변수는 엇갈렸다. 미 10년물 국채금리는 5.011%로 전날과 거의 같았고, 달러인덱스도 106.14로 보합이었다. 반면 WTI 유가는 3.15% 뛴 배럴당 84.52달러로 인플레이션 경계를 키웠고, 금 선물은 0.55% 내렸다. 비트코인은 하루 새 7%대 급등해 4만8천 달러선을 회복했다. 변동성지수(VIX)는 17.35로 2% 남짓 올랐고, 마켓 데스크의 미국 증시 심리 종합지수는 61.3으로 여전히 '탐욕' 구간에 머물렀다.",
-   "성탄절 연휴를 앞두고 거래가 얇아지는 가운데, 이날 밤 발표되는 11월 개인소비지출(PCE) 물가와 내구재 주문이 연준의 금리 경로를 가늠할 다음 변수로 꼽힌다. 유가 반등과 겹쳐 물가 지표가 예상보다 높게 나오면 고금리 장기화 우려가 다시 부각될 수 있다는 관측이다."
+   "23일(현지시간) 뉴욕증시는 크리스마스 연휴를 앞둔 마지막 정규 거래일에 일제히 올랐다. 다우지수는 0.65% 오른 50,106.46에 마감해 5만 선을 다시 넘었고, S&P500은 0.82% 오른 7,378.44, 나스닥은 1.14% 오른 25,028.96을 기록했다. 전날 AI 칩 수출 규제 법안 여파로 기술주가 크게 밀린 뒤 저가 매수가 들어온 데다, 트럼프 대통령이 이 법안 서명에 다소 부정적인 신호를 보낸 점이 투자 심리를 되살린 것으로 풀이된다.",
+   "상승은 반도체와 AI 관련주가 이끌었다. 전날 필라델피아 반도체지수가 4.57% 급락했던 것과 달리 이날은 엔비디아가 4% 넘게 오르며 반등을 주도했고, 이틀간 약세였던 앤트로픽도 10% 넘게 뛰었다. 중국이 희토류 수출 제한을 새로 검토한다는 소식에 MP머티리얼즈 등 미국 희토류 관련주도 강세를 보였다. 수출 규제 법안의 최종 향방이 정해지지 않은 만큼 반도체 업종의 변동성은 당분간 이어질 수 있다는 관측이 나온다.",
+   "매크로 지표는 부담 요인이었다. 11월 근원 개인소비지출(PCE) 물가는 전년 대비 3.4% 올라 2023년 11월 이후 가장 높았고, 3분기 국내총생산(GDP) 성장률은 4.3%로 수정됐다. 금리 선물 시장은 1월 금리 인상 가능성을 80% 이상으로 반영했고, 미 10년물 국채 금리는 5.03% 안팎에서 움직였다. 국제유가(WTI)는 3.5% 내린 배럴당 81달러대, 비트코인은 4만7천달러 안팎에서 거래됐다. 미국 증시 심리 종합지수는 64.5로 '탐욕' 구간에 있다.",
+   "24일은 크리스마스이브로 미국 증시가 평소보다 일찍 문을 닫고, 25일은 휴장한다. 거래량이 얇은 연휴 장세에서는 작은 뉴스에도 지수가 크게 흔들릴 수 있어, 수출 규제 법안과 미·중 통상 관련 발언에 대한 시장 반응이 주목된다."
   ],
-  "watch": [
-   "22:30 미국 11월 PCE 물가·개인소득/지출 (12/23)",
-   "22:30 미국 11월 내구재 주문 (12/23)",
-   "22:30 미국 주간 신규 실업수당 청구 (12/24) · 24일 미 증시 조기 폐장"
-  ]
- },
- "tech": {
-  "title": "미 의회, AI 칩 수출통제 입법 완료…공은 트럼프에게, 엔비디아는 신용등급 강등까지",
+  "watch": ["24일 23:30 미국 증시 개장 — 크리스마스이브 단축 거래(25일 03:00 조기 마감)", "25일 미국 증시 휴장(크리스마스)", "AI 칩 수출 규제 법안 — 트럼프 대통령 서명 여부"]},
+ "tech": {"title": "AI 칩 수출 규제 법안, 대통령 책상 위로…OpenAI는 '연방 AI 기구' 제안",
   "body": [
-   "미국 의회가 AI 반도체 수출을 직접 통제하는 입법을 마무리했다. 하원은 22일 '수출통제 현대화법'을 331대 0 만장일치로 통과시켰고, 상원은 앞서 큰 표차로 가결했다. 법안은 중국을 비롯한 외국이 엔비디아 등의 첨단 AI 칩에 접근하는 것을 막는 내용으로, 그동안 행정부 재량에 맡겨졌던 칩 수출 결정에 의회가 관여하려는 흐름의 연장선으로 풀이된다. 트럼프 대통령은 서명 여부에 대해 확답을 피했고, 업계에서는 내년 추가 규제 가능성도 거론된다.",
-   "엔비디아는 겹악재를 맞았다. CNBC에 따르면 S&P글로벌은 잠재적 수출 규정 위반 가능성과 경영진에 대한 감독 부족을 이유로 엔비디아의 신용등급을 낮췄다. S&P는 지난달 이사회 독립성 문제를 들어 엔비디아의 AA 등급을 하향 검토 대상에 올린 바 있다. 젠슨 황 CEO는 의회 논의 과정에서 감독 강화를 약속하면서도 미국 칩 수출 확대 필요성을 거듭 강조해 왔다.",
-   "규제의 반대편에서는 중국 AI 산업의 적응이 빨라지고 있다. 블룸버그는 중국 AI 기업들이 엔비디아 칩 없는 환경을 전제로 개발 방식을 재편하고 있다고 전했다. 미국 내에서는 정보기관이 중국과의 경쟁을 이유로 주요 AI 기업들과 정보를 공유하고 있다는 보도도 나와, AI가 안보 정책의 한가운데로 들어왔음을 보여준다.",
-   "한편 앤트로픽이 Claude가 정리한 양자컴퓨팅 위협 대비 암호화폐 보안 연구 노트를 공개하자 비트코인이 4만8천 달러를 넘어섰고 지캐시는 25% 급등했다. AI 연구가 암호 보안 논쟁에 직접 영향을 주는 사례로 꼽힌다. 우주 분야에서는 스페이스X가 스타십 시험비행에서 처음으로 부스터와 우주선을 모두 회수하는 데 성공했다."
+   "미국 의회가 중국을 겨냥한 AI 칩 수출 통제 강화 법안을 통과시키면서 공은 트럼프 대통령에게 넘어갔다. 상원에 이어 하원까지 통과한 이 법안은 엔비디아 칩의 중국 유출 의혹 조사 이후 속도가 붙었으며, 첨단 AI 반도체의 대중 판매 문턱을 크게 높이는 내용이다. 다만 트럼프 대통령은 중국과의 무역 전쟁 재점화를 우려하며 서명에 부정적인 입장을 내비친 것으로 전해졌다. 미·중이 무역 휴전 연장에 합의한 상황이어서, 행정부가 통상 관계와 안보 사이에서 어떤 결정을 내릴지가 반도체 업계의 최대 변수로 꼽힌다.",
+   "AI 규제 논의도 새 국면에 들어섰다. 샘 올트먼 OpenAI 최고경영자는 AI 안전 문제가 연방 정부 차원의 관심을 필요로 한다며 AI를 전담 감독하는 새 연방 기구 설립을 공개 제안했다. OpenAI는 이와 짝을 이루는 국제 기구 구상도 함께 내놓았다. 주별로 제각각인 규제 대신 연방 단위의 일관된 틀을 만들자는 업계의 요구가 구체화된 것으로 풀이되지만, 대형 AI 기업이 규칙 설계에 지나치게 큰 목소리를 낸다는 비판도 적지 않다.",
+   "데이터센터 확장에는 전력망이라는 벽이 다시 부각됐다. 미국 최대 전력망 운영사 PJM 관련 감시 기구가 데이터센터의 신규 전력망 접속을 멈춰야 한다고 촉구했다는 보도가 나왔고, PJM의 전력 용량 경매도 목표에 못 미친 것으로 전해졌다. 중간선거 이후 지역 주민의 반발을 의식한 데이터센터 업계가 여론 달래기에 나서는 가운데, 일부 개발사는 캐나다로 눈을 돌리고 있다. AI 인프라 투자 속도가 칩 공급보다 전력과 인허가에 더 크게 좌우되는 흐름으로 보인다.",
+   "한편 스페이스X가 엔비디아와 대규모 AI 칩 구매를 논의하고 있다는 보도도 나왔다. 머스크가 스페이스X의 AI 컴퓨팅을 엔비디아 칩 중심으로 꾸리겠다고 밝힌 데 이은 것으로, 빅테크 외 대형 수요처가 늘고 있다는 점에서 주목된다. 구체적인 규모와 조건은 아직 확인되지 않았다."
   ],
   "sources": [
-   {
-    "source": "CNBC",
-    "title": "Trump leaves open whether he'll sign AI chip export control bill",
-    "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
-   },
-   {
-    "source": "The Motley Fool",
-    "title": "Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules",
-    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-nvidia-slides-after-congress-passes-tighter-chip-export-rules/"
-   },
-   {
-    "source": "Tom's Hardware",
-    "title": "Credit rating agency puts Nvidia on notice for possible downgrade",
-    "url": "https://www.tomshardware.com/tech-industry/credit-rating-agency-puts-nvidia-on-notice-for-possible-downgrade-s-and-p-global-ratings-says-board-members-may-have-compromised-their-independence"
-   },
-   {
-    "source": "CNBC",
-    "title": "SpaceX recovers Starship's booster and spacecraft for the first time in test flight",
-    "url": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html"
-   }
-  ]
- }
-}
+   {"source": "Al Jazeera", "title": "US Senate passes chip export controls amid Nvidia scandal", "url": "https://aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal"},
+   {"source": "WAMC (NPR)", "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill", "url": "https://www.wamc.org/2026-12-21/congress-just-made-it-harder-to-sell-nvidia-chips-to-china-heres-whats-in-the-bill"},
+   {"source": "CNBC", "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill", "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"},
+   {"source": "TechCrunch", "title": "Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government'", "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"},
+   {"source": "FedScoop", "title": "OpenAI proposes federal AI regulatory agency with international companion", "url": "https://fedscoop.com/openai-proposes-federal-ai-regulatory-agency-with-international-companion/"}
+  ]}}
