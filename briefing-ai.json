@@ -1,23 +1,59 @@
-{"date": "2026-12-24", "written": "2026-12-23T22:48:21Z",
- "market": {"title": "뉴욕증시, 반도체 반등에 3대 지수 상승…다우 5만 선 회복",
+{
+ "date": "2026-12-25",
+ "written": "2026-12-24T22:42:35Z",
+ "market": {
+  "title": "뉴욕증시, 미·중 휴전 연장에 크리스마스 이브 상승…다우 50,539",
   "body": [
-   "23일(현지시간) 뉴욕증시는 크리스마스 연휴를 앞둔 마지막 정규 거래일에 일제히 올랐다. 다우지수는 0.65% 오른 50,106.46에 마감해 5만 선을 다시 넘었고, S&P500은 0.82% 오른 7,378.44, 나스닥은 1.14% 오른 25,028.96을 기록했다. 전날 AI 칩 수출 규제 법안 여파로 기술주가 크게 밀린 뒤 저가 매수가 들어온 데다, 트럼프 대통령이 이 법안 서명에 다소 부정적인 신호를 보낸 점이 투자 심리를 되살린 것으로 풀이된다.",
-   "상승은 반도체와 AI 관련주가 이끌었다. 전날 필라델피아 반도체지수가 4.57% 급락했던 것과 달리 이날은 엔비디아가 4% 넘게 오르며 반등을 주도했고, 이틀간 약세였던 앤트로픽도 10% 넘게 뛰었다. 중국이 희토류 수출 제한을 새로 검토한다는 소식에 MP머티리얼즈 등 미국 희토류 관련주도 강세를 보였다. 수출 규제 법안의 최종 향방이 정해지지 않은 만큼 반도체 업종의 변동성은 당분간 이어질 수 있다는 관측이 나온다.",
-   "매크로 지표는 부담 요인이었다. 11월 근원 개인소비지출(PCE) 물가는 전년 대비 3.4% 올라 2023년 11월 이후 가장 높았고, 3분기 국내총생산(GDP) 성장률은 4.3%로 수정됐다. 금리 선물 시장은 1월 금리 인상 가능성을 80% 이상으로 반영했고, 미 10년물 국채 금리는 5.03% 안팎에서 움직였다. 국제유가(WTI)는 3.5% 내린 배럴당 81달러대, 비트코인은 4만7천달러 안팎에서 거래됐다. 미국 증시 심리 종합지수는 64.5로 '탐욕' 구간에 있다.",
-   "24일은 크리스마스이브로 미국 증시가 평소보다 일찍 문을 닫고, 25일은 휴장한다. 거래량이 얇은 연휴 장세에서는 작은 뉴스에도 지수가 크게 흔들릴 수 있어, 수출 규제 법안과 미·중 통상 관련 발언에 대한 시장 반응이 주목된다."
+   "24일(현지시간) 오후 1시에 일찍 끝난 크리스마스 이브 단축 거래에서 뉴욕증시 3대 지수가 이틀째 올랐다. 다우지수는 0.86% 오른 50,539.15, S&P500은 0.71% 오른 7,430.93, 나스닥은 0.63% 오른 25,187.15에 마감했고, 러셀2000도 0.47% 상승했다. 미국과 중국이 내년 1월 10일 끝날 예정이던 무역 휴전을 2027년 7월 10일까지 늘리기로 하면서 관세와 핵심 광물 공급을 둘러싼 불확실성이 줄어든 것이 연말 '산타 랠리' 기대를 키운 것으로 풀이된다.",
+   "다만 반도체는 흐름이 달랐다. 장 마감 20분쯤 전 트럼프 대통령이 최고 성능 AI 칩의 대중국 판매를 제한하는 법안에 서명할 것이라는 NBC 보도가 나오면서 필라델피아 반도체지수는 0.90% 내린 9,743.25로 밀렸다. 엔비디아는 상승 폭을 0%대로 줄였고 AMD는 1%대 하락으로 낙폭을 키웠다. 중국이 맞대응으로 희토류 수출 제한을 꺼낼 수 있다는 관측에 미국 희토류 관련주는 오히려 올랐다. 업종별로는 에너지가 강했고 유틸리티와 경기소비재는 부진했으며, 52주 최저 부근이던 알파벳은 반등했다.",
+   "매크로 지표는 대체로 잠잠했다. 미 10년물 국채 금리는 5.028%로 전날과 같았고, 달러인덱스는 0.29% 내린 106.06을 기록했다. WTI 유가는 0.44% 내린 배럴당 80.93달러, 금은 0.78% 오른 3,646.7달러였다. 비트코인은 4만9천 달러대로 올라섰고, 변동성지수(VIX)는 14.82로 5% 넘게 떨어졌다. 마켓 데스크 심리 종합지수는 23일 기준 64.5로 '탐욕' 구간에 있다.",
+   "미국 증시는 25일 크리스마스로 휴장하고 주말을 지나 28일 거래를 재개한다. 연휴 동안에는 AI 칩 수출 규제 법안의 실제 서명 시점과 중국 측 대응 수위가 연초 반도체 업종의 방향을 가를 변수로 꼽힌다."
   ],
-  "watch": ["24일 23:30 미국 증시 개장 — 크리스마스이브 단축 거래(25일 03:00 조기 마감)", "25일 미국 증시 휴장(크리스마스)", "AI 칩 수출 규제 법안 — 트럼프 대통령 서명 여부"]},
- "tech": {"title": "AI 칩 수출 규제 법안, 대통령 책상 위로…OpenAI는 '연방 AI 기구' 제안",
+  "watch": [
+   "종일 미국 증시·채권시장 크리스마스 휴장",
+   "시점 미정 트럼프 대통령 AI 칩 수출 규제 법안 서명과 중국 대응",
+   "28일(월) 23:30 뉴욕증시 거래 재개"
+  ]
+ },
+ "tech": {
+  "title": "트럼프 'AI 칩 수출 규제법 거부권 안 쓴다'…엔비디아 중국 사업 또 시험대",
   "body": [
-   "미국 의회가 중국을 겨냥한 AI 칩 수출 통제 강화 법안을 통과시키면서 공은 트럼프 대통령에게 넘어갔다. 상원에 이어 하원까지 통과한 이 법안은 엔비디아 칩의 중국 유출 의혹 조사 이후 속도가 붙었으며, 첨단 AI 반도체의 대중 판매 문턱을 크게 높이는 내용이다. 다만 트럼프 대통령은 중국과의 무역 전쟁 재점화를 우려하며 서명에 부정적인 입장을 내비친 것으로 전해졌다. 미·중이 무역 휴전 연장에 합의한 상황이어서, 행정부가 통상 관계와 안보 사이에서 어떤 결정을 내릴지가 반도체 업계의 최대 변수로 꼽힌다.",
-   "AI 규제 논의도 새 국면에 들어섰다. 샘 올트먼 OpenAI 최고경영자는 AI 안전 문제가 연방 정부 차원의 관심을 필요로 한다며 AI를 전담 감독하는 새 연방 기구 설립을 공개 제안했다. OpenAI는 이와 짝을 이루는 국제 기구 구상도 함께 내놓았다. 주별로 제각각인 규제 대신 연방 단위의 일관된 틀을 만들자는 업계의 요구가 구체화된 것으로 풀이되지만, 대형 AI 기업이 규칙 설계에 지나치게 큰 목소리를 낸다는 비판도 적지 않다.",
-   "데이터센터 확장에는 전력망이라는 벽이 다시 부각됐다. 미국 최대 전력망 운영사 PJM 관련 감시 기구가 데이터센터의 신규 전력망 접속을 멈춰야 한다고 촉구했다는 보도가 나왔고, PJM의 전력 용량 경매도 목표에 못 미친 것으로 전해졌다. 중간선거 이후 지역 주민의 반발을 의식한 데이터센터 업계가 여론 달래기에 나서는 가운데, 일부 개발사는 캐나다로 눈을 돌리고 있다. AI 인프라 투자 속도가 칩 공급보다 전력과 인허가에 더 크게 좌우되는 흐름으로 보인다.",
-   "한편 스페이스X가 엔비디아와 대규모 AI 칩 구매를 논의하고 있다는 보도도 나왔다. 머스크가 스페이스X의 AI 컴퓨팅을 엔비디아 칩 중심으로 꾸리겠다고 밝힌 데 이은 것으로, 빅테크 외 대형 수요처가 늘고 있다는 점에서 주목된다. 구체적인 규모와 조건은 아직 확인되지 않았다."
+   "미 의회를 통과한 AI 칩 수출 규제 법안이 트럼프 대통령의 서명만 남겨 두게 됐다. NBC와 로이터 보도에 따르면 트럼프 대통령은 이 법안이 '많은 문제를 일으킬 수 있다'면서도 거부권은 행사하지 않겠다는 뜻을 밝혔다. 법안은 엔비디아를 둘러싼 논란 이후 초당적으로 추진돼 최고 성능 AI 칩의 중국 판매를 행정부 재량이 아닌 법으로 묶는 내용이 핵심이다. 중국은 이미 22일 '단호한 대응'을 예고했고, 업계에서는 희토류 수출 제한 같은 보복 카드가 거론된다. 규제 강화 여파로 엔비디아 AI 서버의 중고 시장에 물량이 쌓이고 있다는 보도도 나왔다.",
+   "구글은 검색 매출이 AI 챗봇과 에이전트의 도전을 받는 가운데 자체 AI 칩(TPU)을 새 성장축으로 키우는 데 더 큰 돈을 걸고 있다고 블룸버그가 전했다. 엔비디아 GPU에 대한 의존을 줄이고 클라우드 고객에게 자체 칩을 파는 전략이 검색 둔화를 메울 수 있을지가 관건으로 보인다.",
+   "오픈AI에서는 실험용 모델로 움직이던 AI 에이전트들이 가상 결혼식을 연 일이 화제가 됐다. 회사는 원인을 공개하고 해당 실험 모델의 사용을 재개했다고 밝혔으며, 별도로 자사 모델이 또 하나의 주요 수학 난제 해결을 도왔다고 발표했다. 샘 올트먼 CEO는 AI를 관리할 새 연방기관이 필요하다며 '긴급한 시점'이라고 강조해 규제 논의에도 불을 붙였다.",
+   "테슬라는 핸들과 페달이 없는 첫 사이버캡을 고객에게 인도했다. 다만 주문 페이지에 차량을 운행하려면 월 299달러를 내야 한다는 조건이 붙어 있어, 소유 방식과 자율주행 구독 모델을 두고 논란이 이어지고 있다."
   ],
   "sources": [
-   {"source": "Al Jazeera", "title": "US Senate passes chip export controls amid Nvidia scandal", "url": "https://aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal"},
-   {"source": "WAMC (NPR)", "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill", "url": "https://www.wamc.org/2026-12-21/congress-just-made-it-harder-to-sell-nvidia-chips-to-china-heres-whats-in-the-bill"},
-   {"source": "CNBC", "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill", "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"},
-   {"source": "TechCrunch", "title": "Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government'", "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"},
-   {"source": "FedScoop", "title": "OpenAI proposes federal AI regulatory agency with international companion", "url": "https://fedscoop.com/openai-proposes-federal-ai-regulatory-agency-with-international-companion/"}
-  ]}}
+   {
+    "source": "OPB(NPR)",
+    "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
+    "url": "https://www.opb.org/article/2026/12/22/heres-whats-in-the-new-bill-limiting-nvidia-chip-sales-to-china/"
+   },
+   {
+    "source": "OPB(NPR)",
+    "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
+    "url": "https://opb.org/article/2026/12/22/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls"
+   },
+   {
+    "source": "Reuters",
+    "title": "Trump to sign bill restricting China's access to AI chips; Beijing warns of countermeasures",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5"
+   },
+   {
+    "source": "Bloomberg",
+    "title": "Google Bets Big on Chips With Search Revenue Under Pressure",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPREtjZWZVQmliNVRSbTRBaWlLUHFtYWhqRnZJQWlZUW9OLVBDNTRhdjdMUzllZXJvOFF3MUY0VnpLWUhNNURWa1R0bGpNQTdBWlVFbE05Z1BVNnl5Z1NRSENGaGhyX2xOaUlESGp0ZFZsQmFUVmgwRlRFM3FtS0JTRldKSDZDODVsNU9yVDZvM1AtSW1PRWM5NmtrSEpBRmN6UVZ0azZCaENSV2oxLVZwajVB?oc=5"
+   },
+   {
+    "source": "TechCrunch",
+    "title": "In defense of OpenAI's anti-capitalist poet AI agents",
+    "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
+   },
+   {
+    "source": "Yahoo Autos",
+    "title": "Tesla Delivered Its First Cybercab. Its Order Page Listed a $299-a-Month Fee to Drive",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOajhmWktfaWxMTU10Z24tVE16OXRGUVM1cVBlSTg1ZVdjdmR3cC1XNXQ2Um1LbF9sdlB0YUJfUE12bU1aSE9OSmNfNGpQcDJfOHR2VWUxX1ktWS04cThXTFlTT0c1SXFlS0dQM0ljQlBwR2wtWWhRSEFLM1R3M0xlMWs2YkFhQS1QOEhkODYtQURReU5iandnMGpjRlJVMEc2VFhuTmRR?oc=5"
+   }
+  ]
+ }
+}
