@@ -441,7 +441,7 @@ dialog.rsipop.ob{border-top-color:var(--up)}dialog.rsipop.os{border-top-color:va
         <span class="row"><span class="pill off" id="us-pill">확인 중</span><span class="muted small" id="us-next"></span></span>
       </div>
       <div class="stat">
-        <span class="label">한국 증시 (휴장일 미반영)</span>
+        <span class="label">한국 증시</span>
         <span class="row" style="margin-top:6px"><span class="pill off" id="kr-pill">확인 중</span></span>
         <span class="muted small" id="kr-next"></span>
       </div>
@@ -451,15 +451,6 @@ dialog.rsipop.ob{border-top-color:var(--up)}dialog.rsipop.os{border-top-color:va
         <span class="muted small" id="fomc-when"></span>
       </div>
     </div>
-
-    <section class="panel" id="rsi-panel" aria-label="지수 ETF RSI" hidden>
-      <div class="panel-head">
-        <h2>지수 ETF RSI <span class="muted small">일봉 RSI(14)</span></h2>
-        <span class="muted small" id="rsi-when"></span>
-      </div>
-      <div class="rsi4" id="rsi4"></div>
-      <p class="note">70 이상 과매수 부분 익절 · 60 이상 과매수 주의 · 40 이하 과매도 관찰 · 30 이하 과매도 분할매수. 새 구간에 들어가면 팝업이 떠요. 값은 스크리너가 장중 30분마다 계산해요.</p>
-    </section>
 
     <section class="panel" id="briefing" aria-label="증시 모닝 브리핑">
       <div class="panel-head">
@@ -500,41 +491,6 @@ dialog.rsipop.ob{border-top-color:var(--up)}dialog.rsipop.os{border-top-color:va
       </details>
     </section>
 
-    <div class="grid2">
-      <section class="panel" aria-label="시장 개요">
-        <div class="panel-head"><h2>시장 개요</h2><span class="muted small">지수 · 금리 · 환율 · 원자재 · 코인 12종</span></div>
-        <div class="tv tv-ov" id="tv-overview"></div>
-      </section>
-      <section class="panel" aria-label="관심 종목 시세">
-        <div class="panel-head"><h2>관심 종목 시세</h2><span class="muted small">관심 종목 목록을 따라가요</span></div>
-        <div class="tv tv-ov" id="tv-quotes"></div>
-      </section>
-    </div>
-
-    <div>
-      <section class="panel" id="wl-panel" aria-label="관심 종목">
-        <div class="panel-head">
-          <h2>관심 종목</h2>
-          <button id="edit-btn" type="button">편집</button>
-        </div>
-        <div id="wl"></div>
-        <form class="addform" id="addform">
-          <input id="add-t" placeholder="티커" maxlength="16" required>
-          <input id="add-n" placeholder="이름 (한글)">
-          <input id="add-en" placeholder="영문명 (뉴스 검색용)">
-          <select id="add-g" aria-label="그룹"></select>
-          <input id="add-newg" placeholder="새 그룹 이름">
-          <button class="primary" type="submit">추가</button>
-          <button type="button" id="reset-btn">전체 비우기</button>
-        </form>
-        <div class="ghsync" id="ghsync">
-          <input id="gh-token" type="password" placeholder="GitHub 토큰 (github_pat_…)" autocomplete="off">
-          <button type="button" id="gh-save">연결</button>
-          <span class="sync-state" id="sync-state"></span>
-        </div>
-        <p class="note">목록은 저장소의 tickers.json에 저장돼 모든 기기에서 같아요. 종목을 추가·삭제하면 뉴스 수집이 바로 다시 돌아 1~2분 뒤 뉴스 탭에 반영돼요. 해외 종목은 TSE:5802처럼 거래소를 붙여 넣으세요.</p>
-      </section>
-    </div>
   </section>
 
   <!-- ===================== 테크 ===================== -->
@@ -739,6 +695,28 @@ dialog.rsipop.ob{border-top-color:var(--up)}dialog.rsipop.os{border-top-color:va
 
   <!-- ===================== 도구 ===================== -->
   <section class="view" id="v-tools" role="tabpanel" aria-label="도구">
+    <section class="panel" id="wl-panel" aria-label="관심 종목">
+      <div class="panel-head">
+        <h2>관심 종목</h2>
+        <button id="edit-btn" type="button">편집</button>
+      </div>
+      <div id="wl"></div>
+      <form class="addform" id="addform">
+        <input id="add-t" placeholder="티커" maxlength="16" required>
+        <input id="add-n" placeholder="이름 (한글)">
+        <input id="add-en" placeholder="영문명 (뉴스 검색용)">
+        <select id="add-g" aria-label="그룹"></select>
+        <input id="add-newg" placeholder="새 그룹 이름">
+        <button class="primary" type="submit">추가</button>
+        <button type="button" id="reset-btn">전체 비우기</button>
+      </form>
+      <div class="ghsync" id="ghsync">
+        <input id="gh-token" type="password" placeholder="GitHub 토큰 (github_pat_…)" autocomplete="off">
+        <button type="button" id="gh-save">연결</button>
+        <span class="sync-state" id="sync-state"></span>
+      </div>
+      <p class="note">목록은 저장소의 tickers.json에 저장돼 모든 기기에서 같아요. 종목을 추가·삭제하면 뉴스 수집이 바로 다시 돌아 1~2분 뒤 뉴스 탭에 반영돼요. 해외 종목은 TSE:5802처럼 거래소를 붙여 넣으세요.</p>
+    </section>
     <div class="grid2">
       <section class="panel" aria-label="포지션 계산기">
         <div class="panel-head">
@@ -807,7 +785,7 @@ dialog.rsipop.ob{border-top-color:var(--up)}dialog.rsipop.os{border-top-color:va
   </section>
 
   <footer>
-    심리지수는 '미국 증시 심리 종합지수' 대시보드와 같은 계산식으로 낸 스냅숏이에요. FOMC 일정은 연준이 2026년 11월 12일 발표한 수정 일정 기준이고(2027년 10월 회의는 금리 결정 없음), 미국 휴장일은 2027년 말까지 반영했어요. 시세·차트·뉴스·재무 위젯은 TradingView 제공이며 거래소에 따라 지연 시세일 수 있어요.
+    심리지수는 '미국 증시 심리 종합지수' 대시보드와 같은 계산식으로 낸 스냅숏이에요. FOMC 일정은 연준이 2026년 11월 12일 발표한 수정 일정 기준이고(2027년 10월 회의는 금리 결정 없음), 미국·한국 휴장일은 2027년 말까지 반영했어요(한국 2027년은 거래소 공식 공고 전 공휴일 기준). 시세·차트·뉴스·재무 위젯은 TradingView 제공이며 거래소에 따라 지연 시세일 수 있어요.
   </footer>
 </div>
 
@@ -983,25 +961,7 @@ dialog.rsipop.ob{border-top-color:var(--up)}dialog.rsipop.os{border-top-color:va
   }
 
   var views = {
-    home: function(){
-      var ALL12 = [
-        {s:"FOREXCOM:SPXUSD", d:"S&P 500"},{s:"FOREXCOM:NSXUSD", d:"나스닥 100"},{s:"NASDAQ:SOXX", d:"반도체 ETF (SOXX)"},
-        {s:"CAPITALCOM:VIX", d:"VIX"},{s:"TVC:US10Y", d:"미 10년물 금리"},{s:"CAPITALCOM:DXY", d:"달러 인덱스"},
-        {s:"FX_IDC:USDKRW", d:"원/달러"},{s:"FX:USDJPY", d:"엔/달러"},{s:"AMEX:EWY", d:"한국 ETF (EWY)"},
-        {s:"TVC:USOIL", d:"WTI 유가"},{s:"TVC:GOLD", d:"금"},{s:"BITSTAMP:BTCUSD", d:"비트코인"}
-      ];
-      tvWidget("tv-overview", "market-overview", {width:"100%", height:"100%", dateRange:"3M", showChart:true, showSymbolLogo:true, showFloatingTooltip:true,
-        tabs:[
-          {title:"전체", symbols: ALL12},
-          {title:"지수", symbols: [ALL12[0], ALL12[1], ALL12[2], ALL12[3], ALL12[8]]},
-          {title:"금리·환율", symbols: [ALL12[4], {s:"TVC:US02Y", d:"미 2년물 금리"}, ALL12[5], ALL12[6], ALL12[7]]},
-          {title:"원자재·코인", symbols: [ALL12[9], ALL12[10], {s:"TVC:SILVER", d:"은"}, ALL12[11]]}
-        ]});
-      var groups = wl.filter(function(g){ return g.items.length; }).map(function(g){
-        return {name: g.g, symbols: g.items.map(function(it){ return {name: tvSym(it[0]), displayName: it[1]}; })};
-      });
-      tvWidget("tv-quotes", "market-quotes", {width:"100%", height:"100%", showSymbolLogo:true, symbolsGroups: groups});
-    },
+    home: function(){},
     report: function(){ renderReports(); },
     filings: function(){
       var t = cur, nm = nameOf(t);
@@ -1221,6 +1181,7 @@ dialog.rsipop.ob{border-top-color:var(--up)}dialog.rsipop.os{border-top-color:va
   function fmtN(v, d){ return Number(v).toLocaleString("en-US", {minimumFractionDigits: d, maximumFractionDigits: d}); }
   function renderRsi(){
     var box = document.getElementById("rsi4"), panel = document.getElementById("rsi-panel");
+    if (!box || !panel) return; // 홈의 RSI 칸은 뺐다. 팝업만 쓴다
     panel.hidden = !rsiRows.length;
     box.textContent = "";
     rsiRows.forEach(function(r){
@@ -1862,6 +1823,12 @@ dialog.rsipop.ob{border-top-color:var(--up)}dialog.rsipop.os{border-top-color:va
 
   /* ================= clocks & market status ================= */
   var US_HOLIDAYS = {"2026-11-26":1,"2026-12-25":1,"2027-01-01":1,"2027-01-18":1,"2027-02-15":1,"2027-03-26":1,"2027-05-31":1,"2027-06-18":1,"2027-07-05":1,"2027-09-06":1,"2027-11-25":1,"2027-12-24":1};
+  // 한국거래소 휴장일 (평일만). 2026년은 남은 날, 2027년은 공휴일·대체공휴일 규칙과 2027년 월력요항 기준(거래소 공식 공고 전)
+  var KR_HOLIDAYS = {"2026-12-25":"성탄절","2026-12-31":"연말 휴장",
+    "2027-01-01":"신정","2027-02-08":"설 연휴","2027-02-09":"설 대체공휴일","2027-03-01":"삼일절","2027-05-03":"노동절 대체공휴일",
+    "2027-05-05":"어린이날","2027-05-13":"부처님오신날","2027-07-19":"제헌절 대체공휴일","2027-08-16":"광복절 대체공휴일",
+    "2027-09-14":"추석 연휴","2027-09-15":"추석","2027-09-16":"추석 연휴","2027-10-04":"개천절 대체공휴일","2027-10-11":"한글날 대체공휴일",
+    "2027-12-27":"성탄절 대체공휴일","2027-12-31":"연말 휴장"};
   var US_EARLY = {"2026-11-27":1,"2026-12-24":1,"2027-11-26":1};
   var FOMC = [
     ["2026-12-09T14:00:00-05:00","12월 8–9일"],["2027-01-27T14:00:00-05:00","1월 26–27일"],["2027-03-17T14:00:00-04:00","3월 16–17일"],
@@ -1902,14 +1869,15 @@ dialog.rsipop.ob{border-top-color:var(--up)}dialog.rsipop.os{border-top-color:va
       }
     }
     document.getElementById("hclock").textContent = "KST " + pad(k.h) + ":" + pad(k.mi) + " · ET " + pad(e.h) + ":" + pad(e.mi) + " · " + usLabel;
-    var krNext = document.getElementById("kr-next"), weekday = k.wd !== 0 && k.wd !== 6;
+    var krToday = ymd(k.y, k.mo, k.d), krHol = KR_HOLIDAYS[krToday.s];
+    var krNext = document.getElementById("kr-next"), weekday = k.wd !== 0 && k.wd !== 6 && !krHol;
     if (weekday && k.min >= 540 && k.min < 930){ setPill("kr-pill", "ok", "정규장"); krNext.textContent = "마감까지 " + dur(930 - k.min); }
     else if (weekday && k.min >= 480 && k.min < 540){ setPill("kr-pill", "warn", "장 시작 전 동시호가"); krNext.textContent = "개장까지 " + dur(540 - k.min); }
     else {
-      setPill("kr-pill", "off", weekday ? "장 마감" : "주말 휴장");
-      for (var j = 0; j < 8; j++){
+      setPill("kr-pill", "off", krHol ? "휴장일 · " + krHol : weekday ? "장 마감" : "주말 휴장");
+      for (var j = 0; j < 12; j++){
         var kd = ymd(k.y, k.mo, k.d + j);
-        if (kd.wd === 0 || kd.wd === 6) continue;
+        if (kd.wd === 0 || kd.wd === 6 || KR_HOLIDAYS[kd.s]) continue;
         if (j === 0 && k.min >= 540) continue;
         krNext.textContent = "개장까지 " + dur(j*1440 + 540 - k.min); break;
       }
