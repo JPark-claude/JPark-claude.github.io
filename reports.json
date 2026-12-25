@@ -30,6 +30,11 @@
               "label": "원문 PDF",
               "url": "https://www.wellsfargomedia.com/im/ps/research/wfii/wfii_reports/investment_strategy/globalinvestmentstrategy122126.pdf",
               "type": "pdf"
+            },
+            {
+              "label": "한글 해설",
+              "url": "https://jpark-claude.github.io/reports/2026-12-26/wfii-investment-strategy-ko.html",
+              "type": "html"
             }
           ],
           "access": "무료 원문"
@@ -78,7 +83,7 @@
             "BofA는 SOX가 10~15% 더 내려 8,000~8,500까지 갈 수 있으나 2027년 1분기 저점 가능성을 제시",
             "2028년 반도체 매출 성장률 전망을 12%→8%로 낮추고, 2027년 클라우드 설비투자 60% 이상·반도체 매출 40% 이상 성장 후 둔화를 예상",
             "SOX 12개월 선행 PER 13.5배로 S&P 500 대비 약 15% 낮다고 분석",
-            "최선호주: 브로드컴·마벨·코히런트·마이크론·시놉시스. 마벨은 12/22 수출통제 법안 여파로 약 10% 하락(종가 기준 컨센서스 목표가 약 255달러)"
+            "최선호주: 브로드컴·마벨·코히런트·마이크론·시놉시스. 마벨은 12/22 수출통제 법안 여파로 장중 약 10% 하락(보도 기준 컨센서스 목표가 약 255달러)"
           ],
           "why": "고정 종목 마벨에 대해 이번 주(12/19~25) 새로 나온 증권사 리포트를 확인하지 못해, 가장 최근의 의미 있는 리포트를 다시 실었다.",
           "views": null,
@@ -162,6 +167,11 @@
               "label": "원문 PDF (매주 같은 주소로 갱신)",
               "url": "https://www.wellsfargoadvisors.com/research-analysis/commentary/looking-ahead/looking-ahead.pdf",
               "type": "pdf"
+            },
+            {
+              "label": "한글 해설",
+              "url": "https://jpark-claude.github.io/reports/2026-12-26/wfii-looking-ahead-ko.html",
+              "type": "html"
             }
           ],
           "access": "무료 원문"
