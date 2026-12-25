@@ -369,6 +369,38 @@ body{overflow-x:hidden}
   .calc{grid-template-columns:1fr}
   .movers{grid-template-columns:1fr}
 }
+/* 스크리너 탭 (같은 사이트의 /screener/ 를 그대로 띄움) */
+#v-screener{gap:8px}
+.scr-bar{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;font-size:13px}
+.scr-frame{width:100%;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);display:block;min-height:480px}
+body.scr-on .tape{display:none}
+body.scr-on .wrap{padding-bottom:12px}
+/* 지수 ETF RSI (스크리너가 계산한 /screener/rsi.json) */
+.rsi4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.rsic{font:inherit;text-align:left;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:8px;padding:8px 10px;cursor:pointer;min-height:44px}
+.rsic .a{display:flex;justify-content:space-between;gap:6px;font-size:12.5px;color:var(--muted)}
+.rsic .a b{color:var(--ink);font-family:var(--font-mono);font-size:13.5px}
+.rsic .v{display:block;font-family:var(--font-mono);font-size:22px;font-weight:600;line-height:1.25}
+.rsic .l{display:block;font-size:12.5px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rsic .bar{display:block;position:relative;height:5px;border-radius:3px;margin-top:6px;background:linear-gradient(90deg,var(--down) 0 30%,color-mix(in srgb,var(--down) 35%,transparent) 30% 40%,var(--line) 40% 60%,color-mix(in srgb,var(--up) 35%,transparent) 60% 70%,var(--up) 70% 100%)}
+.rsic .bar i{position:absolute;top:-4px;width:3px;height:13px;margin-left:-1.5px;background:var(--ink);border-radius:2px}
+.rsic.ob1,.rsic.ob2{border-color:var(--up)}.rsic.os1,.rsic.os2{border-color:var(--down)}
+.rsic.ob1 .v,.rsic.ob1 .l,.rsic.ob2 .v,.rsic.ob2 .l{color:var(--up)}.rsic.os1 .v,.rsic.os1 .l,.rsic.os2 .v,.rsic.os2 .l{color:var(--down)}
+.rsic.ob2{background:color-mix(in srgb,var(--up) 10%,var(--surface))}.rsic.os2{background:color-mix(in srgb,var(--down) 10%,var(--surface))}
+@media (max-width:600px){.rsi4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+dialog.rsipop{border:0;border-top:6px solid var(--ink);border-radius:12px;padding:20px 20px 16px;width:min(440px,calc(100vw - 32px));background:var(--surface);color:var(--ink);box-shadow:0 18px 60px rgba(0,0,0,.35)}
+dialog.rsipop::backdrop{background:rgba(0,0,0,.45)}
+dialog.rsipop.ob{border-top-color:var(--up)}dialog.rsipop.os{border-top-color:var(--down)}
+.rsipop h3{font-size:19px;font-weight:700;margin:0 0 2px}
+.rsipop .pi{border-top:1px solid var(--line);padding:11px 0}
+.rsipop .pi .h{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.rsipop .pi .h b{font-size:16px;font-family:var(--font-mono)}
+.rsipop .pi .h .v{font-family:var(--font-mono);font-size:22px;font-weight:600}
+.rsipop .pi .lab{font-size:16px;font-weight:700}
+.rsipop .pi p{margin:2px 0 0;font-size:13.5px;color:var(--muted)}
+.rsipop .pi.ob1 .lab,.rsipop .pi.ob2 .lab,.rsipop .pi.ob1 .v,.rsipop .pi.ob2 .v{color:var(--up)}.rsipop .pi.os1 .lab,.rsipop .pi.os2 .lab,.rsipop .pi.os1 .v,.rsipop .pi.os2 .v{color:var(--down)}
+.rsipop .btns{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap;margin-top:6px}
+.rsipop .btns button{min-height:44px;padding:0 18px}
 @media (display-mode: standalone){ .install-btn{display:none!important} #install-sec{display:none} }
 @media (prefers-reduced-motion: reduce){*{transition:none!important;animation:none!important}}
 </style>
@@ -419,6 +451,15 @@ body{overflow-x:hidden}
         <span class="muted small" id="fomc-when"></span>
       </div>
     </div>
+
+    <section class="panel" id="rsi-panel" aria-label="지수 ETF RSI" hidden>
+      <div class="panel-head">
+        <h2>지수 ETF RSI <span class="muted small">일봉 RSI(14)</span></h2>
+        <span class="muted small" id="rsi-when"></span>
+      </div>
+      <div class="rsi4" id="rsi4"></div>
+      <p class="note">70 이상 과매수 부분 익절 · 60 이상 과매수 주의 · 40 이하 과매도 관찰 · 30 이하 과매도 분할매수. 새 구간에 들어가면 팝업이 떠요. 값은 스크리너가 장중 30분마다 계산해요.</p>
+    </section>
 
     <section class="panel" id="briefing" aria-label="증시 모닝 브리핑">
       <div class="panel-head">
@@ -659,6 +700,15 @@ body{overflow-x:hidden}
     </section>
   </section>
 
+  <!-- ===================== 스크리너 ===================== -->
+  <section class="view" id="v-screener" role="tabpanel" aria-label="스크리너">
+    <div class="scr-bar">
+      <span class="muted">돈의 흐름 국면 스크리너 · 장중 30분마다 자동 갱신</span>
+      <a href="/screener/" target="_blank" rel="noopener">새 창으로 열기 ↗</a>
+    </div>
+    <iframe class="scr-frame" id="scr-frame" title="스크리너" loading="lazy"></iframe>
+  </section>
+
   <!-- ===================== 스톡맵 ===================== -->
   <section class="view" id="v-maps" role="tabpanel" aria-label="스톡맵">
     <section class="panel">
@@ -761,6 +811,7 @@ body{overflow-x:hidden}
   </footer>
 </div>
 
+<dialog class="rsipop" id="rsipop" aria-labelledby="rsipop-h"></dialog>
 <script>
 (function(){
   "use strict";
@@ -879,7 +930,7 @@ body{overflow-x:hidden}
   symInput.addEventListener("change", function(){ setSymbol(symInput.value); });
 
   /* ================= tabs ================= */
-  var TABS = [["home","홈"],["tech","테크"],["report","리포트"],["filings","공시"],["earnings","실적"],["news","뉴스"],["insider","내부자거래"],["maps","스톡맵"],["tools","도구"]];
+  var TABS = [["home","홈"],["screener","스크리너"],["tech","테크"],["report","리포트"],["filings","공시"],["earnings","실적"],["news","뉴스"],["insider","내부자거래"],["maps","스톡맵"],["tools","도구"]];
   var SYMBOL_TABS = {filings:1, earnings:1, news:1, insider:1};
   var active = "home";
   var tabBox = document.getElementById("tabs");
@@ -903,6 +954,7 @@ body{overflow-x:hidden}
     symInput.value = cur;
     document.getElementById("symname").textContent = nameOf(cur);
     renderSymChips();
+    document.body.classList.toggle("scr-on", name === "screener");
     renderView(name);
     var tb = document.getElementById("tab-" + name); if (tb && tb.scrollIntoView) tb.scrollIntoView({block:"nearest", inline:"nearest"});
   }
@@ -1123,9 +1175,111 @@ body{overflow-x:hidden}
       }
     },
     tech: function(){ renderTechList(); },
+    screener: function(){
+      var f = document.getElementById("scr-frame");
+      if (!f.getAttribute("src")) f.setAttribute("src", "/screener/");
+      fitScreener();
+    },
     tools: function(){ var mt2 = document.getElementById("memo-t"); if (mt2 && !mt2.value && cur && !isForeign(cur)) mt2.value = cur; }
   };
   function renderView(name){ if (views[name]) views[name](); }
+
+  /* 스크리너 탭: 화면 아래 끝까지 채운다 (스크리너 안의 차트·팝업이 보이는 곳에 뜨도록 높이를 화면에 맞춤) */
+  function fitScreener(){
+    var f = document.getElementById("scr-frame");
+    if (!f || active !== "screener") return;
+    var top = f.getBoundingClientRect().top;
+    f.style.height = Math.max(480, window.innerHeight - top - 12) + "px";
+  }
+  window.addEventListener("resize", fitScreener);
+
+  /* ================= 지수 ETF RSI 팝업 (VOO·QQQ·SOXX·IWM) =================
+     스크리너가 계산해 올리는 /screener/rsi.json 을 읽는다. 같은 사이트라 '확인' 기록(localStorage)도 스크리너와 같이 쓴다.
+     시험: 주소 뒤에 ?rsitest=SOXX:70 → 그 화면에서만 그 값으로 팝업 */
+  var RSI_TIP = {
+    ob2: "RSI 70 이상, 과매수 구간에 들어왔습니다.",
+    ob1: "RSI 60 이상, 과매수에 가까워지는 구간입니다.",
+    os1: "RSI 40 이하, 과매도에 가까워지는 구간입니다.",
+    os2: "RSI 30 이하, 과매도 구간에 들어왔습니다."
+  };
+  var rsiRows = [], rsiGen = null, rsiSession = "";
+  var RSI_TEST = new URLSearchParams(location.search).get("rsitest");
+  function rsiLevel(v){ return v >= 70 ? ["ob2","과매수 부분 익절"] : v >= 60 ? ["ob1","과매수 주의"] : v <= 30 ? ["os2","과매도 분할매수"] : v <= 40 ? ["os1","과매도 관찰"] : [null, null]; }
+  function applyRsiTest(rows){
+    if (!RSI_TEST) return rows;
+    var want = {};
+    RSI_TEST.split(",").forEach(function(x){ var p = x.split(":"); if (p[0] && isFinite(+p[1]) && p[1] !== "") want[p[0].trim().toUpperCase()] = +p[1]; });
+    return rows.map(function(r){
+      if (!(r.t in want)) return r;
+      var lv = rsiLevel(want[r.t]), o = {};
+      for (var k in r) o[k] = r[k];
+      o.rsi = want[r.t]; o.code = lv[0]; o.label = lv[1]; o.test = true;
+      return o;
+    });
+  }
+  function seenKey(r){ return "rsi-seen:" + r.date + ":" + r.t + ":" + r.code; }
+  function fmtN(v, d){ return Number(v).toLocaleString("en-US", {minimumFractionDigits: d, maximumFractionDigits: d}); }
+  function renderRsi(){
+    var box = document.getElementById("rsi4"), panel = document.getElementById("rsi-panel");
+    panel.hidden = !rsiRows.length;
+    box.textContent = "";
+    rsiRows.forEach(function(r){
+      var b = el("button", {type:"button", "class":"rsic " + (r.code || ""), title: r.name + " 일봉 RSI(14)"});
+      var a = el("span", {"class":"a"}); a.appendChild(el("b", null, r.t)); a.appendChild(el("span", null, r.name)); b.appendChild(a);
+      b.appendChild(el("span", {"class":"v"}, fmtN(r.rsi, 1)));
+      var l = el("span", {"class":"l"}, r.label || "중립"); if (!r.label) l.style.cssText = "color:var(--muted);font-weight:500"; b.appendChild(l);
+      var bar = el("span", {"class":"bar"}), i = el("i"); i.style.left = Math.max(0, Math.min(100, r.rsi)) + "%"; bar.appendChild(i); b.appendChild(bar);
+      b.addEventListener("click", function(){ showRsiPop(rsiRows, true); });
+      box.appendChild(b);
+    });
+    if (rsiRows.length) document.getElementById("rsi-when").textContent = rsiRows[0].date + (rsiSession === "장중" ? " 장중(미확정)" : " 종가");
+  }
+  function showRsiPop(rows, manual){
+    var dlg = document.getElementById("rsipop");
+    if (!rows.length || !dlg.showModal) return;
+    var hot = rows.some(function(r){ return r.code && r.code.charAt(1) === "b"; }), cold = rows.some(function(r){ return r.code && r.code.charAt(1) === "s"; });
+    dlg.className = "rsipop" + (hot && !cold ? " ob" : cold && !hot ? " os" : "");
+    dlg.textContent = "";
+    var h = el("h3", {id:"rsipop-h"}, manual ? "지수 ETF RSI" : "RSI 알림");
+    if (rows.some(function(r){ return r.test; })) h.appendChild(el("span", {"class":"muted small"}, " (테스트 값)"));
+    dlg.appendChild(h);
+    dlg.appendChild(el("p", {"class":"muted small", style:"margin:0 0 8px"}, "일봉 RSI(14) · " + rows[0].date + (rsiSession === "장중" ? " 장중(미확정)" : " 종가") + " 기준"));
+    rows.forEach(function(r){
+      var pi = el("div", {"class":"pi " + (r.code || "")}), hh = el("div", {"class":"h"});
+      var nm = el("b", null, r.t + " "); nm.appendChild(el("span", {"class":"muted small"}, r.name)); hh.appendChild(nm);
+      hh.appendChild(el("span", {"class":"v"}, fmtN(r.rsi, 1))); pi.appendChild(hh);
+      pi.appendChild(el("div", {"class":"lab"}, r.label || "중립"));
+      pi.appendChild(el("p", null, (r.code ? RSI_TIP[r.code] : "30·40·60·70 어디에도 닿지 않았습니다.") + " $" + fmtN(r.p, 2) + " (" + (r.chg > 0 ? "+" : "") + fmtN(r.chg, 2) + "%)"));
+      dlg.appendChild(pi);
+    });
+    var btns = el("div", {"class":"btns"});
+    if ("Notification" in window && Notification.permission === "default") {
+      var nb = el("button", {type:"button"}, "브라우저 알림 켜기");
+      nb.addEventListener("click", function(){ Notification.requestPermission().then(function(){ nb.remove(); }); });
+      btns.appendChild(nb);
+    }
+    var ok = el("button", {type:"button", "class":"primary", autofocus:""}, "확인");
+    ok.addEventListener("click", function(){ rows.forEach(function(r){ if (r.code && !r.test) store.set(seenKey(r), "1"); }); dlg.close(); });
+    btns.appendChild(ok); dlg.appendChild(btns);
+    if (!dlg.open) dlg.showModal();
+  }
+  function checkRsi(fromPoll){
+    var due = rsiRows.filter(function(r){ return r.code && (r.test || !store.get(seenKey(r))); });
+    if (!due.length) return;
+    showRsiPop(due, false);
+    if (fromPoll && document.hidden && "Notification" in window && Notification.permission === "granted") {
+      try { new Notification("RSI 알림", {body: due.map(function(r){ return r.t + " " + fmtN(r.rsi, 1) + " → " + r.label; }).join("\n")}); } catch(e){}
+    }
+  }
+  function loadRsi(fromPoll){
+    return fetch("/screener/rsi.json?t=" + Date.now(), {cache: "no-store"}).then(function(r){ return r.ok ? r.json() : null; }).then(function(j){
+      if (!j || !Array.isArray(j.rsi) || j.generated === rsiGen) return;
+      rsiGen = j.generated; rsiSession = j.session || ""; rsiRows = applyRsiTest(j.rsi);
+      renderRsi(); checkRsi(fromPoll);
+    }).catch(function(){});
+  }
+  loadRsi(false);
+  setInterval(function(){ loadRsi(true); }, 120000);
 
   // segmented controls
   var newsMode = "symbol", mapSrc = store.get("md-map-src") || "SPX500", mapPer = store.get("md-map-per") || "change";
