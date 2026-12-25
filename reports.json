@@ -1,6 +1,174 @@
 {
   "weeks": [
     {
+      "week": "2026-12-26",
+      "written": "2026-12-25T23:11:48Z",
+      "overview": "성탄절 연휴로 리포트가 적었던 이번 주는 미국 의회의 대중국 반도체 수출통제 법안 통과가 반도체주를 흔든 가운데, 증권사들이 AI 인프라 수혜주에 대한 신뢰를 대체로 유지한 점이 공통이다. Mizuho는 AMD 급락 속에서도 목표가를 올렸고, Erste는 AI 반도체 매출 기대를 근거로 브로드컴을 매수로 올렸다. Wells Fargo Investment Institute는 수익률 곡선이 평탄하지만 역전되지 않아 경기 확장이 이어진다고 보고, 단기 채권과 데이터센터·전력 관련 산업재를 선호했다. 마벨과 클라우드플레어는 이번 주 새 증권사 리포트를 확인하지 못해 가장 최근 리포트를 실었고, 이번 주에는 확인 가능한 국내 증권사의 미국 관련 리포트를 찾지 못했다.",
+      "items": [
+        {
+          "rank": 1,
+          "region": "해외",
+          "broker": "Wells Fargo Investment Institute",
+          "title": "Investment Strategy — 미국 국채 수익률 곡선이 말해주는 것 (2026년 12월 21일)",
+          "date": "2026-12-21",
+          "category": "미국 증시",
+          "tickers": [],
+          "must": false,
+          "summary": "Wells Fargo Investment Institute(WFII)는 연준의 두 차례 인상으로 단기 금리가 크게 오르며 수익률 곡선이 평탄해졌지만 역전되지는 않아 경기 확장이 이어지는 신호로 본다고 밝혔다. 만기를 늘려도 추가 이자가 적어 과세 계좌에서는 단기·우량 채권을 선호하고, 주식에서는 데이터센터 건설·전력 수요와 맞닿은 산업재를 '바벨' 방식으로 담는 것이 WFII의 견해다.",
+          "points": [
+            "만기 2년 이하 국채 금리가 지난 1년간 100bp 넘게 상승 — 만기 연장의 추가 보상은 제한적이라고 평가",
+            "산업재 긍정 유지: 전기장비·항공우주·방산·건축자재 선호, 성장 동력으로 데이터센터 건설·발전 수요 등을 꼽음",
+            "에너지 중립 유지, 2027년 말 WTI 전망 배럴당 75~85달러(이란 전쟁 이후 평균 89.25달러보다 낮음)",
+            "사모 부동산을 중립에서 비우호로 하향, 사모 인프라 선호"
+          ],
+          "why": "이번 주 나온 해외 증권사 공개 전략 리포트 중 금리·섹터 견해를 함께 담았고, 원문 PDF를 무료로 받을 수 있다.",
+          "views": null,
+          "url": "https://www.wellsfargoadvisors.com/research-analysis/strategy/weekly.htm",
+          "url_label": "리포트 페이지",
+          "files": [
+            {
+              "label": "원문 PDF",
+              "url": "https://www.wellsfargomedia.com/im/ps/research/wfii/wfii_reports/investment_strategy/globalinvestmentstrategy122126.pdf",
+              "type": "pdf"
+            }
+          ],
+          "access": "무료 원문"
+        },
+        {
+          "rank": 2,
+          "region": "해외",
+          "broker": "Mizuho",
+          "title": "AMD 목표가 610→620달러 상향, 아웃퍼폼 유지",
+          "date": "2026-12-22",
+          "category": "테크 기업",
+          "tickers": [
+            "AMD"
+          ],
+          "must": true,
+          "summary": "Mizuho는 12월 22일 AMD 목표가를 610달러에서 620달러로 올리고 '아웃퍼폼' 의견을 유지했다. 같은 날 미국 의회의 대중국 반도체 수출통제 법안 통과로 AMD 주가가 5.8% 급락한 가운데 나온 상향이다. 보도에는 상향의 구체적 근거가 실리지 않았다.",
+          "points": [
+            "목표가 610→620달러, 투자의견 아웃퍼폼 유지(Mizuho 의견)",
+            "직전 주요 변경: Citi 12/10 목표가 800→720달러 하향·매수 유지",
+            "12/22 AMD 주가 -5.8% — 상원(12/20)·하원(12/21, 331대 0) 통과한 대중국 수출통제 법안 영향"
+          ],
+          "why": "고정 종목 AMD의 이번 주 유일한 확인된 목표가 변경이다.",
+          "views": null,
+          "url": "https://www.defenseworld.net/2026/12/23/advanced-micro-devices-nasdaqamd-given-new-620-00-price-target-at-mizuho.html",
+          "url_label": "보도 기사",
+          "files": [],
+          "access": "원문 비공개 · 보도 요약"
+        },
+        {
+          "rank": 3,
+          "region": "해외",
+          "broker": "Bank of America",
+          "title": "2027년 미국 반도체 최선호주 5선 — 마벨 중립→매수 상향",
+          "date": "2026-12-14",
+          "category": "테크 기업",
+          "tickers": [
+            "MRVL",
+            "AVGO",
+            "COHR",
+            "MU",
+            "SNPS"
+          ],
+          "must": true,
+          "summary": "이번 주 새 리포트가 없어 가장 최근 리포트(12/14)를 실었다. 지난주에 실은 BofA의 마벨 상향과 같은 리포트로, 이번에는 함께 제시된 2027년 반도체 최선호주 5선과 업종 전망을 중심으로 정리했다. BofA는 반도체 지수(SOX)가 2027년 1분기 저점을 만들 수 있다고 보고, 광통신 연결 기술과 맞춤형 칩(ASIC) 역량을 근거로 마벨을 '매수'로 올렸다.",
+          "points": [
+            "BofA는 SOX가 10~15% 더 내려 8,000~8,500까지 갈 수 있으나 2027년 1분기 저점 가능성을 제시",
+            "2028년 반도체 매출 성장률 전망을 12%→8%로 낮추고, 2027년 클라우드 설비투자 60% 이상·반도체 매출 40% 이상 성장 후 둔화를 예상",
+            "SOX 12개월 선행 PER 13.5배로 S&P 500 대비 약 15% 낮다고 분석",
+            "최선호주: 브로드컴·마벨·코히런트·마이크론·시놉시스. 마벨은 12/22 수출통제 법안 여파로 약 10% 하락(종가 기준 컨센서스 목표가 약 255달러)"
+          ],
+          "why": "고정 종목 마벨에 대해 이번 주(12/19~25) 새로 나온 증권사 리포트를 확인하지 못해, 가장 최근의 의미 있는 리포트를 다시 실었다.",
+          "views": null,
+          "url": "https://kr.investing.com/news/stock-market-news/article-2210755",
+          "url_label": "보도 기사",
+          "files": [],
+          "access": "원문 비공개 · 보도 요약"
+        },
+        {
+          "rank": 4,
+          "region": "해외",
+          "broker": "Erste Group",
+          "title": "브로드컴 투자의견 보유→매수 상향 — 분기 AI 반도체 매출 260억 달러 예상",
+          "date": "2026-12-23",
+          "category": "테크 기업",
+          "tickers": [
+            "AVGO"
+          ],
+          "must": false,
+          "summary": "오스트리아 Erste Group의 한스 엥겔 애널리스트는 12월 23일 브로드컴 투자의견을 '보유'에서 '매수'로 올렸다. Erste는 다음 분기 브로드컴의 AI 반도체 매출을 260억 달러로 예상했다. 수출통제 법안으로 반도체주가 약세를 보인 주에 브로드컴은 오히려 올랐다.",
+          "points": [
+            "투자의견 보유→매수(Erste 의견), 목표가는 보도에 없음",
+            "브로드컴 회사 가이던스: 2027 회계연도 1분기 매출 약 387억 달러, 전년 대비 100% 증가",
+            "Erste 전망: 다음 분기 AI 반도체 매출 260억 달러",
+            "12/21 이후 4거래일 동안 SOX -4.4% 속 브로드컴 +2.1%"
+          ],
+          "why": "맞춤형 AI 칩·네트워킹 경쟁사인 마벨과 직접 맞닿은 이번 주 투자의견 변경이다.",
+          "views": null,
+          "url": "https://invezz.com/news/2026/12/23/broadcom-stock-rises-as-this-analyst-upgrades-to-buy/",
+          "url_label": "보도 기사",
+          "files": [],
+          "access": "원문 비공개 · 보도 요약"
+        },
+        {
+          "rank": 5,
+          "region": "해외",
+          "broker": "Susquehanna",
+          "title": "클라우드플레어 목표가 300→350달러 상향, 중립 유지",
+          "date": "2026-12-17",
+          "category": "테크 기업",
+          "tickers": [
+            "NET"
+          ],
+          "must": true,
+          "summary": "이번 주 새 리포트가 없어 가장 최근 리포트(12/17)를 실었다. Susquehanna는 클라우드플레어 목표가를 300달러에서 350달러로 올렸지만 투자의견은 '중립'을 유지했다. 클라우드플레어 주가는 12월 21일 장중 약 6% 올라 52주 신고가(약 398달러)를 기록해, 이미 다수 목표가를 넘어선 상태다.",
+          "points": [
+            "목표가 300→350달러, 중립 유지(Susquehanna 의견)",
+            "직전 주 상향: Baird 400→425달러(아웃퍼폼), Needham 365→400달러(매수), RBC 350→371달러(아웃퍼폼), 모두 12/15",
+            "12/21 주가 374.83→약 396.85달러로 급등, 52주 신고가",
+            "MarketBeat 집계 평균 목표가 382.50달러, 컨센서스 '보통 매수'"
+          ],
+          "why": "고정 종목 클라우드플레어의 가장 최근 목표가 변경으로, 주가가 목표가 평균을 넘어선 상황을 보여준다.",
+          "views": null,
+          "url": "https://www.dailypolitical.com/2026/12/20/cloudflare-nysenet-price-target-raised-to-350-00.html",
+          "url_label": "보도 기사",
+          "files": [],
+          "access": "원문 비공개 · 보도 요약"
+        },
+        {
+          "rank": 6,
+          "region": "해외",
+          "broker": "Wells Fargo Investment Institute",
+          "title": "Looking Ahead — 기술주가 증시 상승을 이끌다 (2026년 12월 18일)",
+          "date": "2026-12-18",
+          "category": "미국 증시",
+          "tickers": [],
+          "must": false,
+          "summary": "WFII의 주간 'Looking Ahead'는 12월 14~18일 주간 S&P 500이 3.4%, 나스닥이 5.0% 오르며 기술주가 반등을 이끌었다고 정리했다. 10년물 국채 금리는 5%에 근접했고, 11월 PPI·PMI·주택착공 등 경제 지표는 둔화와 견조함이 섞였다는 평가다.",
+          "points": [
+            "주간 S&P 500 +3.4%, 나스닥 +5.0%, 다우 +1.6%(금요일 정오 기준)",
+            "11월 PPI 전년 대비 5.7%(예상 5.9%), 근원 4.9%",
+            "종합 PMI 51.3(예상 54.2), 주택착공 7.1% 감소한 연율 119.1만 호",
+            "이번 주 핵심 지표로 11월 PCE(예상 헤드라인 3.7%, 근원 3.30%) 제시"
+          ],
+          "why": "연말 미국 증시 흐름과 지표를 한 장에 정리한 무료 공개 자료다.",
+          "views": null,
+          "url": "https://www.wellsfargoadvisors.com/research-analysis/commentary/stock-market-commentary.htm",
+          "url_label": "리포트 페이지",
+          "files": [
+            {
+              "label": "원문 PDF (매주 같은 주소로 갱신)",
+              "url": "https://www.wellsfargoadvisors.com/research-analysis/commentary/looking-ahead/looking-ahead.pdf",
+              "type": "pdf"
+            }
+          ],
+          "access": "무료 원문"
+        }
+      ]
+    },
+    {
       "week": "2026-12-19",
       "written": "2026-12-18T23:39:32Z",
       "overview": "이번 주 월가 리포트는 연준의 금리 인상과 AI 투자 자금 조달 우려 속에 엇갈렸다. JPMorgan은 2027년 S&P 500 목표를 7,700으로 낮춘 반면, Goldman Sachs(8,700)와 Citi는 이익과 경기를 근거로 낙관을 유지했고, BlackRock은 조정 이후 미국 주식을 비중확대로 올렸다. 종목에서는 BofA의 마벨 매수 상향, Wells Fargo의 AMD 최선호주 선정, Jefferies의 클라우드플레어 매수 상향 등 AI 인프라·네트워킹 종목에 대한 긍정적 의견이 이어졌다. 주 후반에는 미·중 반도체 수출 기대와 마이크론 실적으로 반도체주가 급반등했다.",
