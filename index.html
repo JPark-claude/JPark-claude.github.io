@@ -526,17 +526,18 @@ dialog.rsipop.ob{border-top-color:var(--up)}dialog.rsipop.os{border-top-color:va
   <section class="view" id="v-report" role="tabpanel" aria-label="리포트">
     <section class="panel">
       <div class="panel-head">
-        <h2>주간 증권사·운용사 리포트</h2>
+        <h2>데일리 증권사·운용사 리포트</h2>
         <div class="row">
           <div class="seg" role="group" aria-label="증권사 구분" id="rep-src">
             <button type="button" data-v="all" aria-pressed="true">전체</button>
             <button type="button" data-v="해외" aria-pressed="false">해외 증권사</button>
             <button type="button" data-v="국내" aria-pressed="false">국내 증권사</button>
           </div>
-          <select id="rep-week" aria-label="주차"></select>
+          <select id="rep-cat" aria-label="리포트 종류"><option value="">모든 종류</option></select>
+          <select id="rep-week" aria-label="날짜"></select>
         </div>
       </div>
-      <p class="note" id="rep-when">매주 토요일 오전 9시 · 미국 증시와 미국 테크 기업 리포트 5~10개 · MRVL·AMD·NET은 매주 포함 · 해외 증권사·자산운용사 홈페이지의 무료 공개 리포트는 원문 다운로드</p>
+      <p class="note" id="rep-when">매일 오전 9시 전 · 전망·매크로·종목·차트 등 미국 증시 리포트 최대 10개 · 중복 제외 · MRVL·AMD·NET은 매주 포함 · 해외 증권사·자산운용사 무료 공개 리포트는 원문 다운로드</p>
       <div class="rep-ov" id="rep-ov"></div>
       <div class="reps" id="rep-list"></div>
     </section>
@@ -1504,7 +1505,7 @@ dialog.rsipop.ob{border-top-color:var(--up)}dialog.rsipop.os{border-top-color:va
   document.getElementById("tech-source").addEventListener("change", renderTechList);
 
   /* ================= 주간 증권사 리포트 (reports.json, 매주 토요일 Claude가 갱신) ================= */
-  var reportsData = null, repSrc = "all", repWeekIdx = 0;
+  var reportsData = null, repSrc = "all", repWeekIdx = 0, repCat = "";
   function loadReports(){
     fetch("reports.json?ts=" + Math.floor(Date.now() / 600000), {cache:"no-store"})
       .then(function(r){ return r.ok ? r.json() : null; })
@@ -1515,19 +1516,38 @@ dialog.rsipop.ob{border-top-color:var(--up)}dialog.rsipop.os{border-top-color:va
     var list = document.getElementById("rep-list"), ov = document.getElementById("rep-ov"), sel = document.getElementById("rep-week"), when = document.getElementById("rep-when");
     list.textContent = ""; ov.textContent = "";
     if (!reportsData){ list.appendChild(el("div", {"class":"wait"}, "불러오는 중이에요…")); loadReports(); return; }
-    var weeks = (reportsData.weeks || []).slice().sort(function(a, b){ return (b.week || "").localeCompare(a.week || ""); });
-    if (!weeks.length){ sel.hidden = true; list.appendChild(el("div", {"class":"wait"}, "첫 리포트 모음은 토요일 오전 9시에 올라와요.")); return; }
+    // 매일 올리는 days 와 예전 주간(weeks) 기록을 날짜순으로 합쳐 보여준다
+    var weeks = (reportsData.days || []).map(function(d){ return {key: d.date, daily: true, src: d}; })
+      .concat((reportsData.weeks || []).map(function(w){ return {key: w.week, daily: false, src: w}; }))
+      .filter(function(e){ return e.key; })
+      .sort(function(a, b){ return b.key.localeCompare(a.key) || (a.daily ? -1 : 1); });
+    if (!weeks.length){ sel.hidden = true; list.appendChild(el("div", {"class":"wait"}, "첫 리포트 모음은 오전 9시 전에 올라와요.")); return; }
     sel.hidden = weeks.length < 2;
-    if (sel.options.length !== weeks.length){
-      sel.textContent = "";
-      weeks.forEach(function(w, i){ var p = (w.week || "").split("-"); sel.appendChild(el("option", {value: String(i)}, (+p[1]) + "월 " + (+p[2]) + "일 주" + (i === 0 ? " (최신)" : ""))); });
+    var sig = weeks.map(function(e){ return e.key + (e.daily ? "d" : "w"); }).join(",");
+    if (sel.getAttribute("data-sig") !== sig){
+      sel.textContent = ""; sel.setAttribute("data-sig", sig);
+      weeks.forEach(function(e, i){
+        var p = e.key.split("-"), wdn = WD[new Date(Date.UTC(+p[0], +p[1] - 1, +p[2])).getUTCDay()];
+        sel.appendChild(el("option", {value: String(i)}, (+p[1]) + "월 " + (+p[2]) + "일" + (e.daily ? " (" + wdn + ")" : " 주간 모음") + (i === 0 ? " · 최신" : "")));
+      });
     }
+    if (repWeekIdx >= weeks.length) repWeekIdx = 0;
     sel.value = String(repWeekIdx);
-    var wk = weeks[repWeekIdx] || weeks[0];
-    if (wk.written){ var z = zoned("Asia/Seoul", new Date(wk.written)); when.textContent = z.mo + "월 " + z.d + "일(" + WD[z.wd] + ") " + pad(z.h) + ":" + pad(z.mi) + " 정리 · 미국 증시·미국 테크 기업 리포트 " + (wk.items || []).length + "개 · 중복 제외, 조회수·중요도 기준"; }
+    var ed = weeks[repWeekIdx] || weeks[0], wk = ed.src;
+    if (wk.written){ var z = zoned("Asia/Seoul", new Date(wk.written)); when.textContent = z.mo + "월 " + z.d + "일(" + WD[z.wd] + ") " + pad(z.h) + ":" + pad(z.mi) + " 정리 · 미국 증시 리포트 " + (wk.items || []).length + "개 · 중복 제외, 중요도 순" + (ed.daily ? "" : " · 주간 모음(예전 방식)"); }
     if (wk.overview) ov.textContent = wk.overview;
-    var items = (wk.items || []).filter(function(x){ return repSrc === "all" || x.region === repSrc; });
-    if (!items.length){ list.appendChild(el("div", {"class":"wait"}, "이번 주에는 이 구분의 리포트가 없어요.")); return; }
+    var catSel = document.getElementById("rep-cat"), cats = {};
+    (wk.items || []).forEach(function(x){ if (x.category) cats[x.category] = (cats[x.category] || 0) + 1; });
+    var catSig = Object.keys(cats).sort().join(",");
+    if (catSel.getAttribute("data-sig") !== catSig){
+      catSel.textContent = ""; catSel.setAttribute("data-sig", catSig);
+      catSel.appendChild(el("option", {value: ""}, "모든 종류"));
+      Object.keys(cats).sort().forEach(function(k){ catSel.appendChild(el("option", {value: k}, k + " (" + cats[k] + ")")); });
+      if (!cats[repCat]) repCat = "";
+    }
+    catSel.value = repCat;
+    var items = (wk.items || []).filter(function(x){ return (repSrc === "all" || x.region === repSrc) && (!repCat || x.category === repCat); });
+    if (!items.length){ list.appendChild(el("div", {"class":"wait"}, "이 날짜에는 이 조건의 리포트가 없어요.")); return; }
     items.forEach(function(x){
       var c = el("article", {"class":"rep"}), top = el("div", {"class":"rep-top"});
       if (x.rank) top.appendChild(el("span", {"class":"rep-rank"}, "#" + x.rank));
@@ -1560,6 +1580,7 @@ dialog.rsipop.ob{border-top-color:var(--up)}dialog.rsipop.os{border-top-color:va
   }
   seg("rep-src", function(){ return repSrc; }, function(v){ repSrc = v; });
   document.getElementById("rep-week").addEventListener("change", function(e){ repWeekIdx = parseInt(e.target.value, 10) || 0; renderReports(); });
+  document.getElementById("rep-cat").addEventListener("change", function(e){ repCat = e.target.value; renderReports(); });
 
   /* ================= ticker tape (always) ================= */
 
