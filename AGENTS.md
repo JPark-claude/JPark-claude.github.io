@@ -40,7 +40,7 @@ sentiment_manual.json  AAII·NAAIM 주간값 수동 기록 (Claude 예약 작업
   스크리너 자체를 고치려면 그 저장소에서 작업한다. 서비스 워커는 `/screener/`를 저장하지 않는다.
 - **테크**: 미국·해외 테크 브리핑 글(briefing-ai.json의 tech)과 해외 테크 뉴스. **한국 테크 뉴스는 제외**.
 - **리포트**: 섹션 제목 '데일리 증권사·운용사 리포트'. 2026-12-28부터 매일 최대 10개(전망·매크로·종목·차트 등 미국 증시 관련 무엇이든,
-  중복 제외, 없으면 10개 미만). MRVL·AMD·NET은 최근 7일 안에 각각 최소 1번. reports.json 의 `days`(최신이 앞, 최근 30일)에 쌓고,
+  중복 제외, 없으면 10개 미만). 종목 리포트는 스크리너 관심종목 기준, MRVL·AMD·NET은 최근 7일 안에 각각 최소 1번. reports.json 의 `days`(최신이 앞, 최근 30일)에 쌓고,
   예전 토요일 주간 모음 `weeks`는 기록으로 남겨 날짜 선택에 함께 보여준다.
   원문 다운로드는 해외 증권사·자산운용사 공식 홈페이지의 무료 공개 파일만(네이버 증권 PDF·국내 PDF 금지).
 - **공시·실적·뉴스·내부자거래**: 종목을 검색해서 보는 탭(`SYMBOL_TABS`). 뉴스는 Yahoo Finance·Google News·Nasdaq 등.
@@ -72,7 +72,7 @@ sentiment_manual.json  AAII·NAAIM 주간값 수동 기록 (Claude 예약 작업
    테크 글: 제목 + 3~5문단(600~1000자) + 출처 3~6개. 신문 기사 같은 문단 글, 헤드라인 나열 금지.
    AAII·NAAIM 최신값이 6일 넘게 비었으면 찾아서 `sentiment_manual.json`에 추가.
    형식: `{"date","written","market":{"title","body":[],"watch":[]},"tech":{"title","body":[],"sources":[{"source","title","url"}]}}`
-2. **데일리 증권사 리포트** — 매일 08:07 KST(09:00 전 게시 목표). `reports.json`의 `days` 맨 앞에 오늘을 넣고
+2. **데일리 증권사 리포트** — 매일 08:07 KST(09:00 전 게시 목표). 종목 리포트는 스크리너 관심종목(`JPark-claude/screener`의 `screener/data/watchlist.json`, 실행마다 새로 읽음)과 고정 종목 MRVL·AMD·NET만 대상으로 하고, 남는 자리는 매크로·전략 등으로 채운다(관심종목이 비면 고정 종목만). `reports.json`의 `days` 맨 앞에 오늘을 넣고
    최근 30일만 유지(`weeks`는 건드리지 않음). 최근 14일 `days`·`weeks`에 실린 리포트와 중복 금지. 무료 원문이 있는 항목은 `reports/YYYY-MM-DD/<slug>-ko.html` 한글 해설 페이지를 만든다
    (전문 번역이 아니라 해설, 원문은 발행사 공식 주소로 링크만, 저장소에 복사 금지).
    항목 필드: rank, region(해외/국내), broker, title, date, category, tickers, must, summary, points, why, views, url, url_label, files, access.
