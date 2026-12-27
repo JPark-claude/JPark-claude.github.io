@@ -1,4 +1,186 @@
 {
+  "days": [
+    {
+      "date": "2026-12-28",
+      "written": "2026-12-27T23:16:15Z",
+      "overview": "연휴 주간이라 새 리포트는 적었지만, 연준의 12월 인상 이후 모건스탠리는 '매파 정점'을 근거로 재시험 구간 매수를, BofA는 과매도 브레드스 신호와 함께 신중론을 유지하는 등 시각이 엇갈렸다. 고정 종목(마벨·AMD·클라우드플레어)은 실적·대형 AI 계약을 반영한 목표가 리포트가 이어졌고, 운용사들은 반도체 대중 규제와 높은 장기금리를 2027년 변수로 짚었다. 스크리너 관심종목을 읽지 못해 종목 리포트는 고정 종목만 실었다.",
+      "watch": [],
+      "items": [
+        {
+          "rank": 1,
+          "region": "해외",
+          "broker": "Morgan Stanley",
+          "title": "Thoughts on the Market — 연준은 '매파 정점', 재시험 구간 매수 \"두 번째 fat pitch\"",
+          "date": "2026-12-20",
+          "category": "증시 전략",
+          "tickers": [],
+          "must": false,
+          "summary": "모건스탠리 CIO 마이크 윌슨은 12월 연준 회의(만장일치 0.25%p 인상, 추가 긴축을 시사한 점도표)가 '매파의 정점'이었다고 봤다. 주식은 헤드라인에, 채권은 미래에 반응했다며 11월 저점 재시험 구간을 '두 번째 fat pitch(절호의 기회)'로 규정했다. 반도체가 특히 흥미롭다는 것이 모건스탠리의 시각이다.",
+          "points": [
+            "시장은 2027년 이익 약 7% 감소를 반영, 모건스탠리 전망은 +14% 증가",
+            "S&P 500 선행 PER 약 17.4배",
+            "연준 회의 후 2년물 금리는 회의 전 고점 대비 14bp 낮게 마감",
+            "반도체는 시장 반영 성장률과 상향식 추정치 간 괴리가 65%"
+          ],
+          "why": "연준 인상 이후 대표 강세론자의 전략 판단으로, 반도체·AI 관심 종목과 직접 연결된다.",
+          "views": null,
+          "url": "https://unusualwhales.com/news/morgan-stanley-wilson-peak-hawkishness-greer-cortez-masto-podcasts-2026-12-20",
+          "url_label": "보도 기사",
+          "files": [],
+          "access": "원문 비공개 · 보도 요약"
+        },
+        {
+          "rank": 2,
+          "region": "해외",
+          "broker": "Bank of America",
+          "title": "Flow Show(연내 마지막) — 글로벌 브레드스 매수 신호, 미국 주식 11주 연속 순유입",
+          "date": "2026-12-18",
+          "category": "자금 흐름",
+          "tickers": [],
+          "must": false,
+          "summary": "BofA 마이클 하트넷은 연내 마지막 Flow Show에서 글로벌 주가지수의 91%가 50일·200일 이동평균 아래로 떨어져 역발상 매수 신호(Global Breadth Rule)가 켜졌다고 전했다. 다만 연준의 매파 기조와 이익 위험 때문에 S&P 500이 7,377 위로 지속 회복하기는 어렵다는 것이 BofA의 판단이다.",
+          "points": [
+            "주식형 펀드 주간 725억 달러 유입, 이 중 미국 주식 508억 달러(11주 연속), 기술주 128억 달러",
+            "머니마켓펀드 974억 달러 유출",
+            "브레드스 신호는 2001년 이후 24회, 성공률 75%, 통상 4주간 4~5% 상승",
+            "BofA 불앤베어 지표 6.0→5.6(매수 신호 기준은 2 미만)"
+          ],
+          "why": "연말 포지셔닝과 자금 흐름을 보여주는 대표 주간 리포트로, 12/26 주간 모음에 빠져 있었다.",
+          "views": null,
+          "url": "https://www.roic.ai/news/bofas-global-breadth-rule-triggers-contrarian-buy-signal-as-91-of-equity-indexes-oversold-12-18-2026",
+          "url_label": "보도 기사",
+          "files": [],
+          "access": "원문 비공개 · 보도 요약"
+        },
+        {
+          "rank": 3,
+          "region": "해외",
+          "broker": "KeyBanc Capital Markets",
+          "title": "마벨 목표가 400→350달러 하향, 비중확대 유지 — 실적 추정치는 상향",
+          "date": "2026-12-02",
+          "category": "종목",
+          "tickers": [
+            "MRVL"
+          ],
+          "must": true,
+          "summary": "최근 7일 새 리포트가 없어 가장 최근 리포트(12/02)를 실었다. KeyBanc의 존 빈은 3분기 실적 뒤 마벨 추정치를 올리면서도 시장 배수 하락을 반영해 목표가를 350달러로 낮췄다(비중확대 유지). 실적 발표 후 기준 월가 최고 목표가로, 맞춤형 실리콘과 스케일업 광학이 성장 축이라는 것이 KeyBanc의 시각이다.",
+          "points": [
+            "3분기 매출 31.55억 달러(+52%), 다음 분기 가이던스 39억 달러",
+            "회사는 FY2028 매출 전망을 200억→220억 달러 이상으로 상향, 비GAAP EPS 9달러 근접 제시",
+            "맞춤형 실리콘 매출 FY2029 120억 달러 초과, 스케일업 광학 FY2028 말 연 10억 달러 돌파 전망",
+            "루멘텀 전량 주식 인수(2027년 말 완료 예상)가 주요 위험으로 거론"
+          ],
+          "why": "고정 종목(MRVL). 12/22 급락 이후에도 새 증권사 리포트가 없어 최신 고목표가 리포트를 실었다.",
+          "views": null,
+          "url": "https://www.tikr.com/blog/marvell-has-slumped-since-june-why-keybanc-still-sees-132-upside",
+          "url_label": "보도 기사",
+          "files": [],
+          "access": "원문 비공개 · 보도 요약"
+        },
+        {
+          "rank": 4,
+          "region": "해외",
+          "broker": "Rosenblatt Securities",
+          "title": "AMD 매수·목표가 700달러 — 2027년 매출 80% 넘게 성장, 수요가 공급 초과",
+          "date": "2026-12-13",
+          "category": "종목",
+          "tickers": [
+            "AMD"
+          ],
+          "must": true,
+          "summary": "최근 7일 새 리포트가 없어 가장 최근 리포트(12/13)를 실었다. (12/22 미즈호 리포트는 12/26 주간 모음에 이미 실렸다.) 로젠블랫의 케빈 캐시디는 AI 수요가 2028년 상반기까지 주문으로 보이고, 웨이퍼·패키징·D램 부족으로 공급이 수요를 못 따라간다며 매수 의견과 700달러 목표가를 유지했다.",
+          "points": [
+            "2027년 매출 +80% 이상, 서버 프로세서 매출 +100% 이상 전망",
+            "2027년 영업비용 증가율 40% 미만",
+            "2026년 4분기 매출 170억 달러, 조정 EPS 2.93달러 예상",
+            "매출의 약 22%가 중국·홍콩향이나 제재 목록 위험은 제한적이라는 판단"
+          ],
+          "why": "고정 종목(AMD). 최근 실리지 않은 가장 최근 리포트 중 수치 근거가 가장 구체적이다.",
+          "views": null,
+          "url": "https://longbridge.com/news/308704063",
+          "url_label": "보도 기사",
+          "files": [],
+          "access": "원문 비공개 · 보도 요약"
+        },
+        {
+          "rank": 5,
+          "region": "해외",
+          "broker": "JPMorgan",
+          "title": "클라우드플레어 목표가 375→435달러, Analyst Focus List 편입 — 86억 달러 AI 컴퓨팅 계약 반영",
+          "date": "2026-12-15",
+          "category": "종목",
+          "tickers": [
+            "NET"
+          ],
+          "must": true,
+          "summary": "최근 7일 새 리포트가 없어 가장 최근 리포트(12/15)를 실었다. 클라우드플레어가 미국 AI 기업과 7년간 86억 달러가 넘는 AI 컴퓨팅 계약을 맺자, JPMorgan은 목표가를 435달러로 올리고 비중확대 의견과 함께 Analyst Focus List에 넣었다. 같은 날 여러 증권사가 목표가를 올렸다.",
+          "points": [
+            "Piper Sandler 337→418달러, Baird 400→425달러, RBC 350→371달러, BTIG 412→430달러",
+            "Cantor Fitzgerald 310→341달러(중립 유지), UBS 345달러 중립, Guggenheim 203달러 매도",
+            "Guggenheim도 계약 자체는 좋은 거래이며 네트워크가 AI 추론 서비스를 뒷받침할 수 있다고 평가"
+          ],
+          "why": "고정 종목(NET). 12/26 주간 모음의 서스퀘하나 외에 같은 계약을 두고 나온 주요 상향 리포트다.",
+          "views": null,
+          "url": "https://www.neoteo.com/en/analysts-reportedly-raise-cloudflare-price-targets-after-ai-deal",
+          "url_label": "보도 기사",
+          "files": [],
+          "access": "원문 비공개 · 보도 요약"
+        },
+        {
+          "rank": 6,
+          "region": "해외",
+          "broker": "J.P. Morgan Asset Management (자산운용)",
+          "title": "Weekly Market Recap — week of December 21, 2026",
+          "date": "2026-12-21",
+          "category": "위클리 전망",
+          "tickers": [],
+          "must": false,
+          "summary": "JPMAM 주간 리캡은 중국 11월 실물 지표가 산업생산·소매판매·투자 모두 기대에 못 미쳤다며 '안정이 곧 광범위한 회복은 아니다'라고 짚었다. 미·중 무역 휴전의 짧은 연장 가능성은 수출에 긍정적이지만 반도체 규제와 관세는 계속 위험 요인이라는 것이 JPMAM의 시각이다.",
+          "points": [
+            "미국(MSCI) 주간 +3.4%, 연초 대비 +6.6%(12/16 기준)",
+            "미 10년물 금리 4.98%(주간 +9bp, 연초 대비 +81bp)",
+            "VIX 23.3→17.4",
+            "ECB 0.25%p 인상(2.75%), BoE 4% 동결, 중국 11월 산업생산 +4.6%"
+          ],
+          "why": "무료 원문이 있는 주간 자산운용사 리캡으로, 반도체 대중 규제 위험을 함께 다룬다.",
+          "views": null,
+          "url": "https://am.jpmorgan.com/sg/en/asset-management/adv/insights/market-insights/market-updates/weekly-market-recap/",
+          "url_label": "리포트 페이지",
+          "files": [
+            {
+              "label": "원문 PDF (같은 주소로 갱신)",
+              "url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/institutional/insights/market-insights/market-updates/weekly-market-recap/wmr-weekly.pdf",
+              "type": "pdf"
+            }
+          ],
+          "access": "무료 원문"
+        },
+        {
+          "rank": 7,
+          "region": "해외",
+          "broker": "LPL Financial",
+          "title": "Weekly Market Commentary — What We're Watching in 2027",
+          "date": "2026-12-14",
+          "category": "연간·분기 전망",
+          "tickers": [],
+          "must": false,
+          "summary": "LPL 리서치는 2027년 말 S&P 500 적정 범위를 8,150~8,250으로 제시하고, AI 기업 이익 증가율이 올해 50~60%에서 2027년 약 25%로 둔화될 것으로 봤다. 연준이 몇 차례 더 올리는 것이 기본 시나리오이며, 최대 위험으로 AI를 꼽았다.",
+          "points": [
+            "S&P 500 EPS 전망 2027년 390달러, 2028년 420달러(각 약 8% 증가), 2028년 EPS에 PER 19~20배 적용",
+            "10년물 금리 4.75~5.25% 범위 예상",
+            "2026년 투자등급 회사채 발행 약 1.9조 달러로 사상 최대, AI 관련 차입자 비중 약 14%",
+            "기타 위험: 중동, 미·중 관계, 2027년 오픈AI 상장 가능성에 따른 주식 공급"
+          ],
+          "why": "주요 운용·자문사의 2027 전망 가운데 이익·금리 가정을 구체적으로 밝힌 공개 리포트다.",
+          "views": null,
+          "url": "https://www.lpl.com/research/weekly-market-commentary/2027-market-outlook-stocks-bonds-and-ai-investment.html",
+          "url_label": "리포트 페이지",
+          "files": [],
+          "access": "원문 비공개 · 보도 요약"
+        }
+      ]
+    }
+  ],
   "weeks": [
     {
       "week": "2026-12-26",
