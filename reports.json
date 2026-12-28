@@ -54,6 +54,11 @@
               "label": "원문 PDF",
               "url": "https://www.wellsfargomedia.com/im/ps/research/wfii/wfii_reports/equity_strategy/marketcommentary121626.pdf",
               "type": "pdf"
+            },
+            {
+              "label": "한글 해설",
+              "url": "https://jpark-claude.github.io/reports/2026-12-29/wfii-equity-outlook-2027-ko.html",
+              "type": "html"
             }
           ],
           "access": "무료 원문"
