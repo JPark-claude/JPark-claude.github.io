@@ -72,6 +72,11 @@
       "date": "2026-12-16",
       "value": 47.13,
       "source": "NAAIM (palmafutures 12/20 주간 정리, 전주 57.3)"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 68.37,
+      "source": "NAAIM (palmafutures 12/28 주간 정리, 전주 47.13)"
     }
   ]
 }

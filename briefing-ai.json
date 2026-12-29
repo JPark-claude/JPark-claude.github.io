@@ -1,52 +1,47 @@
 {
- "date": "2026-12-29",
- "written": "2026-12-28T22:48:56Z",
+ "date": "2026-12-30",
+ "written": "2026-12-29T22:52:03Z",
  "market": {
-  "title": "쿠바 공습·칩 수출 규제에 뉴욕증시 소폭 하락…반도체지수는 반등 마감",
+  "title": "메모리주 약세·금리 상승에 뉴욕증시 이틀째 하락…반도체지수 1.9% 내려",
   "body": [
-   "연휴를 마치고 28일(현지시간) 다시 열린 뉴욕증시는 소폭 하락했다. S&P500은 0.16% 내린 7,418.97, 다우지수는 0.11% 내린 50,481.92, 나스닥은 0.38% 내린 25,090.63에 마감했고 러셀2000도 0.34% 밀렸다. 미국이 이날 새벽 쿠바 아바나 항구의 군사시설과 조선소를 공습한 데다 대중국 AI 칩 수출 규제법의 발효가 가까워지면서 위험 선호가 약해진 영향으로 보인다. 트럼프 대통령은 추가 공습 계획은 없다면서도 쿠바가 보복하면 달라질 수 있다고 밝혔다.",
-   "반도체는 장중 흐름이 크게 바뀌었다. 트럼프 대통령이 수출 규제 법안에 서명하지 않되 법으로 발효되는 것은 막지 않겠다고 하자 장 초반 엔비디아가 2%가량, 마이크론과 샌디스크가 4% 넘게 내렸다. 그러나 이후 낙폭이 줄었고 필라델피아 반도체지수는 0.84% 오른 9,825.07로 마쳤다. 의회 통과로 이미 예고된 악재였다는 인식이 작용한 것으로 풀이되지만, 대형 기술주 비중이 큰 나스닥은 약세를 벗어나지 못했다. 중국이 희토류 수출 통제 강화를 검토한다는 보도에 미국 희토류 관련주는 강세를 보였다.",
-   "미 10년물 국채 금리는 5.036%로 소폭 올라 5%대를 이어 갔고 달러인덱스도 0.33% 오른 106.42를 기록했다. 지정학 긴장에도 WTI 유가는 1.0% 내린 배럴당 80.12달러, 금은 1.09% 내린 3,607달러로 하락했다. 변동성지수(VIX)는 15.43으로 올랐지만 절대 수준은 여전히 낮아, 시장이 이번 공습을 아직 제한적인 충격으로 받아들이는 것으로 보인다. 이번 주 남은 핵심 일정은 30일(현지시간) 나오는 12월 연방공개시장위원회(FOMC) 의사록이다."
+   "29일(현지시간) 뉴욕증시는 기술주 약세로 이틀째 하락했다. S&P500은 0.34% 내린 7,393.40, 나스닥은 0.61% 내린 24,936.33에 마감했고 다우지수는 0.05% 내린 50,455.94로 거의 제자리였다. 미국의 쿠바 공습 여파와 대중국 AI 칩 수출 규제 우려가 이어진 데다 국채 금리까지 오르면서 연말 '산타 랠리' 기대가 약해진 것으로 풀이된다. 트럼프 대통령은 이번 공습을 '1단계'라고 불러 추가 행동 가능성을 남겼다.",
+   "낙폭은 반도체에 집중됐다. 필라델피아 반도체지수는 1.94% 내린 9,634.80으로 전날 상승분을 모두 반납했다. 중국 메모리 업체 CXMT와의 경쟁 우려가 불거지며 마이크론이 4.8%가량 내려 하락을 이끌었고, 엔비디아도 1% 넘게 밀렸으며 AMD·브로드컴·인텔도 약세였다. 곧 법으로 발효될 칩 수출 규제에 중국이 어떻게 대응할지가 더 큰 변수라는 분석도 나왔다. 오픈AI가 4분기 매출 목표에 못 미쳤다는 보도도 AI 투자 심리에 부담을 준 것으로 보인다.",
+   "미 10년물 국채 금리는 5.064%로 올라 12월 초 이후 가장 높은 수준을 기록했다. 시장은 연준이 1월에 금리를 올릴 확률을 80%대로 반영하고 있다. 달러인덱스는 0.35% 오른 106.78을 나타냈고 금은 1.30% 내린 3,556.2달러, WTI 유가는 1.43% 내린 배럴당 78.75달러였다. S&P500의 50일 이동평균선이 200일선 아래로 내려가는 '데드크로스'도 2025년 4월 이후 처음 나타났다. 다만 변동성지수(VIX)는 15.55에 그쳤고 심리 종합지수도 68.3으로 '탐욕' 구간이어서, 불안이 시장 전반으로 번진 모습은 아니다. 다음 관심은 금리 인상 논의의 온도를 보여 줄 12월 FOMC 의사록이다."
   ],
   "watch": [
-   "29일(화) 23:30 뉴욕증시 개장 (쿠바·중국 추가 대응 확인)",
+   "30일(수) 23:30 뉴욕증시 개장 (반도체 약세 지속 여부)",
    "31일(목) 04:00 12월 FOMC 의사록 공개",
    "1월 1일(금) 미국 증시 신정 휴장"
   ]
  },
  "tech": {
-  "title": "AI 칩 수출 규제법, 대통령 서명 없이 발효 수순…싱가포르는 엔비디아 서버 유출 기소",
+  "title": "구글 '제미나이 4' 코드 도난…AI 수장들은 2월 미 의회 증언대로",
   "body": [
-   "미국의 대중국 AI 칩 수출 규제법이 대통령 서명 없이 법이 될 전망이다. 트럼프 대통령은 27일(현지시간) 미·중 관계에 해롭다며 서명하지 않겠다고 했지만, 거부권도 쓰지 않기로 했다. 발효 시점은 보도에 따라 1월 1일 또는 2일로 엇갈린다. AP가 앞서 전한 법안 내용은 수출용 첨단 칩에 위치 확인 장치를 넣고, 통제 위반 처벌을 강화하며, ASML 장비에 대한 중국의 접근을 더 좁히는 것이다. 중국은 강하게 반발하며 희토류 수출 통제 강화를 검토하는 것으로 전해졌다. 칩을 막으면 원료로 맞서는 구도가 되풀이될 수 있다는 점에서 공급망 부담이 커질 것으로 풀이된다.",
-   "규제가 실제로 지켜지는지를 보여 주는 사건도 나왔다. 테크크런치에 따르면 싱가포르 검찰은 28일 클라우드 업체 메가스피드를 기소했다. 엔비디아 칩이 든 서버 576대, 약 1억6,200만 달러어치를 다른 싱가포르 회사에 불법으로 넘기기로 공모한 혐의다. 검찰은 협력사 아페리아가 거짓말로 서버를 확보했다고 본다. 이번 기소는 미국 수출 규정과는 별개 사건이지만, 미국도 조사를 이어 가고 있으며 상무부는 이 회사를 거래 제한 명단에 올렸다. 우회 유통이 확인될수록 칩 위치 추적 같은 사후 감시 요구에 힘이 실릴 것으로 보인다.",
-   "규제와 주민 반발에도 AI 투자 전망은 오히려 커졌다. 골드만삭스는 AI 지출이 내년에 약 5,000억 달러 늘어 2027년 말에는 연율 1조4,000억 달러에 이를 것으로 내다봤다. 데이터센터 건설에 대한 지역사회의 반대가 걸림돌로 꼽히지만 큰 흐름을 꺾지는 못한다는 시각이다.",
-   "AI 기업의 신뢰 문제도 불거졌다. 앤트로픽은 데스크톱용 클로드 앱에 이용자에게 알리지 않은 시스템 점검 기능이 들어 있다는 비판이 일자 이를 제거했다. 일부 비판자는 이 기능을 '스파이웨어'라고 불렀다. AI 앱이 업무용 PC 깊숙이 들어오는 만큼, 어떤 정보를 왜 수집하는지 미리 알리는 투명성이 경쟁력의 일부가 되고 있다는 점을 보여 준 사례로 풀이된다."
+   "구글의 최신 AI 모델 코드가 해커에게 도난당했다. 구글은 29일(현지시간) 신원이 확인되지 않은 해커가 제미나이 모델을 올려 둔 클라우드 시험 환경에 침입해 '제미나이 4 하이드로젠'과 '제미나이 4 카본'의 코드를 빼냈다고 밝혔다. 직원 인증 정보와 관련된 보안 허점이 침입 통로였다. 미 연방수사국(FBI)이 수사에 나섰다는 보도도 나왔다. 첨단 AI 모델이 그 자체로 해킹의 표적이 됐다는 점에서, 업계의 보안 경쟁이 이용자 정보 보호를 넘어 모델 보호로 넓어지는 계기가 될 것으로 보인다.",
+   "같은 날 미 하원 에너지·상업위원회의 민주당 의원들은 AI 기업 수장들을 불러 2월 9일 청문회를 연다고 발표했다. 앤트로픽의 다리오 아모데이, 메타의 마크 저커버그, 구글의 순다르 피차이, 오픈AI의 샘 올트먼, 스페이스X의 일론 머스크가 증언할 예정이다. 차기 위원장인 프랭크 펄론 의원은 AI를 어떻게 규제하고 안전장치를 세울지 논의하겠다고 했다. 구체적인 법안이 제시된 것은 아니지만, 새 의회에서 AI 규제가 앞순위 의제로 올라섰다는 신호로 풀이된다.",
+   "오픈AI의 자금 사정도 도마에 올랐다. 파이낸셜타임스는 28일 오픈AI가 최근 분기에 현금 135억 달러를 썼고 자체 4분기 매출 목표에도 미치지 못했다고 보도했다. 한 벤처투자자는 이 회사가 내년에는 상장해야 할 만큼 자금이 필요하다고 평가했다. 오픈AI는 클라우드와 반도체 업체들의 큰 고객이어서, 매출이 지출을 따라가지 못하면 부담이 데이터센터 공급망으로 번질 수 있다는 우려가 나온다.",
+   "유럽에서는 AI 인프라 수요를 다시 따져 보는 움직임이 나왔다. 블룸버그에 따르면 이탈리아는 수요에 대한 우려로 유럽연합(EU) AI 데이터센터 유치 계획을 접었다. 한 나라의 결정을 전체 흐름으로 보기는 이르지만, 시설을 짓는 것만큼 실제로 쓸 곳을 확보하는 일이 중요해졌음을 보여 주는 사례로 풀이된다."
   ],
   "sources": [
    {
-    "source": "PBS NewsHour",
-    "title": "Trump says he won't sign AI chips export control bill but it will become law without him",
-    "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him"
+    "source": "Forbes",
+    "title": "Google Discloses New AI Hack—As Musk, Zuckerberg And More Will Testify To Congress",
+    "url": "https://www.forbes.com/sites/alisondurkee/2026/12/29/google-discloses-new-ai-hack-as-big-tech-execs-including-musk-zuckerberg-will-testify-to-congress/"
    },
    {
-    "source": "OPB(AP)",
-    "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
-    "url": "https://opb.org/article/2026/12/22/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls"
-   },
-   {
-    "source": "TechCrunch",
-    "title": "Megaspeed now faces criminal charges in Singapore",
-    "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/"
+    "source": "HuffPost",
+    "title": "Google Says Hacker Stole Code Of Two Gemini AI Models In Data Breach",
+    "url": "https://www.huffpost.com/entry/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach_n_6b33c964e4b01dd576d7e305"
    },
    {
     "source": "Yahoo Finance",
-    "title": "Goldman Sachs sees AI spending hitting $1.4 trillion in 2027, data center backlash or not",
-    "url": "https://finance.yahoo.com/markets/article/goldman-sachs-sees-ai-spending-hitting-14-trillion-in-2027-data-center-backlash-or-not-163803029.html"
+    "title": "OpenAI Reportedly Burned $13.5 Billion and “They Need the Money.” Arm Is SoftBank’s Collateral",
+    "url": "https://finance.yahoo.com/technology/ai/articles/openai-reportedly-burned-13-5-153705064.html"
    },
    {
-    "source": "BleepingComputer",
-    "title": "Anthropic removes Claude app system scanner after privacy backlash",
-    "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/"
+    "source": "Bloomberg",
+    "title": "Italy Drops Planned EU AI Data Center Bid Due to Demand Concerns",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZjVpYXE5SzlyamtPU0E2UDNjVWl3S3FrVVlZNDFDeDh1bmd5RWNOWVdidHRpUmlWY3ZjQzdIZGhMUlpXeHI3TTA4VkhNZXAxT0d1Z0Z4T2xGNEhnSXkxR09DSWJ5dzVqNjNFa0RXcFdtTlZ6bC1RUm1uTTl3YU9RMWp6dTdJNkVpZHFTUTdXZnZoUUdGejh0TlJhaWJVN2pCN2ZUblY5dVpEV3N4TWF3TXZ6Z0RRdw?oc=5"
    }
   ]
  }
