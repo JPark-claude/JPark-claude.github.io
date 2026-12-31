@@ -1,57 +1,57 @@
 {
- "date": "2026-12-31",
- "written": "2026-12-30T22:48:10Z",
+ "date": "2027-01-01",
+ "written": "2026-12-31T22:46:19Z",
  "market": {
-  "title": "추가 인상 예고한 연준 의사록…뉴욕증시 사흘째 하락, 다우 5만선 내줘",
+  "title": "유가·금리 급등에 나흘째 하락…뉴욕증시, 약세로 2026년 마감",
   "body": [
-   "30일(현지시간) 뉴욕증시는 사흘 연속 하락했다. S&P500은 0.84% 내린 7,331.44, 나스닥은 0.83% 내린 24,729.82에 마감했다. 다우지수는 0.98% 내린 49,962.51로 5만선을 내줬고, 중소형주 중심의 러셀2000은 1.53% 떨어져 낙폭이 더 컸다. 이날 공개된 12월 연방공개시장위원회(FOMC) 의사록에서 위원 거의 모두가 내년에도 금리를 점진적으로 더 올려야 한다고 본 것으로 나타났다. AI 투자 열기에 대한 의심과 지정학적 불안이 남은 상태에서 긴축이 길어질 것이라는 신호가 더해져 투자 심리가 위축된 것으로 풀이된다.",
-   "반도체는 이틀째 시장보다 더 크게 밀렸다. 필라델피아 반도체지수는 1.49% 내린 9,491.35로 마감했고, 엔비디아는 장중 2% 안팎, 마이크론은 1% 넘게 하락했다. 첨단 AI 칩의 중국 수출을 막는 법이 1월 1일 발효를 앞둔 점이 부담으로 이어진 것으로 보인다. 반면 구글의 AI 모델 코드 도난 사건 이후 보안 수요가 늘 것이라는 기대에 팔로알토네트웍스와 크라우드스트라이크 등 사이버보안주는 장중 강세를 보여, 기술주 안에서도 방향이 갈렸다.",
-   "미 10년물 국채 금리는 장 초반 5.08%까지 올라 약 4주 만에 가장 높았다가 5.056%로 소폭 내려 마쳤다. 의사록 공개 뒤에도 금리 움직임이 크지 않았던 것은 추가 인상 전망이 이미 상당 부분 반영돼 있었기 때문으로 풀이된다. 달러인덱스는 0.14% 오른 106.96, WTI 유가는 1.90% 내린 배럴당 77.43달러, 금은 0.76% 내린 3,537.0달러였다. 변동성지수(VIX)는 8.17% 뛴 16.82로 올랐지만 절대 수준은 아직 높지 않다. 심리 종합지수도 67.9로 전날보다 낮아졌으나 여전히 '탐욕' 구간이다. 뉴욕증시는 31일 올해 마지막 거래를 하고 1월 1일 쉰다."
+   "31일(현지시간) 뉴욕증시는 2026년 마지막 거래일을 나흘 연속 하락으로 마쳤다. S&P500은 0.90% 내린 7,265.61, 나스닥은 0.96% 내린 24,493.17, 다우지수는 0.88% 내린 49,520.78에 마감했다. 미국이 이란을 다시 공격할 수 있다는 우려로 유가가 급등했고, 트럼프 대통령이 정제 구리에 15% 관세를 매기기로 하면서 물가 부담이 되살아난 영향으로 풀이된다. S&P500은 12월까지 넉 달 연속 내렸지만, 연간으로는 약 6% 올라 4년째 상승했다.",
+   "반도체는 시장보다 더 크게 밀렸다. 필라델피아 반도체지수는 1.60% 내린 9,339.92로 사흘째 약세였다. 마이크론이 2.61%, 브로드컴이 1.74%, AMD가 1.41%, 엔비디아가 1.33% 하락했다. 첨단 AI 칩의 중국 판매를 제한하는 법이 1월 1일 시행을 앞둔 점이 부담이 된 것으로 보인다. 11개 업종 ETF 가운데 오른 것은 에너지뿐이었다. 연료비 걱정에 항공·크루즈주는 크게 내린 반면, 구리 값이 10% 뛰면서 광산업체 프리포트맥모란은 12% 넘게 올랐다.",
+   "미 10년물 국채 금리는 하루 만에 0.144%포인트 뛰어 5.20%가 됐다. 연말 기준으로는 1999년 이후 가장 높은 수준이다. WTI 유가는 5.61% 오른 배럴당 80.64달러, 달러인덱스는 0.42% 오른 107.45, 금은 1.56% 오른 3,588.9달러였다. 유가와 관세가 물가를 자극하면 연준의 추가 금리 인상 부담이 커질 수 있다는 걱정이 채권과 주식을 함께 누른 것으로 풀이된다. 변동성지수(VIX)는 17.69로 5.17% 올랐다. 심리 종합지수는 60대 중반으로 낮아졌지만 아직 '탐욕' 구간이다. 뉴욕증시는 1일 쉬고 4일 새해 첫 거래를 시작한다."
   ],
   "watch": [
-   "31일(목) 22:30 미국 주간 신규 실업수당 청구 건수",
-   "31일(목) 23:30 뉴욕증시 개장 (2026년 마지막 거래일)",
-   "1월 1일(금) 미국 증시 신정 휴장 · AI 칩 대중 수출 제한법 발효"
+   "1일(금) 미국 증시 신정 휴장 · AI 칩 대중 수출 제한법 시행",
+   "4일(월) 23:30 뉴욕증시 2027년 첫 거래",
+   "다음 주(4~8일) 미국 12월 고용보고서 발표"
   ]
  },
  "tech": {
-  "title": "'클로드로 그록 훈련' 의혹에 흔들린 스페이스X…AI 모델 베끼기 논란 확산",
+  "title": "\"늦어지더라도 보안 먼저\"…AI 업계, 해킹과 신뢰 문제로 새해 맞는다",
   "body": [
-   "일론 머스크의 스페이스X가 경쟁사 앤트로픽의 AI 모델 '클로드'를 몰래 써서 자사 챗봇 '그록'을 훈련했다는 보도가 나왔다. 뉴욕타임스는 30일(현지시간) 전현직 직원들을 인용해 이런 작업이 1년 넘게 이어졌고, 지난달 앤트로픽이 항의한 뒤 사용이 중단됐다고 전했다. 머스크는 접속을 끊은 쪽은 앤트로픽이 아니라 자신이며 '오염된 데이터' 문제 때문이었다고 반박했고, 지금은 접속이 복구됐다고 밝혔다. 앤트로픽은 논평을 거절했다. 앤트로픽은 스페이스X의 데이터센터를 빌려 쓰는 큰 고객이기도 하다. 경쟁과 거래가 얽힌 AI 업계에서 다른 회사 모델의 답변을 어디까지 활용할 수 있는지가 새 쟁점으로 떠오른 것으로 풀이된다.",
-   "구글의 '제미나이 4' 코드 도난 사건도 파장이 이어지고 있다. CNBC는 구글이 이번 해킹을 회사에 중대한 사안으로 규정하면서도 그 이유는 설명하지 않았다고 전했다. 로이터는 비슷한 시기 앤트로픽을 노린 해킹 시도도 있었으나 실패했다고 소식통을 인용해 보도했다. 공격이 한 회사에 그치지 않았다면 AI 모델 자체를 지키는 일이 업계 공통의 과제가 될 것으로 보인다.",
-   "AI 칩을 사는 돈줄도 달라지고 있다. 오라클이 오픈AI용 칩을 사기 위해 그 칩을 만드는 브로드컴에서 최대 157억 달러를 빌리는 방안을 추진 중이라는 보도가 나왔다. 칩을 파는 회사가 구매 자금까지 대는 구조다. 엔비디아 외의 맞춤형 칩이 빠르게 보급되는 발판이 될 수 있지만, AI 수요가 기대에 못 미치면 공급사까지 위험을 나눠 지게 된다는 점에서 눈여겨볼 대목이다.",
-   "규제도 새해부터 촘촘해진다. 첨단 AI 칩의 중국 판매를 막는 미국 법이 1월 1일 발효돼, 엔비디아의 '블랙웰' 같은 제품은 중국으로 가는 길이 닫힌다. 행정부 재량에 가까웠던 수출 통제가 법률로 굳어지는 것으로 풀이된다. 소셜미디어 쪽에서는 스냅이 아동의 서비스 이용을 둘러싼 주 법무장관들의 문제 제기에 최대 5억 달러를 내고 합의하기로 했다. 청소년 보호 책임이 플랫폼 기업의 실제 비용으로 돌아오고 있음을 보여 준다."
+   "앤트로픽의 다리오 아모데이 최고경영자(CEO)가 새해 최우선 과제로 보안을 꼽았다. 보안을 강화하는 데 필요하다면 AI 개발 속도가 늦어지는 것도 받아들이겠다는 뜻이다. 구글이 '제미나이' 모델의 코드를 도난당하고 앤트로픽도 공격을 받은 직후 나온 발언으로, 앤트로픽은 피해를 막았다고 밝혔다. 미국 국가안보국(NSA)도 보안 업그레이드를 서두르라고 촉구했다. 성능 경쟁이 앞서던 AI 업계에서 모델을 지키는 능력이 또 하나의 경쟁 기준이 되고 있는 것으로 풀이된다.",
+   "그 앤트로픽은 이용자 신뢰 문제에도 부딪혔다. 회사는 PC용 클로드 앱에서 진행하던 데이터 수집 시험을 사생활 침해 비판이 일자 29일 중단했는데, 이용자들이 동의 없이 컴퓨터를 들여다봤다며 소송을 냈다. 아직 원고 측 주장 단계다. AI가 개인 컴퓨터 안에서 직접 일하는 방식이 늘수록 무엇을 어디까지 살펴볼 수 있는지를 둘러싼 다툼도 잦아질 것으로 보인다.",
+   "AI 칩 밀수 논란은 법정으로 번졌다. 서버업체 슈퍼마이크로의 투자자들이 낸 소송에는 경영진이 엔비디아 칩의 중국 밀수를 알고 있었다는 내부고발자 주장이 담겼다. 문제가 된 규모는 약 25억 달러로 알려졌고, 엔비디아 쪽 검사 담당자가 뒷돈을 받았다는 주장도 포함됐다. 법원이 사실로 인정한 내용은 아니다. 다만 대중 수출 제한법이 시행되는 시점과 맞물려, 칩이 최종적으로 어디로 가는지 확인할 책임이 제조사와 서버업체에 더 무겁게 돌아갈 수 있다.",
+   "데이터센터를 돌릴 전력과 공간을 찾는 움직임은 더 과감해졌다. 미국 전력회사 엑셀에너지는 대형 클라우드 기업의 AI 데이터센터에 20년간 전기를 공급하는 계약을 맺고 80억 달러를 투자하기로 했다. 미국 연방통신위원회(FCC)는 엔비디아가 투자한 스타클라우드의 우주 데이터센터용 위성 8만8,000기 계획을 승인했다. 승인이 곧 실현을 뜻하지는 않지만, 지상의 전력난이 우주라는 대안까지 끌어낸 것으로 풀이된다."
   ],
   "sources": [
    {
-    "source": "The Next Web",
-    "title": "SpaceX reportedly used Claude to improve Grok for more than a year",
-    "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation"
-   },
-   {
-    "source": "Reuters",
-    "title": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGU0OFkwd29QRjd0blh2REdMOC1sZGItYWcyeU02NlZ3OEdWaHZIbU9DOUE3ZzZSa3k1Tm9EdGMtUm9JLVdiTDhVaE1IazFWc001WnJ5enl5c3V4ZnhpX2FHQmlFanJyc1NwaXpabVVMV3dIcWplRmdZemdxWmlUTUtKaXNxanFhMDhSMEdfRjF5WjVMRXhaYTgyOEQ1ZmxucVg1UHNGWHNuNXhCWkx0NS04VHVzNzRSYWlEN2J4SWUwU3Bw?oc=5"
+    "source": "CBC",
+    "title": "Anthropic's New Year's resolution: Slow down AI if needed to stop hackers",
+    "url": "https://www.cbc.ca/news/business/anthropic-dario-amodei-9.7478194"
    },
    {
     "source": "CNBC",
-    "title": "Google says the Gemini hack was material. It hasn’t said why",
-    "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html"
-   },
-   {
-    "source": "SiliconANGLE",
-    "title": "Oracle reportedly borrowing up to $15.7B from Broadcom to buy OpenAI chips",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOHBpWWZVTEI2amtPMW9UZGhrZGtCU2h1RGptSDU3U2NlaFJ1TUllNnNUUEZhUENyRk10N2RPRUN1dFlwbUNBcUMxWDBVQjJITTJWZ0dwRG80ek9oOGxoQ0J4djZiWlZXQjFIXzBJVlhsajRrZlhhcXhXbzg4UF8xT3RtMVc3eHlpd0JXYXQ5VWlrSjJfSnQtQTk4aHdGalNOLTZSU1V5VVN3V2NzS1Fj?oc=5"
-   },
-   {
-    "source": "CBS News",
-    "title": "A new law will bar advanced AI chip sales to China starting Jan. 1. Here's what to know.",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcW9DUjNqSG0zRWVkV1YwVlV5UTJ2bm8xS0lsOVgtNkR5ZUp4ZmxWbTAxX05MV21RNVpCeEJOQk1xU1ZWTFBlaHpfMWY0QVR6WkZIUkFNV0JHc1BUWldJWkF5LXEwZzgzOTJHTXlhX1EwZl9wQ0J2T1R1RE9IeVFyMFFBaVY?oc=5"
+    "title": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
+    "url": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html"
    },
    {
     "source": "CNBC",
-    "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
-    "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html"
+    "title": "Anthropic ends Claude data collection test from desktops after privacy backlash",
+    "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html"
+   },
+   {
+    "source": "Tom's Hardware",
+    "title": "Whistleblower claims Supermicro CEO knew about bribes in AI GPU smuggling scheme",
+    "url": "https://www.tomshardware.com/tech-industry/policy/whistleblower-claims-supermicro-ceo-knew-about-bribes-in-ai-gpu-smuggling-scheme-nvidia-inspector-allegedly-paid-off-while-middlemen-offered-colleagues-up-to-usd100-000-to-look-the-other-way-as-illicit-sales-continued-for-years"
+   },
+   {
+    "source": "Bloomberg",
+    "title": "Xcel Energy Signs $8 Billion Deal to Power Hyperscaler Data Center",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-31/xcel-strikes-20-year-deal-to-power-data-center-for-hyperscaler"
+   },
+   {
+    "source": "Via Satellite",
+    "title": "FCC Approves Starcloud's Data Center in Space Constellation of 88,000 Satellites",
+    "url": "https://www.satellitetoday.com/connectivity/2026/12/31/fcc-approves-starclouds-data-center-in-space-constellation-of-88000-satellites/"
    }
   ]
  }
