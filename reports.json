@@ -1,6 +1,129 @@
 {
   "days": [
     {
+      "date": "2027-01-02",
+      "written": "2027-01-01T23:10:54Z",
+      "overview": "새해 연휴로 새로 나온 리포트가 적은 가운데, 반도체 랠리가 후반전에 들어섰다는 경고(Evercore·Stifel)와 기록적으로 낙관적인 2027년 지수 목표치(3Fourteen 인용)가 함께 나왔다. 연말 반등 뒤 투자자 포지셔닝이 빠르게 낙관 쪽으로 옮겨갔다는 분석도 이어져, 1월 고용지표와 연준 회의를 앞두고 기대와 경계가 섞인 흐름이다. 고정 종목(MRVL·AMD·NET)은 최근 48시간 새 리포트가 없고 최근 7일 안에 모두 실렸다. 스크리너 관심종목이 비어 있어 종목 리포트는 고정 종목만 실었다(이번 실행에서 관심종목 목록을 읽지 못했다).",
+      "watch": [],
+      "items": [
+        {
+          "rank": 1,
+          "region": "해외",
+          "broker": "Evercore ISI",
+          "title": "반도체 랠리는 '후반전' — 2027년 말 공급이 수요를 따라잡으며 재고 조정 가능성",
+          "date": "2026-12-28",
+          "category": "증시 전략",
+          "tickers": [],
+          "must": false,
+          "summary": "Evercore ISI는 반도체 랠리가 후반부에 들어섰고 조정 가능성이 있다고 봤다. 하이퍼스케일러 설비투자 증가율이 2026년 113%에서 2027년 46%로 둔화하고, 2027년 말에는 공급이 수요를 따라잡아 재고 조정이 시작될 수 있다는 것이 이 회사의 시각이다.",
+          "points": [
+            "하이퍼스케일러 설비투자 증가율 전망: 2026년 113% → 2027년 46%(Evercore 추정)",
+            "\"By EoY-2027, we believe supply could catch up to demand, which could trigger an inventory correction\"",
+            "엔비디아가 2028년 말까지 매출 점유율 65% 이상을 지킬 것으로 전망",
+            "보도 시점 SOXX는 6월 고점(218.65달러) 대비 약 35% 낮지만 연간으로는 42% 상승"
+          ],
+          "why": "AI 설비투자 사이클 둔화 시점을 구체적으로 제시해 반도체 비중이 큰 포트폴리오에 직접 관련",
+          "views": null,
+          "url": "https://www.benzinga.com/markets/tech/26/12/64469480/evercore-chip-rally-late-innings-inventory-correction-mugalli-dead-wrong",
+          "url_label": "보도 기사",
+          "files": [],
+          "access": "원문 비공개 · 보도 요약"
+        },
+        {
+          "rank": 2,
+          "region": "해외",
+          "broker": "3Fourteen Research",
+          "title": "월가 2027년 S&P 500 목표치, 기록상 가장 낙관적인 연간 전망",
+          "date": "2026-12-30",
+          "category": "증시 전략",
+          "tickers": [],
+          "must": false,
+          "summary": "3Fourteen Research의 워런 파이스는 올해 나온 월가의 2027년 전망이 기록상 가장 낙관적인 연간 전망이라고 짚었다(CNBC 인용). CNBC가 집계한 13개 기관의 목표치 평균은 8,423, 중간값은 8,550으로, 기관 간 격차도 크다.",
+          "points": [
+            "CNBC 집계 13개 기관 2027년 말 목표 평균 8,423, 중간값 8,550",
+            "골드만삭스·모건스탠리·바클레이즈 8,700, 도이체방크 9,000으로 대형은행 중 최고",
+            "JPMorgan 7,700으로 대형은행 중 최저",
+            "FactSet 바텀업 목표 9,045"
+          ],
+          "why": "연초 시장 기대치의 쏠림 정도를 보여주는 포지셔닝·심리 점검 자료",
+          "views": null,
+          "url": "https://www.benzinga.com/markets/equities/26/12/64520476/wall-street-2027-targets-are-most-bullish-on-record",
+          "url_label": "보도 기사",
+          "files": [],
+          "access": "원문 비공개 · 보도 요약"
+        },
+        {
+          "rank": 3,
+          "region": "해외",
+          "broker": "SentimenTrader·Carson Investment Research",
+          "title": "'스마트머니-덤머니' 신뢰 격차 급감 — 5년여 만의 신호, 1월 말 전환점 주목",
+          "date": "2026-12-31",
+          "category": "자금 흐름",
+          "tickers": [],
+          "must": false,
+          "summary": "SentimenTrader 지표에서 스마트머니와 덤머니 신뢰지수의 격차가 5년여 만에 가장 크게 줄었다는 분석이 나왔다. 비슷한 사례 뒤에는 주가가 약 한 달 더 오르는 경향이 있었고, 그래서 1월 27일 연준 결정 무렵이 전환점이 될 수 있다는 것이 보도의 해석이다.",
+          "points": [
+            "덤머니 신뢰지수가 8월 이후 처음 60% 위로 올라 85거래일 연속 60% 아래 구간을 끝냄(2주 전엔 34%)",
+            "크리스마스이브 단기 위험 수준 9 — 비슷한 수치 뒤 1년 후 S&P 500이 높았던 비율 96%",
+            "NAAIM 노출지수 12/23 주간 21.2포인트 오른 68.37(52주 저점 47.13)",
+            "Carson 자료: 2006년 7월 이후 20포인트 넘는 상승 뒤 3개월 수익률이 플러스였던 비율 82%"
+          ],
+          "why": "연말 급반등 뒤 투자자 포지셔닝 변화를 수치로 보여준다",
+          "views": null,
+          "url": "https://www.newsbreak.com/benzinga-520061/5100763367332-a-stock-market-signal-not-seen-in-over-5-years-here-s-what-it-means-for-january",
+          "url_label": "보도 기사",
+          "files": [],
+          "access": "원문 비공개 · 보도 요약"
+        },
+        {
+          "rank": 4,
+          "region": "해외",
+          "broker": "Goldman Sachs",
+          "title": "프라임 브로커리지 연말 서한 'Hedge Funds – The Year that Was' — 상반기 AI, 하반기 급격한 디레버리징",
+          "date": "2026-12-21",
+          "category": "자금 흐름",
+          "tickers": [],
+          "must": false,
+          "summary": "골드만삭스 프라임 브로커리지는 2026년 헤지펀드 업계를 '두 개의 반기'로 정리했다. 상반기에는 AI 주도 장세로 종목 선택형 펀드가 기록적인 초과수익을 냈지만, 하반기 업종 순환과 10월 청산 러시로 그 상당 부분을 반납했다는 것이 이 회사의 평가다(연말 휴장기라 새 리포트가 적어 12/21 발표분을 실었다).",
+          "points": [
+            "11월까지 헤지펀드 수익률 4.2% — 60/40 포트폴리오 3.7%, S&P 500 8.4%",
+            "멀티매니저 플랫폼 10월 -2.3%로 2010년 이후 최악의 달",
+            "업계 주식 익스포저 8.7조 달러로 2년 새 거의 두 배, 그로스 레버리지 314%(5년 범위의 96백분위)",
+            "보도 기사 요약 기준이며 원문은 비공개"
+          ],
+          "why": "기관 자금의 AI 쏠림과 레버리지 수준을 한눈에 보여주는 연간 정리",
+          "views": null,
+          "url": "https://longbridge.com/en/news/309385091",
+          "url_label": "보도 기사",
+          "files": [],
+          "access": "원문 비공개 · 보도 요약"
+        },
+        {
+          "rank": 5,
+          "region": "해외",
+          "broker": "Stifel",
+          "title": "2027년 반도체를 규정할 10가지 흐름 — 광학 연결의 내부화, 랙 단위 제조가 병목",
+          "date": "2026-12-21",
+          "category": "연간·분기 전망",
+          "tickers": [],
+          "must": false,
+          "summary": "Stifel의 토어 스반베리는 2027년 반도체 업종의 10대 흐름으로 자금 조달·정치·전력이 AI 구축 속도를 좌우한다는 점, 광학이 연결의 안쪽으로 들어오는 흐름, 에이전트형 AI가 CPU·맞춤형 가속기 수요를 넓히는 흐름 등을 꼽았다. 시장이 그동안 반영해 온 AI 구축 속도는 지속 불가능했다는 것이 그의 시각이다(연말 휴장기라 새 리포트가 적어 12/21 발표분을 실었다).",
+          "points": [
+            "10대 흐름: 광학 연결 내부화, 랙 단위 제조가 생산 병목, 800V 전력 구조, 아날로그 업사이클, 메모리 전망 엇갈림, 구조적 가격 결정력 등",
+            "호퍼 칩 재계약 가격 최대 원래의 두 배, B300 임대료 출시 후 60% 넘게 상승",
+            "6월 이후 조달 비용: 투자등급 약 75bp, 하이일드 131bp 상승",
+            "\"the pace of AI build-out the market was previously pricing in was unsustainable\""
+          ],
+          "why": "광통신·맞춤형 실리콘 등 관심 분야(마벨 관련 테마)의 2027년 쟁점 정리",
+          "views": null,
+          "url": "https://www.streetinsider.com/Investing/The+10+biggest+chip+trends+defining+2027,+according+to+Stifel/27499212.html",
+          "url_label": "보도 기사",
+          "files": [],
+          "access": "원문 비공개 · 보도 요약"
+        }
+      ]
+    },
+    {
       "date": "2027-01-01",
       "written": "2026-12-31T23:11:06Z",
       "overview": "새해 첫날 모음은 12월 30일 공개된 FOMC 의사록에 대한 증권사 해석이 중심이다. 도이체방크는 연초 추가 50bp 인상 뒤 동결, 바클레이즈는 1월·3월 연속 인상을 예상하는 등 2027년 인상 횟수에 대한 시각이 갈리고, JP모간자산운용과 야데니 리서치도 1~2회 추가 인상을 전제로 성장·이익은 견조하다고 본다. 연휴 기간이라 새 리포트가 적어 4개만 실었다. 스크리너 관심종목을 읽지 못해(저장소 접근 불가) 종목 리포트는 고정 종목만 대상으로 했으며, MRVL·AMD·NET은 최근 7일 안에 이미 실려 오늘 새 리포트가 없어 싣지 않았다.",
